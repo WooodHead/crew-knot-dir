@@ -1,0 +1,350 @@
+{
+  "slug": "cmms-and-preventive-maintenance-cost-2026",
+  "title": "CMMS & Preventive Maintenance Software Costs in 2026",
+  "subtitle": "Complete 2026 USD rate cards for all 12 published commercial CMMS vendors, with worked budgets at 3, 5, 10, 20, and 50 maintenance technicians comparing per-seat plans against eWorkOrders and FlowPath flat tiers.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "All figures reflect verified public USD rate cards as of 2026-12-25 and are provided for informational budgeting only. This guide does not constitute safety-compliance sign-off, inspection sign-off, engineering certification, OSHA/regulatory compliance advice, legal counsel, or procurement representation. Always confirm seat definitions (full tech vs requester), preventive maintenance feature gates, implementation fees, taxes, and contract minimums directly with each vendor before purchasing.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Seat Growth vs Unlimited-User Flat Plans",
+      "paragraphs": [
+        "Most maintenance teams start shopping for computerized maintenance management system (CMMS) software by comparing entry seat prices—$12 to $27 per technician per month. That works well inside a 3- to 5-person shop, where software runs $432 to $1,980 per year on entry tiers. It breaks down quickly once plants add a second shift, facility coordinators, or 20 to 50 technicians on preventive maintenance (PM) checklists.",
+        "CrewKnot's verified 2026 catalog covers 12 commercial CMMS vendors with published USD rate cards (8 commercial and 4 freemium). Another 17 CMMS products are quote-only and 3 active open-source CMMS repositories carry $0 software license cost (with self-hosting, backup, and engineering maintenance billed separately). This guide analyzes all 12 published commercial rate cards strictly using verified vendor pricing.",
+        "Three structural rules explain 2026 CMMS spending from 3 to 50 technicians:"
+      ],
+      "bullets": [
+        "Premium PM tiers trigger the flat-rate crossover fast: against eWorkOrders Starter ($380/mo unlimited users), Fiix Professional ($75/user) and MaintainX Premium ($65/user) become more expensive at just 6 technicians, UpKeep Premium ($55/user) at 7 technicians, and MVP One Premium ($50/user) at 8 technicians.",
+        "Entry tiers stretch much further before crossing eWorkOrders: on Starter ($380/mo) and Advanced ($480/mo), Maintainly Small Business ($12/user) does not cross $380/mo until 32 seats (41 seats vs $480/mo); MaintainX Essential ($20/user annual) crosses $380/mo at 20 seats and $480/mo at 25 seats.",
+        "Minimums and multi-site jumps reshape both ends: SOMAX enforces a 10-user minimum ($140/mo Standard, $200/mo Professional), penalizing 3- and 5-tech shops, while FlowPath starts at Core $399/mo, jumps to Pro from $999/mo annual, and starts Enterprise at $2,499/mo—making exact headcount and site-scope verification essential before assuming flat pricing stays fixed at 50 technicians."
+      ]
+    },
+    {
+      "heading": "Scope, Feature Gates & Compliance Disclaimer",
+      "paragraphs": [
+        "Published entry tiers in CMMS catalogs are not always equivalent feature-for-feature. For example, UpKeep explicitly notes that PM schedules, checklists, and parts management appear on Premium ($55/user/mo) rather than Essential ($24/user/mo). Maintainly lists Inventory (+$7) and Timesheets (+$5) add-ons separately from Small Business ($12/user/mo). Similarly, Oxmaint splits Pro ($19/user/app/mo) from its Agentic AI tier ($49/user/app/mo).",
+        "Because teams buying PM automation frequently discover they need the mid- or upper-tier seat price rather than the teaser entry price, every budget table in this guide presents both entry tiers and upper/PM tiers wherever vendors publish them. Where vendors quote monthly vs annual billing (MaintainX, Coast, Cryotos), both numbers appear side by side. Zoidii's rate note states $55/user/mo with 2 months free on annual billing; baseline tables use the exact $55/user/mo list rate and separately note the derived 10-of-12-month annualized figure ($550/user/yr, equivalent to $45.83/user/mo) strictly as arithmetic from that published note.",
+        "CMMS software logs work orders, meter readings, and maintenance checklists to help internal teams stay organized. It never replaces statutory safety inspections, lockout/tagout supervision, licensed engineering sign-off, or regulatory audits. Verify safety documentation obligations directly with certified engineers, insurers, and local regulators."
+      ]
+    },
+    {
+      "heading": "Complete 2026 CMMS Commercial Rate Cards (12 Vendors)",
+      "paragraphs": [
+        "Ten of the twelve published CMMS vendors charge per user (or named user / user per app), while two—eWorkOrders and FlowPath—offer flat-tier structures designed to break linear per-seat growth. Four vendors (MaintainX, Fiix CMMS, Maintainly, and Coast) publish free tiers suitable for small pilots or basic work-order intake."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Model",
+          "Billing Unit",
+          "Verified Tiers & USD Rate Card",
+          "Free Tier / Minimum / Key Note"
+        ],
+        "rows": [
+          [
+            "Maintainly",
+            "Freemium",
+            "Per user",
+            "Small Business $12/user/mo; Enterprise $24/user/mo",
+            "Free tier available. Add-ons noted: Inventory +$7, Timesheets +$5."
+          ],
+          [
+            "SOMAX",
+            "Commercial",
+            "Per user (min 10)",
+            "Standard $14/user/mo; Professional $20/user/mo",
+            "10-user minimum ($140/mo Standard floor; $200/mo Professional floor)."
+          ],
+          [
+            "Oxmaint",
+            "Commercial",
+            "Per user / app",
+            "Pro $19/user/app/mo; Agentic AI tier $49/user/app/mo",
+            "QR asset scanning, inspections, and preventive maintenance."
+          ],
+          [
+            "MaintainX",
+            "Freemium",
+            "Per user",
+            "Essential $20 annual / $25 monthly; Premium $65 annual / $75 monthly",
+            "Basic Free tier ($0/user/mo). Mobile-first messaging + PM."
+          ],
+          [
+            "MVP One",
+            "Commercial",
+            "Per named user",
+            "Essential $20/named user/mo; Premium $50/named user/mo",
+            "Storeroom, parts inventory, and reliability-focused CMMS."
+          ],
+          [
+            "UpKeep",
+            "Commercial",
+            "Per user",
+            "Essential $24/user/mo; Premium $55/user/mo",
+            "Note specifies PM schedules, checklists, and parts on Premium."
+          ],
+          [
+            "Coast",
+            "Freemium",
+            "Per user",
+            "Starter $25 annual / $28 monthly; Team $65 annual / $72 monthly",
+            "Free tier ($0) available for basic mobile workflows."
+          ],
+          [
+            "Cryotos",
+            "Commercial",
+            "Per user",
+            "Basic $27 annual / $30 monthly; Starter $37 annual / $44 monthly",
+            "Mobile CMMS with QR codes and custom workflows."
+          ],
+          [
+            "Fiix CMMS",
+            "Freemium",
+            "Per user",
+            "Basic $45/user/mo; Professional $75/user/mo",
+            "Free tier (limited users). Rockwell Automation cloud CMMS."
+          ],
+          [
+            "Zoidii",
+            "Commercial",
+            "Per user",
+            "Standard $55/user/mo list rate",
+            "Rate note: 2 months free on annual billing ($550/user/yr derived)."
+          ],
+          [
+            "eWorkOrders",
+            "Commercial",
+            "Flat tier (unlimited users)",
+            "Starter $380/mo; Advanced $480/mo",
+            "Unlimited users flat rate (catalog maps 15 / 50 bands). Enterprise tier separately $45–$120/user (5-user min)."
+          ],
+          [
+            "FlowPath",
+            "Commercial",
+            "Flat tier",
+            "Core $399/mo; Pro from $999/mo annual; Enterprise from $2,499/mo",
+            "Catalog maps Core up to 10 and Pro up to 30; confirm exact seat and site caps directly with FlowPath."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Monthly CMMS Budgets: 3, 5, 10, 20, and 50 Technicians",
+      "paragraphs": [
+        "This table calculates exact monthly spend at five maintenance crew sizes: 3, 5, 10, 20, and 50 technicians. Entry plans and key upgrade or monthly-billing options appear as separate rows so you can compare apples to apples—especially when moving from work-order logging to preventive maintenance checklists and parts tracking.",
+        "Pay close attention to the two flat-tier rows at the bottom. On eWorkOrders, both Starter ($380/mo) and Advanced ($480/mo) advertise unlimited users; CrewKnot's catalog maps teams up to 15 technicians to Starter and up to 50 technicians to Advanced. On FlowPath, Core ($399/mo) maps up to 10 technicians and Pro (from $999/mo billed annually) maps up to 30 technicians, while Enterprise starts from $2,499/mo—so 50-technician organizations should verify whether Pro accommodates them or budget from the $2,499/mo Enterprise starting point."
+      ],
+      "table": {
+        "headers": [
+          "Product / Plan",
+          "3 Techs / mo",
+          "5 Techs / mo",
+          "10 Techs / mo",
+          "20 Techs / mo",
+          "50 Techs / mo"
+        ],
+        "rows": [
+          ["Maintainly Small Business ($12)", "$36.00", "$60.00", "$120.00", "$240.00", "$600.00"],
+          ["Maintainly Enterprise ($24)", "$72.00", "$120.00", "$240.00", "$480.00", "$1,200.00"],
+          ["SOMAX Standard ($14, min 10)", "$140.00", "$140.00", "$140.00", "$280.00", "$700.00"],
+          ["SOMAX Professional ($20, min 10)", "$200.00", "$200.00", "$200.00", "$400.00", "$1,000.00"],
+          ["Oxmaint Pro ($19)", "$57.00", "$95.00", "$190.00", "$380.00", "$950.00"],
+          ["Oxmaint Agentic AI ($49)", "$147.00", "$245.00", "$490.00", "$980.00", "$2,450.00"],
+          ["MaintainX Essential (annual $20)", "$60.00", "$100.00", "$200.00", "$400.00", "$1,000.00"],
+          ["MaintainX Essential (monthly $25)", "$75.00", "$125.00", "$250.00", "$500.00", "$1,250.00"],
+          ["MaintainX Premium (annual $65)", "$195.00", "$325.00", "$650.00", "$1,300.00", "$3,250.00"],
+          ["MaintainX Premium (monthly $75)", "$225.00", "$375.00", "$750.00", "$1,500.00", "$3,750.00"],
+          ["MVP One Essential ($20)", "$60.00", "$100.00", "$200.00", "$400.00", "$1,000.00"],
+          ["MVP One Premium ($50)", "$150.00", "$250.00", "$500.00", "$1,000.00", "$2,500.00"],
+          ["UpKeep Essential ($24)", "$72.00", "$120.00", "$240.00", "$480.00", "$1,200.00"],
+          ["UpKeep Premium ($55)", "$165.00", "$275.00", "$550.00", "$1,100.00", "$2,750.00"],
+          ["Coast Starter (annual $25)", "$75.00", "$125.00", "$250.00", "$500.00", "$1,250.00"],
+          ["Coast Starter (monthly $28)", "$84.00", "$140.00", "$280.00", "$560.00", "$1,400.00"],
+          ["Coast Team (annual $65)", "$195.00", "$325.00", "$650.00", "$1,300.00", "$3,250.00"],
+          ["Coast Team (monthly $72)", "$216.00", "$360.00", "$720.00", "$1,440.00", "$3,600.00"],
+          ["Cryotos Basic (annual $27)", "$81.00", "$135.00", "$270.00", "$540.00", "$1,350.00"],
+          ["Cryotos Basic (monthly $30)", "$90.00", "$150.00", "$300.00", "$600.00", "$1,500.00"],
+          ["Cryotos Starter (annual $37)", "$111.00", "$185.00", "$370.00", "$740.00", "$1,850.00"],
+          ["Cryotos Starter (monthly $44)", "$132.00", "$220.00", "$440.00", "$880.00", "$2,200.00"],
+          ["Fiix CMMS Basic ($45)", "$135.00", "$225.00", "$450.00", "$900.00", "$2,250.00"],
+          ["Fiix CMMS Professional ($75)", "$225.00", "$375.00", "$750.00", "$1,500.00", "$3,750.00"],
+          ["Zoidii Standard ($55 list)", "$165.00", "$275.00", "$550.00", "$1,100.00", "$2,750.00"],
+          ["Zoidii (2 mo free ann. equiv.*)", "$137.50", "$229.17", "$458.33", "$916.67", "$2,291.67"],
+          ["eWorkOrders (Starter / Advanced)", "$380.00", "$380.00", "$380.00", "$480.00", "$480.00"],
+          ["FlowPath (Core / Pro / Ent.**)", "$399.00", "$399.00", "$399.00", "$999.00", "$999.00**"]
+        ]
+      }
+    },
+    {
+      "heading": "Annualized CMMS Budgets (12 Months) at 3, 5, 10, 20, and 50 Technicians",
+      "paragraphs": [
+        "Most finance teams approve software on an annualized budget basis rather than monthly run rate. At 50 technicians, the annual gap between a flat unlimited-user plan (eWorkOrders Advanced at $5,760/yr) and top-tier per-seat plans (MaintainX Premium annual at $39,000/yr or Fiix Professional at $45,000/yr) exceeds $33,000 to $39,000 every single year.",
+        "Note on Zoidii (*): annual figures show both the straight 12 × $55 list rate and the derived 10-month charge ($550/user/yr) under the vendor's published 2-months-free annual billing note. Note on FlowPath (**): $11,988/yr reflects Pro from $999/mo; larger 50-tech multi-site teams should compare Enterprise starting from $2,499/mo ($29,988/yr)."
+      ],
+      "table": {
+        "headers": [
+          "Product / Plan",
+          "3 Techs / yr",
+          "5 Techs / yr",
+          "10 Techs / yr",
+          "20 Techs / yr",
+          "50 Techs / yr"
+        ],
+        "rows": [
+          ["Maintainly Small Business ($12)", "$432.00", "$720.00", "$1,440.00", "$2,880.00", "$7,200.00"],
+          ["SOMAX Standard ($14, min 10)", "$1,680.00", "$1,680.00", "$1,680.00", "$3,360.00", "$8,400.00"],
+          ["Oxmaint Pro ($19)", "$684.00", "$1,140.00", "$2,280.00", "$4,560.00", "$11,400.00"],
+          ["MaintainX Essential (annual $20)", "$720.00", "$1,200.00", "$2,400.00", "$4,800.00", "$12,000.00"],
+          ["MVP One Essential ($20)", "$720.00", "$1,200.00", "$2,400.00", "$4,800.00", "$12,000.00"],
+          ["UpKeep Essential ($24)", "$864.00", "$1,440.00", "$2,880.00", "$5,760.00", "$14,400.00"],
+          ["Coast Starter (annual $25)", "$900.00", "$1,500.00", "$3,000.00", "$6,000.00", "$15,000.00"],
+          ["Cryotos Basic (annual $27)", "$972.00", "$1,620.00", "$3,240.00", "$6,480.00", "$16,200.00"],
+          ["Fiix CMMS Basic ($45)", "$1,620.00", "$2,700.00", "$5,400.00", "$10,800.00", "$27,000.00"],
+          ["MVP One Premium ($50)", "$1,800.00", "$3,000.00", "$6,000.00", "$12,000.00", "$30,000.00"],
+          ["UpKeep Premium ($55)", "$1,980.00", "$3,300.00", "$6,600.00", "$13,200.00", "$33,000.00"],
+          ["Zoidii Standard ($55 list)", "$1,980.00", "$3,300.00", "$6,600.00", "$13,200.00", "$33,000.00"],
+          ["Zoidii (10-mo annual offer*)", "$1,650.00", "$2,750.00", "$5,500.00", "$11,000.00", "$27,500.00"],
+          ["MaintainX Premium (annual $65)", "$2,340.00", "$3,900.00", "$7,800.00", "$15,600.00", "$39,000.00"],
+          ["Coast Team (annual $65)", "$2,340.00", "$3,900.00", "$7,800.00", "$15,600.00", "$39,000.00"],
+          ["Fiix CMMS Professional ($75)", "$2,700.00", "$4,500.00", "$9,000.00", "$18,000.00", "$45,000.00"],
+          ["eWorkOrders (Starter / Advanced)", "$4,560.00", "$4,560.00", "$4,560.00", "$5,760.00", "$5,760.00"],
+          ["FlowPath (Core / Pro / Ent.**)", "$4,788.00", "$4,788.00", "$4,788.00", "$11,988.00", "$11,988.00**"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Break-Even Seats: Per-User CMMS vs eWorkOrders & FlowPath",
+      "paragraphs": [
+        "The single most useful calculation for any maintenance manager hiring beyond 6 technicians is the exact seat count where an unlimited-user flat tier beats per-seat billing. Below is the exact math against eWorkOrders Starter ($380/mo), eWorkOrders Advanced ($480/mo), and FlowPath's three tiers ($399 Core, $999 Pro starting, and $2,499 Enterprise starting).",
+        "Notice how sharply the annual vs monthly billing penalty also interacts with break-even: switching MaintainX Essential from annual ($20) to monthly ($25) pulls the eWorkOrders Starter break-even down by 4 seats (from 20 seats down to 16 seats). On top tiers, eWorkOrders Advanced ($480/mo) undercuts every single per-seat premium plan starting at just 7 to 10 technicians—assuming the vendor's published flat plan includes all required features without shifting the account to its separate Enterprise per-user tier ($45–$120/user, 5-user minimum)."
+      ],
+      "table": {
+        "headers": [
+          "Per-User Plan (Rate/mo)",
+          "Cheaper on eWorkOrders Starter ($380) at",
+          "Cheaper on eWorkOrders Advanced ($480) at",
+          "Exact Seat Ratio vs FlowPath Core ($399)",
+          "Exact Seat Ratio vs FlowPath Pro ($999)"
+        ],
+        "rows": [
+          ["Maintainly SB ($12)", "32 seats ($384 vs $380)", "41 seats ($492 vs $480)", "33.25 (cheaper at 34)", "83.25 (cheaper at 84)"],
+          ["SOMAX Standard ($14, min 10)", "28 seats ($392 vs $380)", "35 seats ($490 vs $480)", "28.50 (cheaper at 29)", "71.36 (cheaper at 72)"],
+          ["Oxmaint Pro ($19)", "21 seats ($399 vs $380)", "26 seats ($494 vs $480)", "21.00 (cheaper at 22)", "52.58 (cheaper at 53)"],
+          ["MaintainX Ess. annual ($20)", "20 seats ($400 vs $380)", "25 seats ($500 vs $480)", "19.95 (cheaper at 20)", "49.95 (cheaper at 50)"],
+          ["MVP One Essential ($20)", "20 seats ($400 vs $380)", "25 seats ($500 vs $480)", "19.95 (cheaper at 20)", "49.95 (cheaper at 50)"],
+          ["UpKeep Essential ($24)", "16 seats ($384 vs $380)", "21 seats ($504 vs $480)", "16.62 (cheaper at 17)", "41.62 (cheaper at 42)"],
+          ["Coast Starter annual ($25)", "16 seats ($400 vs $380)", "20 seats ($500 vs $480)", "15.96 (cheaper at 16)", "39.96 (cheaper at 40)"],
+          ["Cryotos Basic annual ($27)", "15 seats ($405 vs $380)", "18 seats ($486 vs $480)", "14.78 (cheaper at 15)", "37.00 (cheaper at 38)"],
+          ["Fiix CMMS Basic ($45)", "9 seats ($405 vs $380)", "11 seats ($495 vs $480)", "8.87 (cheaper at 9)", "22.20 (cheaper at 23)"],
+          ["MVP One Premium ($50)", "8 seats ($400 vs $380)", "10 seats ($500 vs $480)", "7.98 (cheaper at 8)", "19.98 (cheaper at 20)"],
+          ["UpKeep Premium ($55)", "7 seats ($385 vs $380)", "9 seats ($495 vs $480)", "7.25 (cheaper at 8)", "18.16 (cheaper at 19)"],
+          ["Zoidii Standard ($55 list)", "7 seats ($385 vs $380)", "9 seats ($495 vs $480)", "7.25 (cheaper at 8)", "18.16 (cheaper at 19)"],
+          ["MaintainX Prem. annual ($65)", "6 seats ($390 vs $380)", "8 seats ($520 vs $480)", "6.14 (cheaper at 7)", "15.37 (cheaper at 16)"],
+          ["Coast Team annual ($65)", "6 seats ($390 vs $380)", "8 seats ($520 vs $480)", "6.14 (cheaper at 7)", "15.37 (cheaper at 16)"],
+          ["Fiix Professional ($75)", "6 seats ($450 vs $380)", "7 seats ($525 vs $480)", "5.32 (cheaper at 6)", "13.32 (cheaper at 14)"]
+        ]
+      }
+    },
+    {
+      "heading": "Annual vs Monthly Commitment Penalties",
+      "paragraphs": [
+        "Only three commercial CMMS vendors in CrewKnot's verified catalog publish both annual-equivalent monthly rates and true month-to-month rates in their USD rate cards, plus Zoidii's 2-months-free annual billing note. Measuring the dollar penalty clarifies when short-term flexibility is worth paying for during a pilot."
+      ],
+      "bullets": [
+        "MaintainX Essential charges +$5/user/mo monthly ($25 vs $20): that equals +$600/yr at 10 techs and +$3,000/yr at 50 techs. On Premium ($75 vs $65), monthly costs +$1,200/yr at 10 techs and +$6,000/yr at 50 techs.",
+        "Coast Starter charges +$3/user/mo monthly ($28 vs $25): +$360/yr at 10 techs and +$1,800/yr at 50 techs. Team ($72 vs $65) adds +$840/yr at 10 techs and +$4,200/yr at 50 techs.",
+        "Cryotos Basic charges +$3/user/mo monthly ($30 vs $27): +$360/yr at 10 techs and +$1,800/yr at 50 techs. Starter ($44 vs $37) adds +$840/yr at 10 techs and +$4,200/yr at 50 techs.",
+        "Zoidii notes 2 months free on annual billing off its $55/user/mo list rate: paying 10 months for 12 lowers 10-tech spend from $6,600/yr to $5,500/yr ($1,100 saved) and 50-tech spend from $33,000/yr to $27,500/yr ($5,500 saved)."
+      ]
+    },
+    {
+      "heading": "Practical Selection Scenarios by Plant & Team Size",
+      "paragraphs": [
+        "Raw price tells only half the story. Match your headcount tier and workflow requirements to the right shortlist before scheduling demos:"
+      ],
+      "table": {
+        "headers": [
+          "Team Size / Profile",
+          "Typical Lowest-Cost Shortlist",
+          "Watch Out For",
+          "Annual Budget Band (Published USD)"
+        ],
+        "rows": [
+          [
+            "3 techs · Small shop / pilot",
+            "MaintainX / Fiix / Maintainly / Coast free tiers; Maintainly SB ($36/mo); Oxmaint Pro ($57/mo); MaintainX Ess. ($60/mo)",
+            "Avoid SOMAX unless planning rapid hiring—10-user min charges $140/mo even for 3 users.",
+            "$0 (free tier) to $1,980/yr"
+          ],
+          [
+            "5 techs · Single building PM",
+            "Maintainly SB ($60/mo); Oxmaint Pro ($95/mo); MaintainX / MVP One Ess. ($100/mo); UpKeep Ess. ($120/mo)",
+            "Check if PM checklists, parts, or inventory require Premium (e.g., UpKeep $275/mo, MaintainX $325/mo).",
+            "$720/yr to $3,900/yr"
+          ],
+          [
+            "10 techs · Small plant",
+            "Maintainly SB ($120/mo); SOMAX Std ($140/mo, hits 10-user min); Oxmaint Pro ($190/mo); eWorkOrders Starter ($380/mo)",
+            "On Premium tiers ($50–$75/user), 10 techs already cost $500–$750/mo—above eWorkOrders flat tiers.",
+            "$1,440/yr to $9,000/yr"
+          ],
+          [
+            "20 techs · Multi-site maintenance",
+            "Maintainly SB ($240/mo); SOMAX Std ($280/mo); Oxmaint Pro ($380/mo); eWorkOrders Advanced ($480/mo)",
+            "FlowPath Pro starts at $999/mo ($11,988/yr); verify site caps, requester seats, and API access before committing.",
+            "$2,880/yr to $18,000/yr"
+          ],
+          [
+            "50 techs · Large campus / plant",
+            "eWorkOrders Advanced ($480/mo unlimited users); Maintainly SB ($600/mo); SOMAX Std ($700/mo)",
+            "Per-seat premium tiers explode to $27,000–$45,000/yr. Confirm whether eWorkOrders shifts your scope to Enterprise ($45–$120/user) or FlowPath Enterprise (from $2,499/mo).",
+            "$5,760/yr to $45,000/yr"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does UpKeep jump from $24/user to $55/user for preventive maintenance?",
+      "a": "UpKeep's published pricing note places PM schedules, checklists, and parts management on its Premium tier ($55/user/mo) rather than Essential ($24/user/mo). That more than doubles annual spend: at 10 techs, $2,880/yr becomes $6,600/yr, and at 20 techs, $5,760/yr jumps to $13,200/yr. Always budget against the tier that actually unlocks PM workflows."
+    },
+    {
+      "q": "Is eWorkOrders really $480/mo flat for 50 technicians?",
+      "a": "eWorkOrders publishes two unlimited-user flat-rate plans: Starter at $380/mo and Advanced at $480/mo (mapped in CrewKnot's catalog to 15 and 50 user bands). However, its pricing page also lists a separate Enterprise plan at $45–$120/user (5-user minimum). Large 50-tech plants should obtain written confirmation that Advanced covers their site count, integrations, and support requirements rather than triggering Enterprise per-user billing."
+    },
+    {
+      "q": "How does FlowPath pricing compare to eWorkOrders at 10, 20, and 50 technicians?",
+      "a": "At Core ($399/mo), FlowPath sits just $19/mo above eWorkOrders Starter ($380/mo). Above that band, FlowPath jumps to Pro from $999/mo billed annually ($11,988/yr) and Enterprise from $2,499/mo ($29,988/yr), which is more than double eWorkOrders Advanced ($480/mo or $5,760/yr). Verify exact user and facility limits with FlowPath because its public note emphasizes flat bundle tiers rather than strict per-seat math."
+    },
+    {
+      "q": "Which CMMS vendors enforce a minimum user count?",
+      "a": "Among the 12 published commercial CMMS vendors in CrewKnot's 2026 catalog, SOMAX enforces a 10-user minimum on both Standard ($14/user, $140/mo floor) and Professional ($20/user, $200/mo floor). Separately, eWorkOrders' Enterprise tier specifies a 5-user minimum ($45–$120/user), while its Starter ($380) and Advanced ($480) tiers are flat-rate."
+    },
+    {
+      "q": "Which CMMS plans let small teams start for $0 in 2026?",
+      "a": "Four commercial CMMS vendors publish free tiers: MaintainX (Basic Free at $0/user/mo), Fiix CMMS (free tier with limited users), Maintainly (free tier available), and Coast (free tier at $0). For organizations willing to self-host, CrewKnot separately tracks 3 active open-source CMMS repositories at $0 software license cost, though hosting, backups, and setup labor are billed separately."
+    },
+    {
+      "q": "What should I check beyond the headline seat price before signing?",
+      "a": "Confirm five details in writing: (1) whether work-order requesters, supervisors, or view-only staff count as paid seats; (2) whether PM triggers, parts inventory, and timesheets require add-ons (like Maintainly's +$7 Inventory and +$5 Timesheets) or higher tiers; (3) whether multi-site locations raise the base tier; (4) onboarding or data-import fees; and (5) annual lock-in vs monthly cancellation terms."
+    },
+    {
+      "q": "Does using CMMS preventive maintenance checklists satisfy safety inspection laws?",
+      "a": "No. Digital PM checklists and QR asset scans (such as in Oxmaint, Cryotos, or MaintainX) help organize internal maintenance records, but they do not constitute safety-compliance sign-off, statutory inspection certification, or licensed engineering approval. Verify regulatory inspection requirements directly with qualified engineers and local authorities."
+    }
+  ],
+  "sources": [
+    { "label": "MaintainX Official Pricing", "url": "https://www.getmaintainx.com/pricing/" },
+    { "label": "UpKeep Official Pricing", "url": "https://www.upkeep.com/pricing/" },
+    { "label": "Fiix CMMS Official Pricing", "url": "https://fiixsoftware.com/cmms/pricing/" },
+    { "label": "Maintainly Official Pricing", "url": "https://maintainly.com/pricing/" },
+    { "label": "Coast Official Pricing", "url": "https://coastapp.com/pricing/" },
+    { "label": "MVP One Official Pricing", "url": "https://www.mvpone.com/pricing" },
+    { "label": "FlowPath Official Pricing", "url": "https://www.getflowpath.com/pricing" },
+    { "label": "Oxmaint Official Pricing", "url": "https://oxmaint.com/pricing" },
+    { "label": "Zoidii Official Pricing", "url": "https://zoidii.com/pricing" },
+    { "label": "eWorkOrders Official Pricing", "url": "https://eworkorders.com/eworkorders-pricing-and-plans/" },
+    { "label": "SOMAX Official Pricing", "url": "https://www.somax.com/pricing" },
+    { "label": "Cryotos Official Pricing", "url": "https://www.cryotos.com/pricing" }
+  ]
+}

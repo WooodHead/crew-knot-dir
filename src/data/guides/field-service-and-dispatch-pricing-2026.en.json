@@ -1,0 +1,777 @@
+{
+  "slug": "field-service-and-dispatch-pricing-2026",
+  "title": "Field Service & Dispatch Software Pricing in 2026: Flat Tiers vs Per-Tech Seats",
+  "subtitle": "Verified 2026 USD rate cards across all 26 commercial field-service (15) and route-dispatch (11) vendors, with worked budgets for 1, 3, 5, 10, and 20 techs, drivers, or vehicles.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Budget estimates are based solely on published vendor USD rate cards verified on 2026-12-25. Figures are for informational planning only and do not constitute safety-compliance sign-off, inspection sign-off, engineering certification, legal counsel, tax advice, or procurement representation. Final subscription charges, taxes, SMS usage, hardware fees, user definitions, job or delivery volume caps, and onboarding fees must be confirmed directly with each vendor before purchase.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why Published Pricing Splits Into Four Meters",
+      "paragraphs": [
+        "Buying field service management (FSM) or route-dispatch software rarely fails because a vendor hides the headline price. It fails because teams compare a flat-tier contractor bundle against a per-user seat plan, a per-vehicle tracker, or a stop-volume plan as if they grew at the same slope.",
+        "Across CrewKnot's verified 2026 directory, 26 commercial vendors publish usable USD rate cards: 15 in field service (13 commercial and 2 freemium) and 11 in route and dispatch (all commercial). An additional 40 vendors in these two categories (22 field service and 18 route and dispatch) require custom quotes, and 8 active open-source projects (3 field service and 5 route and dispatch) carry $0 software license cost with self-hosting expenses billed separately. This guide analyzes every one of the 26 published commercial rate cards without guessing prices for quote-only vendors.",
+        "Three core findings govern 2026 budgets from 1 to 20 workers:"
+      ],
+      "bullets": [
+        "Flat tiers crush per-seat tools starting around 2 to 5 technicians: ServiceM8 Starter ($29/mo, 50 jobs), ZenMaid Grow ($39/mo), Kickserv Start ($60/mo, 5 users), Fieldwork Business ($79/mo), and GorillaDesk Pro ($99/mo) all undercut Tradify Lite ($47/user/mo) before a crew even reaches five technicians.",
+        "Seat minimums punish micro-teams on high-end stacks: Smart Service bills a 5-user minimum ($548.25/mo annual or $645.00/mo monthly), so a solo operator or 3-tech shop pays the exact same base price as a 5-tech crew. By contrast, Dynamics 365 Field Service has no 5-user minimum at $105/user/mo annual (or $50/user/mo annual for contractor frontline licenses).",
+        "Volume caps and hardware create hidden second bills: Skimmer floors at 49 serviced locations ($49/mo), Swept Optimize covers up to 15 locations ($120/mo annual), Spoke Dispatch adds $0.04 per stop past 1,000 stops, Onfleet jumps from $619/mo (2,500 deliveries) to $1,349/mo (5,000 deliveries), and Bouncie requires $89.99 one-time OBD hardware per vehicle on top of its monthly plan."
+      ]
+    },
+    {
+      "heading": "How to Read This Benchmark & Scope Boundaries",
+      "paragraphs": [
+        "Every number below comes directly from the vendor rate cards verified in CrewKnot's 2026 catalog on 2026-12-25. Where a vendor publishes both monthly and annual billing rates (such as Swept, Smart Service, and Bouncie), both figures are shown explicitly. Where a vendor note mentions an advertised savings percentage without listing separate discounted USD tiers (Kickserv's 20% annual discount note, Detrack's 10% annual note, and SmartRoutes' 10% annual note), tables keep the exact verified USD list rates rather than computing unofficial quotes.",
+        "When comparing flat-tier plans across 1, 3, 5, 10, and 20 technicians, the tables follow the published tier bands in CrewKnot's catalog model. Important caveats are called out wherever a vendor actually gates price on jobs, appointments, locations, or deliveries rather than headcount—most notably ServiceM8, Zoho FSM, Skimmer, Swept, Spoke Dispatch, and Onfleet. Teams exceeding a vendor's highest published band (Fieldwork past 15 users or LMN past 18 users) are flagged to confirm overage or custom pricing with the vendor.",
+        "Use this guide to shortlist vendors and stress-test Year-1 and annual recurring budgets. Field checklists, chemical application logs, electrical or mechanical safety verification, and regulatory records kept inside these apps remain the responsibility of licensed operators and local authorities—software subscriptions do not provide inspection sign-off, safety-compliance certification, or engineering approval."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Field Service Rate Cards (15 Vendors)",
+      "paragraphs": [
+        "The 15 commercial field-service products split into general trade FSM apps, vertical route-service apps (pest control, pool, lawn, landscaping), and janitorial crew tools. Eleven use flat or banded pricing (including Pool Office Manager's base-plus-user formula), three bill per user, and one (Skimmer) bills per serviced location with unlimited technicians.",
+        "Two vendors offer permanent free tiers suitable for testing or tiny solo schedules: ServiceM8 covers 1 user and up to 30 jobs/mo at $0, while Zoho FSM offers a free tier covering up to 30 appointments/mo. Neither free plan covers multi-van trade growth for long, but both remove upfront risk while validating mobile dispatch workflows."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Model",
+          "Billing Unit",
+          "Verified Plan & USD Rate",
+          "Free Tier / Min / Key Caveat"
+        ],
+        "rows": [
+          [
+            "ServiceM8",
+            "Freemium",
+            "Flat tier (by jobs)",
+            "Starter $29/mo (50 jobs); Growing $79/mo (150 jobs); Premium $149/mo; Premium Plus $349/mo",
+            "Free: 1 user / 30 jobs. Paid tiers include unlimited users; catalog maps bands up to 3 / 8 / 15 / 50 users."
+          ],
+          [
+            "Zoho FSM",
+            "Freemium",
+            "Flat tier (by appts)",
+            "Standard $25/mo annual; higher appointment tiers $35/mo and $40/mo",
+            "Free: up to 30 appointments. Paid tiers scale by appointment volume, not seat count."
+          ],
+          [
+            "ZenMaid",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Starter $19/mo (up to 1); Grow $39/mo (up to 5); Pro $49/mo (up to 20)",
+            "Maid-service specialist. SMS messaging billed separately."
+          ],
+          [
+            "GorillaDesk",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Basic $49/mo (up to 1); Pro $99/mo (up to 5); Growth $149/mo (up to 20)",
+            "Built for pest, lawn, and pool routes. Includes unlimited admin users."
+          ],
+          [
+            "Fieldwork",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Startup $59/mo (up to 2); Business $79/mo (up to 5); Pro $99/mo (up to 15)",
+            "Pest-control chemical-log focus. Confirm pricing above 15 users."
+          ],
+          [
+            "Kickserv",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Start $60/mo (5 users); Run $119/mo (10 users); Scale $199/mo (20 users)",
+            "Vendor notes 20% annual discount available off monthly rates."
+          ],
+          [
+            "CleanGuru",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Starter $79/mo (up to 3); Deluxe $129/mo (up to 10); Pro $159/mo (up to 25)",
+            "Janitorial bidding & scheduling. $59/mo promo for first 2 months on Starter."
+          ],
+          [
+            "RazorSync",
+            "Commercial",
+            "Flat tier (by crew)",
+            "Solo $85/mo (up to 2); Team $195/mo (up to 7); Pro $439/mo (up to 20)",
+            "Published tier figures billed annually; QuickBooks integration."
+          ],
+          [
+            "Swept",
+            "Commercial",
+            "Flat tier (by locations)",
+            "Optimize $120/mo annual ($1,440/yr) or $150/mo monthly",
+            "Covers up to 15 janitorial locations regardless of cleaner count."
+          ],
+          [
+            "LMN",
+            "Commercial",
+            "Flat tier (office + crew)",
+            "Starter $297/mo (up to 6: 1 office + 5 crew); Professional $648/mo (up to 18: 3 office + 15 crew)",
+            "Landscaping budgeting focus. Confirm custom seats above 18 users."
+          ],
+          [
+            "Pool Office Manager",
+            "Commercial",
+            "Flat base + per user",
+            "$125/mo first user + $25/mo each additional active user",
+            "QuickBooks Online sync add-on +$25/mo."
+          ],
+          [
+            "Skimmer",
+            "Commercial",
+            "Per serviced location",
+            "$1.00/serviced location/mo ($49/mo floor includes 49 locations)",
+            "Unlimited technicians; pool-service routes billed by active location count."
+          ],
+          [
+            "Tradify",
+            "Commercial",
+            "Per user",
+            "Lite $47/user/mo; Pro $51/user/mo",
+            "No minimum user count noted. Instant Website add-on $12/mo."
+          ],
+          [
+            "Dynamics 365 Field Service",
+            "Commercial",
+            "Per user",
+            "Field Service $105/user/mo annual; Contractor frontline $50/user/mo annual",
+            "Microsoft ecosystem license; no 5-user minimum in rate note."
+          ],
+          [
+            "Smart Service",
+            "Commercial",
+            "Per user (min 5)",
+            "Standard $109.65/user/mo annual ($6,579/yr for 5) or $129/user/mo monthly",
+            "5-user baseline minimum applies even to 1–4 user shops."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Field Service Budgets: 1, 3, 5, 10, and 20 Technicians",
+      "paragraphs": [
+        "The table below projects exact monthly spend (with annualized 12-month cost in parentheses) across all 15 field-service products at five crew sizes: 1, 3, 5, 10, and 20 technicians. For vendors offering multiple tiers or billing cycles, entry commercial tiers and notable upgrade tiers are shown side by side so procurement teams can spot jump points immediately.",
+        "Three practical caveats matter before pasting any figure into a board budget. First, ServiceM8 figures reflect CrewKnot's crew-band mapping ($29 / $79 / $149 / $349), but real billing depends on monthly job volume: a 10-tech crew executing 45 commercial projects a month could remain on Starter ($29/mo), whereas a busy 3-tech repair shop running 180 jobs moves past Growing ($79/mo) into Premium ($149/mo). Second, Skimmer assumes 49 or fewer active pools; scaling to 100, 250, or 500 serviced locations brings Skimmer to $100/mo ($1,200/yr), $250/mo ($3,000/yr), or $500/mo ($6,000/yr) regardless of tech count. Third, Fieldwork caps its published table at 15 users ($99/mo) and LMN caps at 18 users ($648/mo), so the 20-tech column marks those published ceilings with an asterisk (*)."
+      ],
+      "table": {
+        "headers": [
+          "Product / Plan",
+          "1 Tech (mo / yr)",
+          "3 Techs (mo / yr)",
+          "5 Techs (mo / yr)",
+          "10 Techs (mo / yr)",
+          "20 Techs (mo / yr)"
+        ],
+        "rows": [
+          [
+            "Zoho FSM Standard (annual, appts)",
+            "$25.00 / $300.00",
+            "$25.00 / $300.00",
+            "$25.00 / $300.00",
+            "$25.00 / $300.00",
+            "$25.00 / $300.00"
+          ],
+          [
+            "ZenMaid (Starter / Grow / Pro)",
+            "$19.00 / $228.00",
+            "$39.00 / $468.00",
+            "$39.00 / $468.00",
+            "$49.00 / $588.00",
+            "$49.00 / $588.00"
+          ],
+          [
+            "Skimmer (<=49 locs floor)",
+            "$49.00 / $588.00",
+            "$49.00 / $588.00",
+            "$49.00 / $588.00",
+            "$49.00 / $588.00",
+            "$49.00 / $588.00"
+          ],
+          [
+            "Fieldwork (Startup / Bus. / Pro)",
+            "$59.00 / $708.00",
+            "$79.00 / $948.00",
+            "$79.00 / $948.00",
+            "$99.00 / $1,188.00",
+            "$99.00* / $1,188.00*"
+          ],
+          [
+            "Kickserv (list, excl. 20% ann.)",
+            "$60.00 / $720.00",
+            "$60.00 / $720.00",
+            "$60.00 / $720.00",
+            "$119.00 / $1,428.00",
+            "$199.00 / $2,388.00"
+          ],
+          [
+            "GorillaDesk (Basic / Pro / Growth)",
+            "$49.00 / $588.00",
+            "$99.00 / $1,188.00",
+            "$99.00 / $1,188.00",
+            "$149.00 / $1,788.00",
+            "$149.00 / $1,788.00"
+          ],
+          [
+            "CleanGuru (Starter / Deluxe / Pro)",
+            "$79.00 / $948.00",
+            "$79.00 / $948.00",
+            "$129.00 / $1,548.00",
+            "$129.00 / $1,548.00",
+            "$159.00 / $1,908.00"
+          ],
+          [
+            "Swept Optimize (ann., <=15 locs)",
+            "$120.00 / $1,440.00",
+            "$120.00 / $1,440.00",
+            "$120.00 / $1,440.00",
+            "$120.00 / $1,440.00",
+            "$120.00 / $1,440.00"
+          ],
+          [
+            "Swept Optimize (mo., <=15 locs)",
+            "$150.00 / $1,800.00",
+            "$150.00 / $1,800.00",
+            "$150.00 / $1,800.00",
+            "$150.00 / $1,800.00",
+            "$150.00 / $1,800.00"
+          ],
+          [
+            "ServiceM8 (crew-band proxy)",
+            "$29.00 / $348.00",
+            "$29.00 / $348.00",
+            "$79.00 / $948.00",
+            "$149.00 / $1,788.00",
+            "$349.00 / $4,188.00"
+          ],
+          [
+            "RazorSync (annual, Solo/Team/Pro)",
+            "$85.00 / $1,020.00",
+            "$195.00 / $2,340.00",
+            "$195.00 / $2,340.00",
+            "$439.00 / $5,268.00",
+            "$439.00 / $5,268.00"
+          ],
+          [
+            "Pool Office Mgr ($125 + $25/add.)",
+            "$125.00 / $1,500.00",
+            "$175.00 / $2,100.00",
+            "$225.00 / $2,700.00",
+            "$350.00 / $4,200.00",
+            "$600.00 / $7,200.00"
+          ],
+          [
+            "LMN (Starter / Professional)",
+            "$297.00 / $3,564.00",
+            "$297.00 / $3,564.00",
+            "$297.00 / $3,564.00",
+            "$648.00 / $7,776.00",
+            "$648.00* / $7,776.00*"
+          ],
+          [
+            "Tradify Lite ($47/user/mo)",
+            "$47.00 / $564.00",
+            "$141.00 / $1,692.00",
+            "$235.00 / $2,820.00",
+            "$470.00 / $5,640.00",
+            "$940.00 / $11,280.00"
+          ],
+          [
+            "Tradify Pro ($51/user/mo)",
+            "$51.00 / $612.00",
+            "$153.00 / $1,836.00",
+            "$255.00 / $3,060.00",
+            "$510.00 / $6,120.00",
+            "$1,020.00 / $12,240.00"
+          ],
+          [
+            "Dynamics 365 FS (Contractor $50)",
+            "$50.00 / $600.00",
+            "$150.00 / $1,800.00",
+            "$250.00 / $3,000.00",
+            "$500.00 / $6,000.00",
+            "$1,000.00 / $12,000.00"
+          ],
+          [
+            "Dynamics 365 FS (Full $105)",
+            "$105.00 / $1,260.00",
+            "$315.00 / $3,780.00",
+            "$525.00 / $6,300.00",
+            "$1,050.00 / $12,600.00",
+            "$2,100.00 / $25,200.00"
+          ],
+          [
+            "Smart Service (annual, min 5)",
+            "$548.25 / $6,579.00",
+            "$548.25 / $6,579.00",
+            "$548.25 / $6,579.00",
+            "$1,096.50 / $13,158.00",
+            "$2,193.00 / $26,316.00"
+          ],
+          [
+            "Smart Service (monthly, min 5)",
+            "$645.00 / $7,740.00",
+            "$645.00 / $7,740.00",
+            "$645.00 / $7,740.00",
+            "$1,290.00 / $15,480.00",
+            "$2,580.00 / $30,960.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reading the Field Service Growth Curve: Real Add-On Costs",
+      "paragraphs": [
+        "At 1 technician, a solo plumber or cleaner rarely spends more than $49/mo if they skip QuickBooks-heavy suites: ServiceM8 Free ($0 up to 30 jobs), Zoho FSM Free ($0 up to 30 appointments), ZenMaid Starter ($19/mo), ServiceM8 Starter ($29/mo), Tradify Lite ($47/mo), and GorillaDesk Basic ($49/mo) all keep software under $600/yr.",
+        "By 5 technicians, the spread expands to more than 20x. ZenMaid Grow is $39/mo ($468/yr) and Kickserv Start is $60/mo ($720/yr), whereas Tradify Lite reaches $235/mo ($2,820/yr) and Smart Service hits $548.25/mo annual ($6,579/yr). Add-ons shift the final invoice even further:"
+      ],
+      "bullets": [
+        "Pool Office Manager QuickBooks Online sync adds $25/mo ($300/yr), taking a 5-user team from $225/mo to $250/mo ($3,000/yr) and a 10-user team from $350/mo to $375/mo ($4,500/yr).",
+        "Tradify Instant Website adds $12/mo ($144/yr) on top of seat fees—small at 20 seats ($952/mo on Lite), noticeable for a solo shop ($59/mo on Lite).",
+        "Smart Service monthly vs annual billing adds $19.35/user/mo ($129.00 vs $109.65), which equals $1,161/yr at 5 users and $4,644/yr at 20 users.",
+        "Dynamics 365 mixed-crew licensing cuts seat costs dramatically: a 20-person team with 5 full dispatch/office licenses ($105 each = $525/mo) and 15 contractor frontline techs ($50 each = $750/mo) pays $1,275/mo ($15,300/yr) instead of $2,100/mo ($25,200/yr)—a $9,900/yr difference."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Route & Dispatch Rate Cards (11 Vendors)",
+      "paragraphs": [
+        "Route optimization, electronic proof of delivery (ePOD), and vehicle GPS tracking use three distinct billing units: per driver/user (5 vendors), per vehicle/device (4 vendors), and flat stop- or delivery-volume bundles (2 vendors). Mixing them into a single shortlist without checking units causes serious budgeting mistakes.",
+        "For fleets comparing GPS hardware against phone-app dispatch, note the split between Bouncie (low monthly fee plus $89.99 one-time OBD plug-in hardware per vehicle), Linxup ($25/vehicle/mo with $0 hardware), and Quartix ($14–$15/vehicle/mo). None of the GPS-only trackers (Bouncie, Linxup, Quartix) include multi-stop route optimization or customer ETA texting—so growing delivery teams often pair a GPS tracker with a dedicated route planner, stacking both bills."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Primary Focus",
+          "Billing Unit",
+          "Verified Plan & USD Rate",
+          "Hardware / Volume / Discount Note"
+        ],
+        "rows": [
+          [
+            "Detrack",
+            "ePOD & delivery tracking",
+            "Per driver",
+            "Pro $29/driver/mo; Advanced $39/driver/mo",
+            "Vendor notes save 10% annually."
+          ],
+          [
+            "OptimoRoute",
+            "Multi-stop route optimization",
+            "Per driver",
+            "Lite $35.10/driver/mo annual; Pro $44.10/driver/mo annual",
+            "Published annual rates; live driver scheduling."
+          ],
+          [
+            "EasyRoutes",
+            "Retail & Shopify local delivery",
+            "Per driver",
+            "Standard $39/driver/mo; Premium $59/driver/mo",
+            "Built around Shopify/local fulfillment workflows."
+          ],
+          [
+            "Upper Route Planner",
+            "Multi-stop service/delivery",
+            "Per user",
+            "Starter $40/user/mo (250 stops); Pro $48 (500 stops); Optimize $71 (1,500 stops)",
+            "Tier selection depends on stops per route/user limit."
+          ],
+          [
+            "Badger Maps",
+            "Territory mapping & field sales",
+            "Per user",
+            "Business $58/user/mo annual; Enterprise $95/user/mo annual",
+            "Geared toward field reps and territory tech visits."
+          ],
+          [
+            "Bouncie",
+            "Plug-in OBD GPS tracker",
+            "Per vehicle",
+            "$9.65/mo single device; $8.35/device/mo for 3+ devices",
+            "$89.99 one-time OBD hardware per vehicle."
+          ],
+          [
+            "Quartix",
+            "Commercial fleet GPS & logs",
+            "Per vehicle",
+            "Info Point $14/vehicle/mo; Info Plus $15/vehicle/mo",
+            "Vehicle tracking and driver style reporting."
+          ],
+          [
+            "Linxup",
+            "Contractor vehicle & asset GPS",
+            "Per vehicle",
+            "Vehicle GPS $25/vehicle/mo ($0 hardware)",
+            "Separate asset tracker option at $15/tracker/mo."
+          ],
+          [
+            "SmartRoutes",
+            "Route planning & ETA alerts",
+            "Per vehicle",
+            "Basic $32/vehicle/mo; Essentials $54; Premium $65",
+            "Vendor notes save 10% annual."
+          ],
+          [
+            "Spoke Dispatch",
+            "Local courier stop bundles",
+            "Flat + overage",
+            "Base $125/mo (includes 1,000 stops)",
+            "Extra stops billed at $0.04 each past 1,000."
+          ],
+          [
+            "Onfleet",
+            "High-volume delivery dispatch",
+            "Flat tier (deliveries)",
+            "Launch $619/mo (2,500 deliveries); Scale $1,349/mo (5,000 deliveries)",
+            "Catalog maps bands up to 10 / 50 drivers; volume gates real spend."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Route & Dispatch Budgets: 1, 3, 5, 10, and 20 Drivers or Vehicles",
+      "paragraphs": [
+        "Below are exact monthly and annualized subscription budgets for all 11 route-dispatch vendors assuming a 1:1 driver-to-vehicle ratio at 1, 3, 5, 10, and 20 units. For Bouncie, recurring subscription costs appear in the main table and Year-1 hardware-inclusive totals appear immediately after. For Spoke Dispatch, the table shows the $125/mo base floor (up to 1,000 monthly stops) because total spend depends on stop count rather than van count.",
+        "Real stop-volume math matters most for courier teams comparing Spoke Dispatch and Onfleet against per-driver apps. Under Spoke Dispatch's published overage rate ($0.04/stop past 1,000), 500 or 1,000 stops cost $125/mo ($1,500/yr), 2,500 stops cost $125 + (1,500 × $0.04) = $185/mo ($2,220/yr), 5,000 stops cost $125 + (4,000 × $0.04) = $285/mo ($3,420/yr), and 10,000 stops cost $125 + (9,000 × $0.04) = $485/mo ($5,820/yr). Compare that against Onfleet Launch at $619/mo ($7,428/yr) for 2,500 deliveries and Scale at $1,349/mo ($16,188/yr) for 5,000 deliveries—showing why small courier teams pay for Onfleet only when they need its API, enterprise delivery controls, or team workflow rather than raw stop cost."
+      ],
+      "table": {
+        "headers": [
+          "Product / Plan",
+          "1 Unit (mo / yr)",
+          "3 Units (mo / yr)",
+          "5 Units (mo / yr)",
+          "10 Units (mo / yr)",
+          "20 Units (mo / yr)"
+        ],
+        "rows": [
+          [
+            "Bouncie sub only (excl. $89.99 HW)",
+            "$9.65 / $115.80",
+            "$25.05 / $300.60",
+            "$41.75 / $501.00",
+            "$83.50 / $1,002.00",
+            "$167.00 / $2,004.00"
+          ],
+          [
+            "Quartix Info Point ($14/veh)",
+            "$14.00 / $168.00",
+            "$42.00 / $504.00",
+            "$70.00 / $840.00",
+            "$140.00 / $1,680.00",
+            "$280.00 / $3,360.00"
+          ],
+          [
+            "Quartix Info Plus ($15/veh)",
+            "$15.00 / $180.00",
+            "$45.00 / $540.00",
+            "$75.00 / $900.00",
+            "$150.00 / $1,800.00",
+            "$300.00 / $3,600.00"
+          ],
+          [
+            "Linxup Vehicle GPS ($25/veh, $0 HW)",
+            "$25.00 / $300.00",
+            "$75.00 / $900.00",
+            "$125.00 / $1,500.00",
+            "$250.00 / $3,000.00",
+            "$500.00 / $6,000.00"
+          ],
+          [
+            "Detrack Pro ($29/driver, list)",
+            "$29.00 / $348.00",
+            "$87.00 / $1,044.00",
+            "$145.00 / $1,740.00",
+            "$290.00 / $3,480.00",
+            "$580.00 / $6,960.00"
+          ],
+          [
+            "Detrack Advanced ($39/driver, list)",
+            "$39.00 / $468.00",
+            "$117.00 / $1,404.00",
+            "$195.00 / $2,340.00",
+            "$390.00 / $4,680.00",
+            "$780.00 / $9,360.00"
+          ],
+          [
+            "SmartRoutes Basic ($32/veh, list)",
+            "$32.00 / $384.00",
+            "$96.00 / $1,152.00",
+            "$160.00 / $1,920.00",
+            "$320.00 / $3,840.00",
+            "$640.00 / $7,680.00"
+          ],
+          [
+            "SmartRoutes Essentials ($54/veh, list)",
+            "$54.00 / $648.00",
+            "$162.00 / $1,944.00",
+            "$270.00 / $3,240.00",
+            "$540.00 / $6,480.00",
+            "$1,080.00 / $12,960.00"
+          ],
+          [
+            "SmartRoutes Premium ($65/veh, list)",
+            "$65.00 / $780.00",
+            "$195.00 / $2,340.00",
+            "$325.00 / $3,900.00",
+            "$650.00 / $7,800.00",
+            "$1,300.00 / $15,600.00"
+          ],
+          [
+            "OptimoRoute Lite ($35.10/driver ann.)",
+            "$35.10 / $421.20",
+            "$105.30 / $1,263.60",
+            "$175.50 / $2,106.00",
+            "$351.00 / $4,212.00",
+            "$702.00 / $8,424.00"
+          ],
+          [
+            "OptimoRoute Pro ($44.10/driver ann.)",
+            "$44.10 / $529.20",
+            "$132.30 / $1,587.60",
+            "$220.50 / $2,646.00",
+            "$441.00 / $5,292.00",
+            "$882.00 / $10,584.00"
+          ],
+          [
+            "EasyRoutes Standard ($39/driver)",
+            "$39.00 / $468.00",
+            "$117.00 / $1,404.00",
+            "$195.00 / $2,340.00",
+            "$390.00 / $4,680.00",
+            "$780.00 / $9,360.00"
+          ],
+          [
+            "EasyRoutes Premium ($59/driver)",
+            "$59.00 / $708.00",
+            "$177.00 / $2,124.00",
+            "$295.00 / $3,540.00",
+            "$590.00 / $7,080.00",
+            "$1,180.00 / $14,160.00"
+          ],
+          [
+            "Upper Starter ($40/user, 250 stops)",
+            "$40.00 / $480.00",
+            "$120.00 / $1,440.00",
+            "$200.00 / $2,400.00",
+            "$400.00 / $4,800.00",
+            "$800.00 / $9,600.00"
+          ],
+          [
+            "Upper Pro ($48/user, 500 stops)",
+            "$48.00 / $576.00",
+            "$144.00 / $1,728.00",
+            "$240.00 / $2,880.00",
+            "$480.00 / $5,760.00",
+            "$960.00 / $11,520.00"
+          ],
+          [
+            "Upper Optimize ($71/user, 1,500 stops)",
+            "$71.00 / $852.00",
+            "$213.00 / $2,556.00",
+            "$355.00 / $4,260.00",
+            "$710.00 / $8,520.00",
+            "$1,420.00 / $17,040.00"
+          ],
+          [
+            "Badger Maps Business ($58/user ann.)",
+            "$58.00 / $696.00",
+            "$174.00 / $2,088.00",
+            "$290.00 / $3,480.00",
+            "$580.00 / $6,960.00",
+            "$1,160.00 / $13,920.00"
+          ],
+          [
+            "Badger Maps Enterprise ($95/user ann.)",
+            "$95.00 / $1,140.00",
+            "$285.00 / $3,420.00",
+            "$475.00 / $5,700.00",
+            "$950.00 / $11,400.00",
+            "$1,900.00 / $22,800.00"
+          ],
+          [
+            "Spoke Dispatch Base (<=1,000 stops)",
+            "$125.00 / $1,500.00",
+            "$125.00 / $1,500.00",
+            "$125.00 / $1,500.00",
+            "$125.00 / $1,500.00",
+            "$125.00 / $1,500.00"
+          ],
+          [
+            "Onfleet Launch / Scale (band proxy)",
+            "$619.00 / $7,428.00",
+            "$619.00 / $7,428.00",
+            "$619.00 / $7,428.00",
+            "$619.00 / $7,428.00",
+            "$1,349.00 / $16,188.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "GPS Hardware Payback Check: Bouncie vs Quartix vs Linxup",
+      "paragraphs": [
+        "Looking strictly at recurring monthly fees makes Bouncie look half the price of Quartix and one-third the price of Linxup. Including the $89.99 one-time OBD tracker purchase reverses the Year-1 math against Quartix Info Point ($14/vehicle/mo with no separate hardware fee noted in the catalog).",
+        "At 1 vehicle, Bouncie Year-1 total is $89.99 + (12 × $9.65) = $205.79, compared to Quartix Info Point at $168.00 and Linxup at $300.00. At 3 vehicles, Bouncie drops to $8.35/device/mo: Year-1 is $269.97 + $300.60 = $570.57 vs Quartix at $504.00 and Linxup at $900.00. At 5 vehicles, Bouncie Year-1 is $449.95 + $501.00 = $950.95 vs Quartix at $840.00 and Linxup at $1,500.00. At 10 vehicles, Bouncie Year-1 is $899.90 + $1,002.00 = $1,901.90 vs Quartix at $1,680.00 and Linxup at $3,000.00. At 20 vehicles, Bouncie Year-1 is $1,799.80 + $2,004.00 = $3,803.80 vs Quartix at $3,360.00 and Linxup at $6,000.00.",
+        "From Year 2 onward—assuming zero replacement hardware—Bouncie becomes the lowest-cost tracker by a wide margin: $1,002.00/yr vs $1,680.00/yr for Quartix at 10 vehicles, saving $678/yr (payback on the hardware gap occurs roughly 16 months after deployment). Note that hardware warranties, cellular coverage, and installation rules should always be verified directly before ordering."
+      ]
+    },
+    {
+      "heading": "Flat-Tier vs Per-User Break-Even Points (Worked Math)",
+      "paragraphs": [
+        "Every team growing past three field workers hits a crossover point where linear per-seat fees exceed flat bundles. The table below isolates the exact headcount break-even points inside both field service and route dispatch, assuming job, stop, or delivery caps remain inside the quoted tier."
+      ],
+      "table": {
+        "headers": [
+          "Per-User / Linear Plan",
+          "Flat-Tier / Volume Alternative",
+          "Exact Math Ratio",
+          "Crew Size Where Flat Becomes Cheaper",
+          "Illustrative Spend Difference"
+        ],
+        "rows": [
+          [
+            "Tradify Lite ($47/user)",
+            "ServiceM8 Growing ($79, 150 jobs)",
+            "$79 ÷ $47 = 1.68",
+            "2 techs (if <=150 jobs/mo)",
+            "2 techs: $79 vs $94/mo ($180/yr saved)"
+          ],
+          [
+            "Tradify Lite ($47/user)",
+            "GorillaDesk Growth ($149, <=20)",
+            "$149 ÷ $47 = 3.17",
+            "4 techs (Pro $99 already wins at 3)",
+            "5 techs: $99 Pro vs $235/mo ($1,632/yr saved)"
+          ],
+          [
+            "Tradify Lite ($47/user)",
+            "Kickserv Scale ($199, <=20)",
+            "$199 ÷ $47 = 4.23",
+            "5 techs (Start $60 wins from 2 techs)",
+            "10 techs: $119 Run vs $470/mo ($4,212/yr saved)"
+          ],
+          [
+            "Tradify Lite ($47/user)",
+            "RazorSync Team ($195, <=7)",
+            "$195 ÷ $47 = 4.15",
+            "5 techs",
+            "5 techs: $195 vs $235/mo ($480/yr saved)"
+          ],
+          [
+            "Tradify Lite ($47/user)",
+            "RazorSync Pro ($439, <=20)",
+            "$439 ÷ $47 = 9.34",
+            "10 techs",
+            "20 techs: $439 vs $940/mo ($6,012/yr saved)"
+          ],
+          [
+            "Detrack Pro ($29/driver)",
+            "Spoke Dispatch Base ($125, <=1,000 stops)",
+            "$125 ÷ $29 = 4.31",
+            "5 drivers (if <=1,000 stops/mo)",
+            "10 drivers (1,000 stops): $125 vs $290/mo ($1,980/yr saved)"
+          ],
+          [
+            "OptimoRoute Lite ($35.10/driver)",
+            "Spoke Dispatch Base ($125, <=1,000 stops)",
+            "$125 ÷ $35.10 = 3.56",
+            "4 drivers (if <=1,000 stops/mo)",
+            "10 drivers (1,000 stops): $125 vs $351/mo ($2,712/yr saved)"
+          ],
+          [
+            "Upper Optimize ($71/user)",
+            "Onfleet Launch ($619, 2,500 deliv.)",
+            "$619 ÷ $71 = 8.72",
+            "9 drivers (if <=2,500 deliv./mo)",
+            "10 drivers: $619 vs $710/mo ($1,092/yr saved)"
+          ],
+          [
+            "Badger Maps Business ($58/user)",
+            "Onfleet Launch ($619, 2,500 deliv.)",
+            "$619 ÷ $58 = 10.67",
+            "11 drivers (different use case)",
+            "20 drivers (if <=2,500 deliv.): $619 vs $1,160/mo"
+          ],
+          [
+            "OptimoRoute Lite ($35.10/driver)",
+            "Onfleet Launch ($619, 2,500 deliv.)",
+            "$619 ÷ $35.10 = 17.64",
+            "18 drivers (if <=2,500 deliv./mo)",
+            "20 drivers (2,500 deliv.): $619 vs $702/mo ($996/yr saved)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist Before Signing Any 2026 Contract",
+      "paragraphs": [
+        "Before finalizing a switch, walk through five practical checks so the invoice in month six matches the spreadsheet built during evaluation."
+      ],
+      "bullets": [
+        "Match your real growth bottleneck to the billing unit: residential repair crews with high job counts but few vans watch ServiceM8 and Zoho FSM job/appointment tiers carefully; pool operators track active pool count in Skimmer rather than hires; courier fleets model monthly stop counts before committing to Spoke Dispatch or Onfleet.",
+        "Count office admins, dispatchers, and read-only staff separately: GorillaDesk notes unlimited admin users, whereas per-user tools like Tradify, Smart Service, and Dynamics 365 bill office dispatchers unless a cheaper frontline or free view-only tier applies.",
+        "Verify QuickBooks, SMS, and website add-ons upfront: Pool Office Manager charges +$25/mo for QuickBooks Online sync, Tradify adds $12/mo for Instant Website, and ZenMaid bills SMS separately—always ask for an itemized annual order form.",
+        "Check hardware ownership and exit rules: for OBD trackers like Bouncie ($89.99/unit upfront), confirm whether units transfer cleanly between replacement vans and what cancellation window applies.",
+        "Validate record formats if you serve regulated clients: pest-control chemical logs (Fieldwork), pool chemistry logs (Skimmer, Pool Office Manager), and delivery proof photos (Detrack, Onfleet) help internal recordkeeping, but confirm directly with local regulators or insurers what documentation is required."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which commercial field service software is cheapest for a 5-technician crew in 2026?",
+      "a": "Among published rate cards without stop or location caps, Zoho FSM Standard ($25/mo annual, appointment-tiered) and ZenMaid Grow ($39/mo, SMS extra) carry the lowest monthly fees. For general trade contractors, Kickserv Start ($60/mo for 5 users, with a 20% annual discount noted), ServiceM8 Growing ($79/mo for 150 jobs, unlimited users), and Fieldwork Business ($79/mo) are the lowest flat-tier options. Pool operators with 49 or fewer active pools pay $49/mo on Skimmer with unlimited techs."
+    },
+    {
+      "q": "Does ServiceM8 really stay cheaper as you add technicians?",
+      "a": "Yes—if monthly job volume stays within the tier cap. ServiceM8 paid plans include unlimited users and scale by jobs rather than seat count (Starter $29/mo for 50 jobs, Growing $79/mo for 150 jobs, Premium $149/mo, Premium Plus $349/mo). A 10-tech commercial contractor handling 40 large installations per month stays far cheaper than a 3-tech repair team completing 200 small service calls."
+    },
+    {
+      "q": "Why does Smart Service cost $548.25/mo for a solo contractor?",
+      "a": "Smart Service publishes a 5-user baseline minimum on its Standard plan ($109.65/user/mo billed annually, or $6,579/yr for 5 users; $129/user/mo billed monthly, or $645/mo for 5 users). Crews with 1 to 4 users still pay for 5 seats until they exceed that baseline."
+    },
+    {
+      "q": "When does Spoke Dispatch beat per-driver route planners like OptimoRoute or Detrack?",
+      "a": "At 1,000 monthly stops or fewer, Spoke Dispatch Base ($125/mo) beats OptimoRoute Lite ($35.10/driver/mo) starting at 4 drivers ($140.40/mo) and beats Detrack Pro ($29/driver/mo) starting at 5 drivers ($145/mo). Past 1,000 stops, add $0.04 per extra stop—so 2,500 stops equals $185/mo ($2,220/yr), still cheaper than 6 drivers on OptimoRoute Lite ($210.60/mo) or 7 drivers on Detrack Pro ($203/mo)."
+    },
+    {
+      "q": "Is Bouncie cheaper than Quartix and Linxup once hardware is included?",
+      "a": "Not in Year 1 when compared to Quartix Info Point ($14/vehicle/mo). Because Bouncie requires $89.99 one-time OBD hardware per vehicle, Year 1 at 10 vehicles totals $1,901.90 vs Quartix at $1,680.00. However, Bouncie undercuts Linxup ($3,000/yr at 10 vehicles) even in Year 1, and from Year 2 onward Bouncie's $1,002/yr recurring fee saves $678/yr versus Quartix at 10 vehicles."
+    },
+    {
+      "q": "Do these route apps replace commercial fleet maintenance or GPS tracking?",
+      "a": "Not necessarily. Dedicated GPS trackers (Bouncie, Quartix, Linxup) record locations and trip logs but do not build multi-stop delivery sequences. Pure route planners (Upper Route Planner, EasyRoutes, Badger Maps) optimize stops without hardwired engine diagnostics. Check CrewKnot's fleet maintenance guide separately if you also need vehicle service intervals and inspection logs."
+    },
+    {
+      "q": "How many vendors are quote-only or open source in these two categories?",
+      "a": "Beyond the 26 commercial rate cards covered here, CrewKnot tracks 40 quote-only vendors (22 in field service and 18 in route and dispatch) that do not publish fixed USD pricing, plus 8 active open-source projects (3 field service and 5 route and dispatch) with $0 software licensing and separate hosting and support costs."
+    }
+  ],
+  "sources": [
+    { "label": "ServiceM8 Official Pricing", "url": "https://www.servicem8.com/pricing" },
+    { "label": "Tradify Official Pricing", "url": "https://www.tradifyhq.com/pricing" },
+    { "label": "GorillaDesk Official Pricing", "url": "https://gorilladesk.com/pricing/" },
+    { "label": "Kickserv Official Pricing", "url": "https://www.kickserv.com/pricing" },
+    { "label": "ZenMaid Official Pricing", "url": "https://get.zenmaid.com/pricing" },
+    { "label": "Fieldwork Official Pricing", "url": "https://fieldworkhq.com/pricing/" },
+    { "label": "RazorSync Official Pricing", "url": "https://www.razorsync.com/pricing/" },
+    { "label": "LMN Official Pricing", "url": "https://granum.com/lmn/pricing/" },
+    { "label": "Skimmer Official Pricing", "url": "https://www.getskimmer.com/pricing" },
+    { "label": "Pool Office Manager Official Pricing", "url": "https://poolofficemanager.com/pricing" },
+    { "label": "Swept Official Plan Comparison", "url": "https://sweptworks.com/compare-plans" },
+    { "label": "CleanGuru Official Plans & Pricing", "url": "https://www.cleanguru.com/plans-pricing/" },
+    { "label": "Smart Service Official Pricing", "url": "https://www.smartservice.com/pricing" },
+    { "label": "Zoho FSM Official Pricing", "url": "https://www.zoho.com/fsm/pricing.html" },
+    { "label": "Microsoft Dynamics 365 Field Service Pricing", "url": "https://www.microsoft.com/en-us/dynamics-365/products/field-service/pricing" },
+    { "label": "OptimoRoute Official Pricing", "url": "https://optimoroute.com/pricing/" },
+    { "label": "Onfleet Official Pricing", "url": "https://onfleet.com/pricing" },
+    { "label": "Spoke Dispatch Official Pricing", "url": "https://spoke.com/dispatch/pricing" },
+    { "label": "Upper Route Planner Official Pricing", "url": "https://www.upperinc.com/pricing/" },
+    { "label": "Detrack Official Pricing", "url": "https://www.detrack.com/pricing/" },
+    { "label": "Badger Maps Official Pricing", "url": "https://www.badgermapping.com/pricing/" },
+    { "label": "Linxup Official Pricing", "url": "https://www.linxup.com/pricing" },
+    { "label": "Bouncie Official Pricing", "url": "https://www.bouncie.com/pricing" },
+    { "label": "Quartix Official Pricing", "url": "https://www.quartix.com/pricing/" },
+    { "label": "SmartRoutes Official Pricing", "url": "https://smartroutes.io/pricing/" },
+    { "label": "EasyRoutes Official Pricing", "url": "https://easyroutes.app/pricing" }
+  ]
+}

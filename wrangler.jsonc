@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "crew-knot-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "crew-knot-dir-dev",
+      "routes": [{ "pattern": "crewknot-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "094e3c93102361f4b09a1c143eefff09"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "crew-knot-dir-db-dev",
+          "database_id": "3a78b805-229d-4852-b29e-c2282cb38da5"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "crew-knot-dir",
+      "routes": [{ "pattern": "crewknot.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["29 8 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "094e3c93102361f4b09a1c143eefff09"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "crew-knot-dir-db",
+          "database_id": "3f16cf6e-43c3-4834-9e41-58608fe42d8a"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

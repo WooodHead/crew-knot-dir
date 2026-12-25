@@ -1,0 +1,545 @@
+{
+  "slug": "open-source-cmms-dispatch-and-fleet-guide-2026",
+  "title": "Open-Source CMMS, Dispatch, Equipment & Fleet Maintenance Guide (2026)",
+  "subtitle": "All 21 verified GitHub repositories across five operational categories, with exact raw licenses, star counts, push dates, license trade-offs, and realistic self-hosting cost caveats.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "GitHub repository names, raw licenses, star counts, push dates, and source URLs reflect CrewKnot's snapshot verified on 2026-12-25. License cost is $0 for self-hosted source code, while hosting, backup, hardware, mobile packaging, and labor figures are illustrative planning ranges rather than vendor quotes. This guide does not constitute legal advice on open-source license compliance, safety-compliance approval, inspection sign-off, or engineering certification.",
+  "sections": [
+    {
+      "heading": "Executive Summary: $0 License Does Not Mean $0 Total Cost",
+      "paragraphs": [
+        "CrewKnot's verified 2026-12-25 catalog tracks 21 open-source repositories spanning field-service scheduling (3), CMMS and maintenance (3), equipment and spare-parts tracking (7), route dispatch and GPS telemetry (5), and fleet maintenance (3). Together, those 21 repositories represent 138,442 GitHub stars.",
+        "Twenty of the 21 projects received upstream commits between November and December 2026, showing strong maintenance momentum. One exception stands out: Hammond (akhilrex/hammond, 590 stars, AGPL-3.0) records a last push date of 2023-01-30, so buyers evaluating vehicle expense trackers should factor in nearly four years of upstream inactivity before deploying it in production."
+      ],
+      "bullets": [
+        "Permissive licenses (11 of 21 repos): 6 MIT, 3 Apache-2.0, and 2 BSD-2-Clause projects allow commercial internal use and closed-source modifications with standard attribution notices.",
+        "Copyleft licenses (10 of 21 repos): 8 AGPL-3.0, 1 GPL-3.0, and 1 EPL-1.0 projects carry source-sharing obligations when modified code is distributed or—under AGPL-3.0—served to users over a network.",
+        "No single repo replaces a full commercial suite: contractors typically pair a scheduling tool (Cal.com) or CMMS (Atlas CMMS) with an asset registry (Snipe-IT or InvenTree) and GPS telemetry (Traccar + Traccar Web).",
+        "Real break-even hinges on IT labor: for fleets of 5 to 15 vehicles or small shops without a technical administrator, low-priced SaaS plans (Simply Fleet Basic at $3/veh/mo, Fleetio Essential annual at $4/veh/mo, Shelf Plus at $190/yr) routinely beat self-hosting once patching and backup hours are priced."
+      ]
+    },
+    {
+      "heading": "Category 1: Field Service Scheduling & Dispatch Extensions (3 Repositories)",
+      "paragraphs": [
+        "Scheduling tools solve booking intake, technician time slots, and customer calendars, rather than invoicing or spare-parts inventory. Notice one catalog identifier detail for Cal.com: the verified catalog stores repo identifier calcom/cal.com while linking its GitHub source URL to https://github.com/calcom/cal.diy under MIT (51,078 stars, pushed 2026-12-23). Verify repository layout and any enterprise modules directly before deploying."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Repository",
+          "Raw License",
+          "Stars",
+          "Last Push",
+          "Best Operational Fit"
+        ],
+        "rows": [
+          [
+            "Cal.com",
+            "calcom/cal.com",
+            "MIT",
+            "51,078",
+            "2026-12-23",
+            "Scheduling infrastructure for service bookings and dispatch slots (source URL: github.com/calcom/cal.diy)."
+          ],
+          [
+            "Easy!Appointments",
+            "alextselegidis/easyappointments",
+            "GPL-3.0",
+            "4,566",
+            "2026-12-21",
+            "Straightforward self-hosted appointment and service visit scheduling web app."
+          ],
+          [
+            "Odoo Field Service (OCA)",
+            "OCA/field-service",
+            "AGPL-3.0",
+            "214",
+            "2026-12-21",
+            "Community Odoo modules for orders, routes, and territories if you already run Odoo."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category 2: CMMS & Preventive Maintenance (3 Repositories)",
+      "paragraphs": [
+        "Standalone open-source CMMS options are smaller by star count than IT asset trackers, yet all three listed repositories pushed updates between 2026-12-17 and 2026-12-24. Teams choosing Odoo Maintenance (OCA) gain ERP integration across purchasing and inventory at the cost of managing an entire Odoo deployment; Liberu CMMS targets PHP/Laravel shops comfortable with Filament."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Repository",
+          "Raw License",
+          "Stars",
+          "Last Push",
+          "Best Operational Fit"
+        ],
+        "rows": [
+          [
+            "Atlas CMMS",
+            "Grashjs/cmms",
+            "AGPL-3.0",
+            "906",
+            "2026-12-24",
+            "Self-hosted web and mobile CMMS for work orders and preventive maintenance."
+          ],
+          [
+            "Odoo Maintenance (OCA)",
+            "OCA/maintenance",
+            "AGPL-3.0",
+            "119",
+            "2026-12-17",
+            "Equipment lifecycle and maintenance extensions inside an existing Odoo stack."
+          ],
+          [
+            "Liberu CMMS",
+            "liberusoftware/project-maintenance-laravel-php-filament",
+            "MIT",
+            "77",
+            "2026-12-22",
+            "Laravel and Filament CMMS for teams wanting MIT licensing and PHP customization."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category 3: Equipment Tracking, Tool Cribs & Spare Parts (7 Repositories)",
+      "paragraphs": [
+        "Equipment and inventory tracking is the deepest open-source segment in CrewKnot's catalog, totaling 7 active repositories and 45,910 combined stars. Choose by what you count: serialized tools assigned to people (Snipe-IT, Homebox), spare parts and consumables with bills of material or bins (InvenTree, Part-DB, Grocy), flexible custom catalogs (Koillection), or multi-site supply chain stock (OpenBoxes)."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Repository",
+          "Raw License",
+          "Stars",
+          "Last Push",
+          "Best Operational Fit"
+        ],
+        "rows": [
+          [
+            "Snipe-IT",
+            "grokability/snipe-it",
+            "AGPL-3.0",
+            "15,426",
+            "2026-12-21",
+            "Mature QR-labeled asset tracking, custody check-out/in, and audit history."
+          ],
+          [
+            "Grocy",
+            "grocy/grocy",
+            "MIT",
+            "9,807",
+            "2026-12-20",
+            "Lightweight consumables, stock, and chore/battery reminder tracking."
+          ],
+          [
+            "InvenTree",
+            "inventree/InvenTree",
+            "MIT",
+            "8,255",
+            "2026-12-25",
+            "Spare-parts and inventory control with barcode workflows and permissive MIT license."
+          ],
+          [
+            "Homebox",
+            "sysadminsmedia/homebox",
+            "AGPL-3.0",
+            "8,206",
+            "2026-12-17",
+            "Fast, minimal QR equipment organizer for very small shops or storerooms."
+          ],
+          [
+            "Part-DB",
+            "Part-DB/Part-DB-server",
+            "AGPL-3.0",
+            "1,894",
+            "2026-12-24",
+            "Electronic and maintenance spare-parts component manager with detailed specs."
+          ],
+          [
+            "Koillection",
+            "benjaminjonard/koillection",
+            "MIT",
+            "1,372",
+            "2026-12-24",
+            "General asset and equipment catalog manager with customizable fields."
+          ],
+          [
+            "OpenBoxes",
+            "openboxes/openboxes",
+            "EPL-1.0",
+            "950",
+            "2026-12-23",
+            "Multi-warehouse supply chain and parts stock platform under Eclipse Public License 1.0."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category 4: Route Dispatch, Optimization & GPS Servers (5 Repositories)",
+      "paragraphs": [
+        "Routing and GPS stacks demand significantly more engineering attention than a QR tool crib. Traccar ingests telemetry from 200+ vehicle and asset trackers; OSRM and GraphHopper serve road-network travel times over OpenStreetMap extracts; VROOM solves multi-stop vehicle routing problems on top of OSRM or GraphHopper; Fleetbase provides modular logistics and dispatch workflows."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Repository",
+          "Raw License",
+          "Stars",
+          "Last Push",
+          "Best Operational Fit"
+        ],
+        "rows": [
+          [
+            "Traccar",
+            "traccar/traccar",
+            "Apache-2.0",
+            "8,407",
+            "2026-12-24",
+            "Core GPS tracking server supporting 200+ commercial vehicle and asset tracker protocols."
+          ],
+          [
+            "OSRM",
+            "Project-OSRM/osrm-backend",
+            "BSD-2-Clause",
+            "8,318",
+            "2026-12-24",
+            "High-speed C++ routing engine over OpenStreetMap road networks (RAM-heavy preprocessing)."
+          ],
+          [
+            "GraphHopper",
+            "graphhopper/graphhopper",
+            "Apache-2.0",
+            "6,865",
+            "2026-12-22",
+            "Java route planning and vehicle routing engine over OpenStreetMap data."
+          ],
+          [
+            "Fleetbase",
+            "fleetbase/fleetbase",
+            "AGPL-3.0",
+            "5,185",
+            "2026-12-24",
+            "Modular logistics, dispatch, and fleet operations platform."
+          ],
+          [
+            "VROOM",
+            "VROOM-Project/vroom",
+            "BSD-2-Clause",
+            "1,957",
+            "2026-12-23",
+            "Multi-stop route optimization solver typically paired with OSRM or GraphHopper."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category 5: Fleet Maintenance & GPS Dashboards (3 Repositories)",
+      "paragraphs": [
+        "All three repositories in the fleet-maintenance category solve narrower pieces of the stack than Fleetio or RTA Fleet. LubeLogger handles vehicle service history, fuel logs, and reminders cleanly for small garages; Traccar Web supplies the live map dashboard frontend paired with Traccar server. Hammond remains listed in our 2026-12-25 catalog with 590 stars, yet its last push date of 2023-01-30 makes it a poor choice for new production rollouts unless your team plans to maintain its own fork."
+      ],
+      "table": {
+        "headers": [
+          "Project",
+          "Repository",
+          "Raw License",
+          "Stars",
+          "Last Push",
+          "Best Operational Fit"
+        ],
+        "rows": [
+          [
+            "LubeLogger",
+            "hargata/lubelog",
+            "MIT",
+            "3,035",
+            "2026-11-19",
+            "Self-hosted vehicle service history, fuel logs, and maintenance reminders."
+          ],
+          [
+            "Traccar Web",
+            "traccar/traccar-web",
+            "Apache-2.0",
+            "1,215",
+            "2026-12-24",
+            "Modern fleet GPS dashboard frontend paired with Traccar server."
+          ],
+          [
+            "Hammond",
+            "akhilrex/hammond",
+            "AGPL-3.0",
+            "590",
+            "2023-01-30",
+            "Stale upstream warning: last pushed 2023-01-30; evaluate LubeLogger before adopting."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "License Trade-Offs: AGPL-3.0 vs GPL-3.0 vs EPL-1.0 vs Apache-2.0, MIT & BSD-2-Clause",
+      "paragraphs": [
+        "Raw license terms matter most when your team plans to customize source code, embed a routing engine inside a commercial product, or offer a portal to external subcontractors and customers. Internal, unmodified deployment rarely creates friction—custom SaaS distribution and proprietary extensions do."
+      ],
+      "table": {
+        "headers": [
+          "Raw License",
+          "Repos in Catalog",
+          "Projects",
+          "Key Operational & Commercial Trade-Off"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "8",
+            "Snipe-IT, Homebox, Part-DB, Fleetbase, Atlas CMMS, Hammond, OCA/field-service, OCA/maintenance",
+            "Strong network copyleft. If you modify the software and allow users to interact with it over a network (including customer portals or hosted SaaS), you generally must offer the modified source under AGPL-3.0."
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "Easy!Appointments",
+            "Strong distribution copyleft without AGPL's network clause. Distributed modified versions must stay GPL-3.0; running unmodified or privately hosted web instances typically avoids distributing binaries."
+          ],
+          [
+            "EPL-1.0",
+            "1",
+            "OpenBoxes",
+            "Weak file-level copyleft. Changes to existing EPL-1.0 source files must be released under EPL-1.0 when distributed, whereas separate modules often remain independently licensed. Confirm boundary rules with counsel."
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "Traccar, Traccar Web, GraphHopper",
+            "Permissive license with explicit patent grant. Commercial modification and closed-source integration allowed provided license, copyright, notice files, and change notices are preserved."
+          ],
+          [
+            "MIT",
+            "6",
+            "Cal.com, Grocy, InvenTree, LubeLogger, Koillection, Liberu CMMS",
+            "Minimal permissive license. Permits commercial use, modification, and closed distribution as long as copyright and permission notices stay intact."
+          ],
+          [
+            "BSD-2-Clause",
+            "2",
+            "OSRM, VROOM",
+            "Minimal permissive license suited for embedding high-performance routing/optimization backends into proprietary dispatch software with notice preservation."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Realistic Self-Hosting Cost Caveats (Illustrative Planning Ranges vs Verified Commercial Benchmarks)",
+      "paragraphs": [
+        "Every open-source repo in this guide carries a $0 software license fee, yet running dependable field infrastructure costs real money every month. The infrastructure ranges below are illustrative planning estimates—not vendor quotes—so operations leaders can compare against verified 2026-12-25 commercial SaaS rates before committing staff time."
+      ],
+      "bullets": [
+        "VPS and compute sizing (illustrative ranges): Lightweight containers (LubeLogger, Homebox, Grocy, Koillection) run comfortably on modest single-node servers (~$10–$40/mo). Multi-service stacks (Snipe-IT, InvenTree, Atlas CMMS, Fleetbase, Odoo, Traccar) typically require managed databases, staging instances, and headroom (~$40–$180/mo). Regional OpenStreetMap preprocessing for OSRM or GraphHopper spikes RAM dramatically during builds, adding extra compute or separate build servers.",
+        "Mobile clients and field ergonomics: Browser-based apps and PWAs work on Wi-Fi, yet offline basement/rural work orders, push alerts, and native QR/camera scanning often trail polished commercial iOS/Android apps. Packaging custom mobile builds requires Apple/Google developer accounts and ongoing app-store maintenance.",
+        "GPS hardware and cellular SIM plans: Self-hosting Traccar removes per-vehicle software fees, not physical trackers or cellular IoT data. Compare total Year-1 spend against verified commercial GPS benchmarks: Bouncie ($8.35/device/mo for 3+ devices plus $89.99 one-time OBD hardware), Quartix Info Point ($14/vehicle/mo), and Linxup Vehicle GPS ($25/vehicle/mo, $0 hardware; asset trackers $15/tracker/mo).",
+        "Backups, SSL, and monitoring (illustrative ranges): Off-site encrypted backups, reverse proxy/TLS automation, uptime alerts, and quarterly restore drills typically add ~$10–$50/mo plus staff discipline. Skipping restore tests turns a single disk failure into lost maintenance history.",
+        "Maintenance labor is usually the dominant line item (illustrative): Applying OS patches, container upgrades, database migrations, and user support commonly takes 3–8 hours/month for simple apps or 10–20+ hours/month for multi-service dispatch stacks. At an illustrative loaded internal rate of $60–$120/hr, just 5 hours/month equals $300–$600/mo ($3,600–$7,200/yr) in labor alone."
+      ]
+    },
+    {
+      "heading": "Break-Even Comparison: Self-Hosting vs Verified 2026 Commercial Rates",
+      "paragraphs": [
+        "The table below pairs exact 2026-12-25 commercial annual subscriptions against an illustrative lean self-hosted budget (compute, backups, and 5 hours/month of admin time at $75/hr = $375/mo, or $4,500/yr, excluding GPS hardware/SIMs and initial migration). Adjust the hourly rate to match your actual staff—if you already employ a full-time Linux administrator with spare capacity, cash outlay shifts sharply in favor of self-hosting."
+      ],
+      "table": {
+        "headers": [
+          "Scenario",
+          "Verified Commercial Option (2026-12-25)",
+          "Commercial Annual Cost",
+          "Illustrative Self-Hosted Stack & Caveat"
+        ],
+        "rows": [
+          [
+            "5 vehicles, 3 users",
+            "Simply Fleet Free (<=5 vehicles, 3 users)",
+            "$0/yr",
+            "LubeLogger saves $0 in license fees; SaaS wins on maintenance labor."
+          ],
+          [
+            "15 vehicles, PM logs",
+            "Simply Fleet Basic ($3/veh) / Fleetio Essential Annual ($4/veh)",
+            "$540/yr – $720/yr",
+            "VPS + backups + 5 hrs/mo IT labor (~$375–$425/mo illustrative) exceeds SaaS by 5×–9× unless admin time is sunk."
+          ],
+          [
+            "30 vehicles, GPS + PM",
+            "Fleetio Essential ($1,440/yr) + Bouncie 30 units ($3,006/yr yr2; +$2,699.70 OBD yr1)",
+            "$4,446/yr recurring ($7,145.70 yr1)",
+            "Traccar + LubeLogger removes software fees; you still buy 30 trackers, 30 SIMs, VPS, and manage upgrades."
+          ],
+          [
+            "75 vehicles, unlim. users",
+            "RTA Fleet Standard ($6/asset/mo annual)",
+            "$5,400/yr",
+            "Near break-even against moderate IT labor; self-hosted stack still lacks turnkey vendor support."
+          ],
+          [
+            "150 vehicles, Fleetio Essential",
+            "Fleetio Essential Annual ($4/veh/mo)",
+            "$7,200/yr",
+            "At 150 vehicles (and higher on Pro $12,600/yr or Premium $18,000/yr), self-hosting Traccar + Snipe-IT/Atlas CMMS starts saving real cash if IT ops already exist."
+          ],
+          [
+            "500 tools, QR check-out",
+            "Sortly Advanced ($288/yr) / GoCodes ($1,100/yr)",
+            "$288/yr – $1,100/yr",
+            "Snipe-IT or InvenTree wins mainly on custom integrations, unlimited staff, or strict data residency—not raw Year-1 cash savings for tiny teams."
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which of the 21 open-source repositories are permissive enough for closed-source commercial integration?",
+      "a": "Eleven repositories carry permissive licenses in our 2026-12-25 snapshot: MIT (Cal.com, Grocy, InvenTree, LubeLogger, Koillection, Liberu CMMS), Apache-2.0 (Traccar, Traccar Web, GraphHopper), and BSD-2-Clause (OSRM, VROOM). Always preserve copyright/notice files and confirm exact license terms directly with legal counsel before commercial distribution."
+    },
+    {
+      "q": "Does AGPL-3.0 prevent a contractor from self-hosting Snipe-IT or Atlas CMMS internally?",
+      "a": "Generally no—unmodified internal use does not forbid running AGPL-3.0 tools inside your company. Obligations arise when you modify the code and let users interact with it over a network (such as external customers, subcontractors, or a commercial SaaS). Have legal counsel review any modified deployment."
+    },
+    {
+      "q": "Is Hammond still safe to deploy in 2026?",
+      "a": "Exercise caution. Hammond (akhilrex/hammond, 590 stars, AGPL-3.0) shows a last push date of 2023-01-30 in CrewKnot's 2026-12-25 snapshot. Unless you plan to audit and patch its dependencies internally, LubeLogger (MIT, 3,035 stars, pushed 2026-11-19) is the far fresher self-hosted vehicle log option."
+    },
+    {
+      "q": "Which open-source projects combine to replace a commercial GPS and dispatch suite?",
+      "a": "A common composable stack pairs Traccar (Apache-2.0 GPS server) and Traccar Web (Apache-2.0 dashboard) for live telemetry, OSRM (BSD-2-Clause) or GraphHopper (Apache-2.0) for road-network matrices, and VROOM (BSD-2-Clause) for multi-stop route optimization. Expect non-trivial RAM and ops setup for map preprocessing."
+    },
+    {
+      "q": "Why does Cal.com show repo calcom/cal.com alongside a cal.diy GitHub URL?",
+      "a": "CrewKnot's 2026-12-25 catalog snapshot stores calcom/cal.com as the repository identifier while recording https://github.com/calcom/cal.diy as the active source URL (MIT, 51,078 stars, pushed 2026-12-23). Review the exact repository license and directory tree you pull before building around it."
+    },
+    {
+      "q": "At what fleet size does self-hosting usually beat commercial SaaS pricing?",
+      "a": "If you pay IT labor purely to run the server, tiny fleets (5–30 vehicles) almost always spend less on Simply Fleet ($0–$90/mo) or Fleetio Essential annual ($20–$120/mo). Self-hosting begins paying off financially around 75–150+ vehicles—especially compared with Fleetio Pro ($12,600/yr at 150 vehicles) or Premium ($18,000/yr)—or when strict data residency and custom API control outweigh maintenance labor."
+    },
+    {
+      "q": "Do self-hosted CMMS or vehicle logs replace statutory inspections or legal compliance review?",
+      "a": "No. Open-source software stores records and automates reminders, but it provides no warranty of compliance, no safety approval, no statutory inspection sign-off, and no engineering certification. Likewise, this guide is educational and does not constitute legal advice on AGPL-3.0, GPL-3.0, or EPL-1.0 compliance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cal.com (calcom/cal.com via cal.diy)",
+      "url": "https://github.com/calcom/cal.diy"
+    },
+    {
+      "label": "Easy!Appointments (alextselegidis/easyappointments)",
+      "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+      "label": "Odoo Field Service (OCA/field-service)",
+      "url": "https://github.com/OCA/field-service"
+    },
+    {
+      "label": "Snipe-IT (grokability/snipe-it)",
+      "url": "https://github.com/grokability/snipe-it"
+    },
+    {
+      "label": "Grocy (grocy/grocy)",
+      "url": "https://github.com/grocy/grocy"
+    },
+    {
+      "label": "InvenTree (inventree/InvenTree)",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "Homebox (sysadminsmedia/homebox)",
+      "url": "https://github.com/sysadminsmedia/homebox"
+    },
+    {
+      "label": "Part-DB (Part-DB/Part-DB-server)",
+      "url": "https://github.com/Part-DB/Part-DB-server"
+    },
+    {
+      "label": "Koillection (benjaminjonard/koillection)",
+      "url": "https://github.com/benjaminjonard/koillection"
+    },
+    {
+      "label": "OpenBoxes (openboxes/openboxes)",
+      "url": "https://github.com/openboxes/openboxes"
+    },
+    {
+      "label": "Traccar (traccar/traccar)",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "OSRM (Project-OSRM/osrm-backend)",
+      "url": "https://github.com/Project-OSRM/osrm-backend"
+    },
+    {
+      "label": "GraphHopper (graphhopper/graphhopper)",
+      "url": "https://github.com/graphhopper/graphhopper"
+    },
+    {
+      "label": "Fleetbase (fleetbase/fleetbase)",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "VROOM (VROOM-Project/vroom)",
+      "url": "https://github.com/VROOM-Project/vroom"
+    },
+    {
+      "label": "LubeLogger (hargata/lubelog)",
+      "url": "https://github.com/hargata/lubelog"
+    },
+    {
+      "label": "Traccar Web (traccar/traccar-web)",
+      "url": "https://github.com/traccar/traccar-web"
+    },
+    {
+      "label": "Hammond (akhilrex/hammond)",
+      "url": "https://github.com/akhilrex/hammond"
+    },
+    {
+      "label": "Atlas CMMS (Grashjs/cmms)",
+      "url": "https://github.com/Grashjs/cmms"
+    },
+    {
+      "label": "Odoo Maintenance (OCA/maintenance)",
+      "url": "https://github.com/OCA/maintenance"
+    },
+    {
+      "label": "Liberu CMMS (liberusoftware/project-maintenance-laravel-php-filament)",
+      "url": "https://github.com/liberusoftware/project-maintenance-laravel-php-filament"
+    },
+    {
+      "label": "Simply Fleet Pricing (Benchmark)",
+      "url": "https://www.simplyfleet.app/pricing-plan"
+    },
+    {
+      "label": "Fleetio Pricing (Benchmark)",
+      "url": "https://www.fleetio.com/pricing"
+    },
+    {
+      "label": "RTA Fleet Pricing (Benchmark)",
+      "url": "https://rtafleet.com/pricing"
+    },
+    {
+      "label": "Sortly Pricing (Benchmark)",
+      "url": "https://www.sortly.com/pricing/"
+    },
+    {
+      "label": "GoCodes Pricing (Benchmark)",
+      "url": "https://gocodes.com/pricing/"
+    },
+    {
+      "label": "Bouncie Pricing (GPS Benchmark)",
+      "url": "https://www.bouncie.com/pricing"
+    },
+    {
+      "label": "Linxup Pricing (GPS Benchmark)",
+      "url": "https://www.linxup.com/pricing"
+    },
+    {
+      "label": "Quartix Pricing (GPS Benchmark)",
+      "url": "https://www.quartix.com/pricing/"
+    }
+  ]
+}

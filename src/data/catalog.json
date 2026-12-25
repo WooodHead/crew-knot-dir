@@ -1,0 +1,2580 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "housecall-pro",
+      "name": "Housecall Pro",
+      "url": "https://www.housecallpro.com",
+      "pricingUrl": "https://www.housecallpro.com/pricing/",
+      "cat": "field-service",
+      "desc": "All-in-one dispatch, estimates, and payments for HVAC, plumbing, and electrical crews.",
+      "model": "quote"
+    },
+    {
+      "slug": "servicetitan",
+      "name": "ServiceTitan",
+      "url": "https://www.servicetitan.com",
+      "pricingUrl": "https://www.servicetitan.com/pricing",
+      "cat": "field-service",
+      "desc": "Enterprise field service platform for multi-truck residential and commercial trades.",
+      "model": "quote"
+    },
+    {
+      "slug": "workiz",
+      "name": "Workiz",
+      "url": "https://www.workiz.com",
+      "pricingUrl": "https://www.workiz.com/pricing/",
+      "cat": "field-service",
+      "desc": "Job scheduling, dispatching, invoicing, and phone automation for service teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "servicem8",
+      "name": "ServiceM8",
+      "url": "https://www.servicem8.com",
+      "pricingUrl": "https://www.servicem8.com/pricing",
+      "cat": "field-service",
+      "desc": "Job management app for trades and field contractors with iOS-first workflows.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Growing / Premium",
+        "annualMonthly": 29.0,
+        "monthlyRate": 29.0,
+        "bands": [
+          {
+            "upTo": 3,
+            "annualMonthly": 29.0,
+            "monthlyRate": 29.0
+          },
+          {
+            "upTo": 8,
+            "annualMonthly": 79.0,
+            "monthlyRate": 79.0
+          },
+          {
+            "upTo": 15,
+            "annualMonthly": 149.0,
+            "monthlyRate": 149.0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 349.0,
+            "monthlyRate": 349.0
+          }
+        ],
+        "freeTier": true,
+        "note": "Free tier (1 user / 30 jobs). Paid tiers include unlimited users scaled by jobs: Starter $29 (50 jobs), Growing $79 (150), Premium $149, Premium Plus $349.",
+        "sourceUrl": "https://www.servicem8.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tradify",
+      "name": "Tradify",
+      "url": "https://www.tradifyhq.com",
+      "pricingUrl": "https://www.tradifyhq.com/pricing",
+      "cat": "field-service",
+      "desc": "Job tracking, quotes, timesheets, and invoicing built for trade businesses.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Lite",
+        "annualMonthly": 47.0,
+        "monthlyRate": 47.0,
+        "note": "Lite $47/user/mo; Pro $51/user/mo. Instant Website add-on $12/mo.",
+        "sourceUrl": "https://www.tradifyhq.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fieldpulse",
+      "name": "FieldPulse",
+      "url": "https://www.fieldpulse.com",
+      "pricingUrl": "https://www.fieldpulse.com/pricing",
+      "cat": "field-service",
+      "desc": "Customizable FSM software covering dispatch, estimates, forms, and customer portals.",
+      "model": "quote"
+    },
+    {
+      "slug": "gorilladesk",
+      "name": "GorillaDesk",
+      "url": "https://gorilladesk.com",
+      "pricingUrl": "https://gorilladesk.com/pricing/",
+      "cat": "field-service",
+      "desc": "Scheduling, routing, and billing for pest control, lawn, and pool service companies.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 49.0,
+        "monthlyRate": 49.0,
+        "bands": [
+          {
+            "upTo": 1,
+            "annualMonthly": 49.0,
+            "monthlyRate": 49.0
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 99.0,
+            "monthlyRate": 99.0
+          },
+          {
+            "upTo": 20,
+            "annualMonthly": 149.0,
+            "monthlyRate": 149.0
+          }
+        ],
+        "note": "Basic $49/mo, Pro $99/mo, Growth $149/mo (unlimited admin users).",
+        "sourceUrl": "https://gorilladesk.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "kickserv",
+      "name": "Kickserv",
+      "url": "https://www.kickserv.com",
+      "pricingUrl": "https://www.kickserv.com/pricing",
+      "cat": "field-service",
+      "desc": "Field service job tracking, dispatch calendars, and QuickBooks sync.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Start / Run / Scale",
+        "annualMonthly": 60.0,
+        "monthlyRate": 60.0,
+        "bands": [
+          {
+            "upTo": 5,
+            "annualMonthly": 60.0,
+            "monthlyRate": 60.0
+          },
+          {
+            "upTo": 10,
+            "annualMonthly": 119.0,
+            "monthlyRate": 119.0
+          },
+          {
+            "upTo": 20,
+            "annualMonthly": 199.0,
+            "monthlyRate": 199.0
+          }
+        ],
+        "note": "Start $60/mo (5 users), Run $119/mo (10 users), Scale $199/mo (20 users); 20% annual discount available.",
+        "sourceUrl": "https://www.kickserv.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fieldedge",
+      "name": "FieldEdge",
+      "url": "https://fieldedge.com",
+      "pricingUrl": "https://fieldedge.com/pricing/",
+      "cat": "field-service",
+      "desc": "Dispatch board, service agreements, and pricebook tools for mechanical contractors.",
+      "model": "quote"
+    },
+    {
+      "slug": "buildops",
+      "name": "BuildOps",
+      "url": "https://buildops.com",
+      "pricingUrl": "https://buildops.com/pricing/",
+      "cat": "field-service",
+      "desc": "Commercial contractor platform for dispatch, assets, and preventive maintenance.",
+      "model": "quote"
+    },
+    {
+      "slug": "zenmaid",
+      "name": "ZenMaid",
+      "url": "https://www.zenmaid.com",
+      "pricingUrl": "https://get.zenmaid.com/pricing",
+      "cat": "field-service",
+      "desc": "Scheduling, recurring bookings, and crew payroll helpers for maid services.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Grow / Pro",
+        "annualMonthly": 19.0,
+        "monthlyRate": 19.0,
+        "bands": [
+          {
+            "upTo": 1,
+            "annualMonthly": 19.0,
+            "monthlyRate": 19.0
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 39.0,
+            "monthlyRate": 39.0
+          },
+          {
+            "upTo": 20,
+            "annualMonthly": 49.0,
+            "monthlyRate": 49.0
+          }
+        ],
+        "note": "Starter $19/mo, Grow $39/mo, Pro $49/mo (SMS billed separately).",
+        "sourceUrl": "https://get.zenmaid.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "jobnimbus",
+      "name": "JobNimbus",
+      "url": "https://www.jobnimbus.com",
+      "pricingUrl": "https://www.jobnimbus.com/pricing/",
+      "cat": "field-service",
+      "desc": "CRM and job workflow board for roofing, exterior, and specialty contractors.",
+      "model": "quote"
+    },
+    {
+      "slug": "service-fusion",
+      "name": "Service Fusion",
+      "url": "https://www.servicefusion.com",
+      "pricingUrl": "https://www.servicefusion.com/pricing/",
+      "cat": "field-service",
+      "desc": "Unlimited-user dispatch, estimates, and fleet GPS for HVAC and plumbing teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "fieldwork",
+      "name": "Fieldwork",
+      "url": "https://fieldworkhq.com",
+      "pricingUrl": "https://fieldworkhq.com/pricing/",
+      "cat": "field-service",
+      "desc": "Pest control and field service scheduling, routing, and chemical-log recordkeeping.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Startup",
+        "annualMonthly": 59.0,
+        "monthlyRate": 59.0,
+        "bands": [
+          {
+            "upTo": 2,
+            "annualMonthly": 59.0,
+            "monthlyRate": 59.0
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 79.0,
+            "monthlyRate": 79.0
+          },
+          {
+            "upTo": 15,
+            "annualMonthly": 99.0,
+            "monthlyRate": 99.0
+          }
+        ],
+        "note": "Startup $59/mo, Business $79/mo, Pro $99/mo.",
+        "sourceUrl": "https://fieldworkhq.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mhelpdesk",
+      "name": "mHelpDesk",
+      "url": "https://www.mhelpdesk.com",
+      "pricingUrl": "https://www.mhelpdesk.com/pricing/",
+      "cat": "field-service",
+      "desc": "Field service automation covering leads, work orders, scheduling, and billing.",
+      "model": "quote"
+    },
+    {
+      "slug": "razor-sync",
+      "name": "RazorSync",
+      "url": "https://razorsync.com",
+      "pricingUrl": "https://www.razorsync.com/pricing/",
+      "cat": "field-service",
+      "desc": "Mobile field service scheduling, routing, and QuickBooks-integrated invoicing.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Solo / Team / Pro",
+        "annualMonthly": 85.0,
+        "monthlyRate": 85.0,
+        "bands": [
+          {
+            "upTo": 2,
+            "annualMonthly": 85.0,
+            "monthlyRate": 85.0
+          },
+          {
+            "upTo": 7,
+            "annualMonthly": 195.0,
+            "monthlyRate": 195.0
+          },
+          {
+            "upTo": 20,
+            "annualMonthly": 439.0,
+            "monthlyRate": 439.0
+          }
+        ],
+        "note": "Solo (up to 2 users) $85/mo, Team $195/mo, Pro $439/mo billed annually.",
+        "sourceUrl": "https://www.razorsync.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fieldcomplete",
+      "name": "Field Complete",
+      "url": "https://www.fieldcomplete.com",
+      "pricingUrl": "https://www.fieldcomplete.com/pricing/",
+      "cat": "field-service",
+      "desc": "Free-tier FSM software for dispatch, estimates, and subcontractor management.",
+      "model": "quote"
+    },
+    {
+      "slug": "workwave",
+      "name": "WorkWave Service",
+      "url": "https://www.workwave.com",
+      "pricingUrl": "https://www.workwave.com/workwave-service/",
+      "cat": "field-service",
+      "desc": "Route optimization, scheduling, and billing for lawn, pest, and cleaning fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "lmns",
+      "name": "LMN",
+      "url": "https://golmn.com",
+      "pricingUrl": "https://granum.com/lmn/pricing/",
+      "cat": "field-service",
+      "desc": "Budgeting, estimating, and crew scheduling built for landscaping contractors.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Pro",
+        "annualMonthly": 297.0,
+        "monthlyRate": 297.0,
+        "bands": [
+          {
+            "upTo": 6,
+            "annualMonthly": 297.0,
+            "monthlyRate": 297.0
+          },
+          {
+            "upTo": 18,
+            "annualMonthly": 648.0,
+            "monthlyRate": 648.0
+          }
+        ],
+        "note": "Starter $297/mo (1 office + 5 crew); Professional $648/mo (3 office + 15 crew).",
+        "sourceUrl": "https://granum.com/lmn/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "aspire",
+      "name": "Aspire",
+      "url": "https://www.youraspire.com",
+      "pricingUrl": "https://www.youraspire.com/pricing/",
+      "cat": "field-service",
+      "desc": "Commercial landscaping and janitorial operations, estimating, and job costing.",
+      "model": "quote"
+    },
+    {
+      "slug": "skimmer",
+      "name": "Skimmer",
+      "url": "https://www.getskimmer.com",
+      "pricingUrl": "https://www.getskimmer.com/pricing",
+      "cat": "field-service",
+      "desc": "Pool service route scheduling, service checklists, and customer billing software.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_asset",
+        "planName": "Getting Started",
+        "annualMonthly": 1.0,
+        "monthlyRate": 1.0,
+        "minAssets": 49,
+        "note": "$1.00/serviced location/mo (starts at $49/mo including 49 locations); unlimited techs.",
+        "sourceUrl": "https://www.getskimmer.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pool-office",
+      "name": "Pool Office Manager",
+      "url": "https://poolofficemanager.com",
+      "pricingUrl": "https://poolofficemanager.com/pricing",
+      "cat": "field-service",
+      "desc": "Pool maintenance dispatching, recurring routes, and chemical reading logs.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Base + Per User",
+        "annualMonthly": 125.0,
+        "monthlyRate": 125.0,
+        "note": "$125/mo for first user + $25/mo per additional active user; QuickBooks Online sync +$25/mo.",
+        "sourceUrl": "https://poolofficemanager.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "swept",
+      "name": "Swept",
+      "url": "https://www.sweptworks.com",
+      "pricingUrl": "https://sweptworks.com/compare-plans",
+      "cat": "field-service",
+      "desc": "Commercial janitorial scheduling, time tracking, and cleaner messaging app.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Optimize",
+        "annualMonthly": 120.0,
+        "monthlyRate": 150.0,
+        "note": "$120/mo ($1,440/yr) for up to 15 locations; $150/mo billed monthly.",
+        "sourceUrl": "https://sweptworks.com/compare-plans",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "clean-guru",
+      "name": "CleanGuru",
+      "url": "https://www.cleanguru.com",
+      "pricingUrl": "https://www.cleanguru.com/plans-pricing/",
+      "cat": "field-service",
+      "desc": "Janitorial bidding, workloading, and inspection scheduling platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Deluxe / Pro",
+        "annualMonthly": 79.0,
+        "monthlyRate": 79.0,
+        "bands": [
+          {
+            "upTo": 3,
+            "annualMonthly": 79.0,
+            "monthlyRate": 79.0
+          },
+          {
+            "upTo": 10,
+            "annualMonthly": 129.0,
+            "monthlyRate": 129.0
+          },
+          {
+            "upTo": 25,
+            "annualMonthly": 159.0,
+            "monthlyRate": 159.0
+          }
+        ],
+        "note": "Starter standard $79/mo ($59 promo first 2 mos); higher tiers $129/mo and $159/mo.",
+        "sourceUrl": "https://www.cleanguru.com/plans-pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "payaca",
+      "name": "Payaca",
+      "url": "https://www.payaca.com",
+      "pricingUrl": "https://www.payaca.com/pricing",
+      "cat": "field-service",
+      "desc": "Quoting, scheduling, and job management for heating, solar, and trade installers.",
+      "model": "quote"
+    },
+    {
+      "slug": "powered-now",
+      "name": "Powered Now",
+      "url": "https://www.powerednow.com",
+      "pricingUrl": "https://www.powerednow.com/pricing/",
+      "cat": "field-service",
+      "desc": "Invoicing, scheduling, and digital certificates for UK and global trade teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "commusoft",
+      "name": "Commusoft",
+      "url": "https://www.commusoft.us",
+      "pricingUrl": "https://www.commusoft.us/pricing/",
+      "cat": "field-service",
+      "desc": "Service contract, dispatch, and job management software for field engineering firms.",
+      "model": "quote"
+    },
+    {
+      "slug": "bigchange",
+      "name": "BigChange",
+      "url": "https://www.bigchange.com",
+      "pricingUrl": "https://www.bigchange.com/pricing/",
+      "cat": "field-service",
+      "desc": "Job scheduling, mobile apps, and live vehicle tracking for field teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "joblogic",
+      "name": "Joblogic",
+      "url": "https://www.joblogic.com",
+      "pricingUrl": "https://www.joblogic.com/pricing/",
+      "cat": "field-service",
+      "desc": "Cloud FSM software for maintenance contractors covering quotes, PPM, and billing.",
+      "model": "quote"
+    },
+    {
+      "slug": "serviceminder",
+      "name": "serviceMinder",
+      "url": "https://serviceminder.com",
+      "pricingUrl": "https://serviceminder.com/pricing/",
+      "cat": "field-service",
+      "desc": "Scheduling, proposals, and dispatch built for multi-location service franchises.",
+      "model": "quote"
+    },
+    {
+      "slug": "smart-service",
+      "name": "Smart Service",
+      "url": "https://www.smartservice.com",
+      "pricingUrl": "https://www.smartservice.com/pricing",
+      "cat": "field-service",
+      "desc": "QuickBooks-connected scheduling, dispatching, and recurring service agreements.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard (5-user baseline)",
+        "annualMonthly": 109.65,
+        "monthlyRate": 129.0,
+        "minUsers": 5,
+        "note": "$109.65/user/mo billed annually ($6,579/yr for 5 users) or $129/user/mo monthly.",
+        "sourceUrl": "https://www.smartservice.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fieldnation",
+      "name": "Field Nation",
+      "url": "https://fieldnation.com",
+      "pricingUrl": "https://fieldnation.com/pricing/",
+      "cat": "field-service",
+      "desc": "On-demand field service marketplace and work order coordination platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "workmarket",
+      "name": "WorkMarket",
+      "url": "https://www.workmarket.com",
+      "pricingUrl": "https://www.workmarket.com/pricing/",
+      "cat": "field-service",
+      "desc": "Contractor management and work order dispatch platform backed by ADP.",
+      "model": "quote"
+    },
+    {
+      "slug": "zinier",
+      "name": "Zinier",
+      "url": "https://www.zinier.com",
+      "pricingUrl": "https://www.zinier.com/pricing/",
+      "cat": "field-service",
+      "desc": "AI-assisted field service automation for telecom, utility, and enterprise teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "zoho-fsm",
+      "name": "Zoho FSM",
+      "url": "https://www.zoho.com/fsm/",
+      "pricingUrl": "https://www.zoho.com/fsm/pricing.html",
+      "cat": "field-service",
+      "desc": "Work orders, technician scheduling, service contracts, and billing on Zoho.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 25.0,
+        "monthlyRate": 25.0,
+        "freeTier": true,
+        "note": "Free tier (30 appointments). Standard $25/mo billed annually; higher appointment tiers $35 and $40.",
+        "sourceUrl": "https://www.zoho.com/fsm/pricing.html",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dynamics-fs",
+      "name": "Dynamics 365 Field Service",
+      "url": "https://www.microsoft.com/en-us/dynamics-365/products/field-service",
+      "pricingUrl": "https://www.microsoft.com/en-us/dynamics-365/products/field-service/pricing",
+      "cat": "field-service",
+      "desc": "Connected field service, work orders, and resource scheduling from Microsoft.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Field Service",
+        "annualMonthly": 105.0,
+        "monthlyRate": 105.0,
+        "note": "$105/user/mo paid yearly; Contractor frontline license $50/user/mo paid yearly.",
+        "sourceUrl": "https://www.microsoft.com/en-us/dynamics-365/products/field-service/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fieldcode",
+      "name": "Fieldcode",
+      "url": "https://fieldcode.com",
+      "pricingUrl": "https://fieldcode.com/en/pricing",
+      "cat": "field-service",
+      "desc": "Zero-touch dispatch and ticket-based field service management platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "maintainx",
+      "name": "MaintainX",
+      "url": "https://www.getmaintainx.com",
+      "pricingUrl": "https://www.getmaintainx.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Mobile-first CMMS for work orders, preventive maintenance, and team messaging.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essential",
+        "annualMonthly": 20.0,
+        "monthlyRate": 25.0,
+        "freeTier": true,
+        "note": "Basic Free ($0/user/mo). Essential $20 annual / $25 monthly; Premium $65 annual / $75 monthly.",
+        "sourceUrl": "https://www.getmaintainx.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "limble",
+      "name": "Limble CMMS",
+      "url": "https://limblecmms.com",
+      "pricingUrl": "https://limblecmms.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Work orders, PM schedules, spare parts inventory, and maintenance KPI reporting.",
+      "model": "quote"
+    },
+    {
+      "slug": "upkeep",
+      "name": "UpKeep",
+      "url": "https://www.upkeep.com",
+      "pricingUrl": "https://www.upkeep.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Asset operations and mobile CMMS for maintenance, reliability, and facility teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essential",
+        "annualMonthly": 24.0,
+        "monthlyRate": 24.0,
+        "note": "Essential $24/user/mo; Premium $55/user/mo (PM schedules, checklists, parts).",
+        "sourceUrl": "https://www.upkeep.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fiix",
+      "name": "Fiix CMMS",
+      "url": "https://fiixsoftware.com",
+      "pricingUrl": "https://fiixsoftware.com/cmms/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Cloud CMMS by Rockwell Automation for manufacturing work orders and PM plans.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 45.0,
+        "monthlyRate": 45.0,
+        "freeTier": true,
+        "note": "Free tier (limited users). Basic $45/user/mo; Professional $75/user/mo.",
+        "sourceUrl": "https://fiixsoftware.com/cmms/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fracttal",
+      "name": "Fracttal One",
+      "url": "https://www.fracttal.com",
+      "pricingUrl": "https://www.fracttal.com/en/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "IoT-ready CMMS platform for preventive maintenance, assets, and KPI dashboards.",
+      "model": "quote"
+    },
+    {
+      "slug": "emaint",
+      "name": "eMaint CMMS",
+      "url": "https://www.emaint.com",
+      "pricingUrl": "https://www.emaint.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Fluke-backed enterprise CMMS with multi-site asset hierarchy and condition monitoring.",
+      "model": "quote"
+    },
+    {
+      "slug": "maintain-ly",
+      "name": "Maintainly",
+      "url": "https://maintainly.com",
+      "pricingUrl": "https://maintainly.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Multi-site CMMS with mobile work orders, meter tracking, and technician scheduling.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Small Business",
+        "annualMonthly": 12.0,
+        "monthlyRate": 12.0,
+        "freeTier": true,
+        "note": "Small Business $12/user/mo; Enterprise $24/user/mo. Inventory +$7, Timesheets +$5.",
+        "sourceUrl": "https://maintainly.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hippo-cmms",
+      "name": "Hippo CMMS",
+      "url": "https://www.hippocmms.com",
+      "pricingUrl": "https://www.hippocmms.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Visual floor-plan CMMS for facility maintenance, work orders, and PM tasks.",
+      "model": "quote"
+    },
+    {
+      "slug": "coast",
+      "name": "Coast",
+      "url": "https://coastapp.com",
+      "pricingUrl": "https://coastapp.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Simple mobile CMMS and team chat for deskless maintenance and operations crews.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter",
+        "annualMonthly": 25.0,
+        "monthlyRate": 28.0,
+        "freeTier": true,
+        "note": "Free tier ($0). Starter $25 annual / $28 monthly; Team $65 annual / $72 monthly.",
+        "sourceUrl": "https://coastapp.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "infraspeak",
+      "name": "Infraspeak",
+      "url": "https://infraspeak.com",
+      "pricingUrl": "https://infraspeak.com/en/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Collaborative facilities management platform with preventive plans and vendor portals.",
+      "model": "quote"
+    },
+    {
+      "slug": "facilio",
+      "name": "Facilio",
+      "url": "https://facilio.com",
+      "pricingUrl": "https://facilio.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Connected property operations and enterprise CMMS for multi-building portfolios.",
+      "model": "quote"
+    },
+    {
+      "slug": "servicechannel",
+      "name": "ServiceChannel",
+      "url": "https://servicechannel.com",
+      "pricingUrl": "https://servicechannel.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Multi-location facilities work order automation and contractor marketplace.",
+      "model": "quote"
+    },
+    {
+      "slug": "accruent",
+      "name": "Maintenance Connection",
+      "url": "https://www.accruent.com",
+      "pricingUrl": "https://www.accruent.com/products/maintenance-connection",
+      "cat": "cmms-maintenance",
+      "desc": "Multi-site CMMS and EAM platform for manufacturing, healthcare, and education.",
+      "model": "quote"
+    },
+    {
+      "slug": "mvp-plant",
+      "name": "MVP One",
+      "url": "https://www.mvpone.com",
+      "pricingUrl": "https://www.mvpone.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Enterprise reliability and CMMS software covering PMs, inventory, and storerooms.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essential",
+        "annualMonthly": 20.0,
+        "monthlyRate": 20.0,
+        "note": "Essential $20/named user/mo; Premium $50/named user/mo.",
+        "sourceUrl": "https://www.mvpone.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "brightly",
+      "name": "Brightly Asset Essentials",
+      "url": "https://www.brightlysoftware.com",
+      "pricingUrl": "https://www.brightlysoftware.com/products/asset-essentials",
+      "cat": "cmms-maintenance",
+      "desc": "Siemens-backed cloud CMMS for schools, municipalities, and manufacturing plants.",
+      "model": "quote"
+    },
+    {
+      "slug": "assetwork",
+      "name": "AssetWork",
+      "url": "https://www.assetworks.com",
+      "pricingUrl": "https://www.assetworks.com/facilities/",
+      "cat": "cmms-maintenance",
+      "desc": "Integrated workplace and facilities maintenance management platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "flowpath",
+      "name": "FlowPath",
+      "url": "https://www.getflowpath.com",
+      "pricingUrl": "https://www.getflowpath.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Fast facility work order and vendor management software for multi-site teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 399.0,
+        "monthlyRate": 399.0,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 399.0,
+            "monthlyRate": 399.0
+          },
+          {
+            "upTo": 30,
+            "annualMonthly": 999.0,
+            "monthlyRate": 999.0
+          }
+        ],
+        "note": "Core $399/mo; Pro from $999/mo billed annually; Enterprise from $2,499/mo.",
+        "sourceUrl": "https://www.getflowpath.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "oxmaint",
+      "name": "Oxmaint",
+      "url": "https://oxmaint.com",
+      "pricingUrl": "https://oxmaint.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Mobile CMMS with QR asset scanning, inspections, and preventive maintenance.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 19.0,
+        "monthlyRate": 19.0,
+        "note": "Pro $19/user/app/mo; Agentic AI tier $49/user/app/mo.",
+        "sourceUrl": "https://oxmaint.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zoidii",
+      "name": "Zoidii",
+      "url": "https://zoidii.com",
+      "pricingUrl": "https://zoidii.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Simple CMMS for manufacturing plants covering work orders, PMs, and spare parts.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 55.0,
+        "monthlyRate": 55.0,
+        "note": "$55/user/mo with 2 months free on annual billing.",
+        "sourceUrl": "https://zoidii.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "maxpanda",
+      "name": "Maxpanda",
+      "url": "https://www.maxpanda.com",
+      "pricingUrl": "https://www.maxpanda.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Flat-rate cloud CMMS with unlimited users, work orders, and vendor portals.",
+      "model": "quote"
+    },
+    {
+      "slug": "e-workplace",
+      "name": "eWorkOrders",
+      "url": "https://eworkorders.com",
+      "pricingUrl": "https://eworkorders.com/eworkorders-pricing-and-plans/",
+      "cat": "cmms-maintenance",
+      "desc": "Web-based CMMS for work orders, PM scheduling, and facility asset tracking.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Advanced",
+        "annualMonthly": 380.0,
+        "monthlyRate": 380.0,
+        "bands": [
+          {
+            "upTo": 15,
+            "annualMonthly": 380.0,
+            "monthlyRate": 380.0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 480.0,
+            "monthlyRate": 480.0
+          }
+        ],
+        "note": "Unlimited users flat rate: Starter $380/mo, Advanced $480/mo. Enterprise $45\u2013$120/user (5-user min).",
+        "sourceUrl": "https://eworkorders.com/eworkorders-pricing-and-plans/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "somax",
+      "name": "SOMAX",
+      "url": "https://www.somax.com",
+      "pricingUrl": "https://www.somax.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Cloud CMMS with preventive maintenance, sanitation checklists, and parts tracking.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 14.0,
+        "monthlyRate": 14.0,
+        "minUsers": 10,
+        "note": "Standard $14/user/mo (min 10 users); Professional $20/user/mo (min 10 users).",
+        "sourceUrl": "https://www.somax.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "maintmaster",
+      "name": "MaintMaster",
+      "url": "https://maintmaster.com",
+      "pricingUrl": "https://maintmaster.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Configurable European CMMS for industrial plants and facility maintenance teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "dimo-maint",
+      "name": "DIMO Maint",
+      "url": "https://www.dimomaint.com",
+      "pricingUrl": "https://www.dimomaint.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "International CMMS software suite for industrial and facility maintenance.",
+      "model": "quote"
+    },
+    {
+      "slug": "mobility-work",
+      "name": "Mobility Work",
+      "url": "https://mobility-work.com",
+      "pricingUrl": "https://mobility-work.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Community-based mobile CMMS platform with equipment catalogs and PM checklists.",
+      "model": "quote"
+    },
+    {
+      "slug": "tractian",
+      "name": "TRACTIAN",
+      "url": "https://tractian.com",
+      "pricingUrl": "https://tractian.com/en/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "AI-assisted CMMS paired with industrial vibration monitoring and asset alerts.",
+      "model": "quote"
+    },
+    {
+      "slug": "prometheus",
+      "name": "Prometheus Group",
+      "url": "https://www.prometheusgroup.com",
+      "pricingUrl": "https://www.prometheusgroup.com/",
+      "cat": "cmms-maintenance",
+      "desc": "Enterprise plant maintenance planning, scheduling, and ERP integration tools.",
+      "model": "quote"
+    },
+    {
+      "slug": "redlist",
+      "name": "Redlist",
+      "url": "https://www.getredlist.com",
+      "pricingUrl": "https://www.getredlist.com/pricing/",
+      "cat": "cmms-maintenance",
+      "desc": "Mobile field service, CMMS, and lubrication route software for heavy industry.",
+      "model": "quote"
+    },
+    {
+      "slug": "shiptec",
+      "name": "Cryotos",
+      "url": "https://www.cryotos.com",
+      "pricingUrl": "https://www.cryotos.com/pricing",
+      "cat": "cmms-maintenance",
+      "desc": "Mobile CMMS and preventive maintenance suite with QR codes and custom workflows.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Basic",
+        "annualMonthly": 27.0,
+        "monthlyRate": 30.0,
+        "note": "Basic $27 annual / $30 monthly; Starter $37 annual / $44 monthly.",
+        "sourceUrl": "https://www.cryotos.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "optimoroute",
+      "name": "OptimoRoute",
+      "url": "https://optimoroute.com",
+      "pricingUrl": "https://optimoroute.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Automated route optimization and live driver scheduling for field and delivery crews.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Lite",
+        "annualMonthly": 35.1,
+        "monthlyRate": 35.1,
+        "note": "Lite $35.10/driver/mo annual; Pro $44.10/driver/mo annual.",
+        "sourceUrl": "https://optimoroute.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "routific",
+      "name": "Routific",
+      "url": "https://www.routific.com",
+      "pricingUrl": "https://www.routific.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Last-mile delivery route planning and customer ETA notifications for local fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "route4me",
+      "name": "Route4Me",
+      "url": "https://www.route4me.com",
+      "pricingUrl": "https://www.route4me.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Multi-stop route planner, dispatch tracking, and territory optimization software.",
+      "model": "quote"
+    },
+    {
+      "slug": "onfleet",
+      "name": "Onfleet",
+      "url": "https://onfleet.com",
+      "pricingUrl": "https://onfleet.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Delivery dispatch, real-time tracking, and proof-of-delivery software.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Launch / Scale",
+        "annualMonthly": 619.0,
+        "monthlyRate": 619.0,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 619.0,
+            "monthlyRate": 619.0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 1349.0,
+            "monthlyRate": 1349.0
+          }
+        ],
+        "note": "Launch $619/mo (2,500 deliveries); Scale $1,349/mo (5,000 deliveries).",
+        "sourceUrl": "https://onfleet.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "circuit-teams",
+      "name": "Spoke Dispatch",
+      "url": "https://spoke.com/dispatch",
+      "pricingUrl": "https://spoke.com/dispatch/pricing",
+      "cat": "route-dispatch",
+      "desc": "Delivery route planning and driver tracking app built for local courier teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Base (1,000 stops)",
+        "annualMonthly": 125.0,
+        "monthlyRate": 125.0,
+        "note": "$125/mo includes 1,000 stops; extra stops $0.04 each.",
+        "sourceUrl": "https://spoke.com/dispatch/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "upper-route",
+      "name": "Upper Route Planner",
+      "url": "https://www.upperinc.com",
+      "pricingUrl": "https://www.upperinc.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Multi-stop route planning and one-click dispatch for service and delivery teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Starter",
+        "annualMonthly": 40.0,
+        "monthlyRate": 40.0,
+        "note": "Starter $40/user/mo (250 stops), Pro $48 (500 stops), Optimize $71 (1,500 stops).",
+        "sourceUrl": "https://www.upperinc.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "locus-sh",
+      "name": "Locus",
+      "url": "https://locus.sh",
+      "pricingUrl": "https://locus.sh/",
+      "cat": "route-dispatch",
+      "desc": "Enterprise dispatch management and multi-constraint fleet routing platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "bringg",
+      "name": "Bringg",
+      "url": "https://www.bringg.com",
+      "pricingUrl": "https://www.bringg.com/",
+      "cat": "route-dispatch",
+      "desc": "Enterprise delivery orchestration and carrier dispatch platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "detrack",
+      "name": "Detrack",
+      "url": "https://www.detrack.com",
+      "pricingUrl": "https://www.detrack.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Electronic proof of delivery, live tracking, and barcode scanning for vehicles.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 29.0,
+        "monthlyRate": 29.0,
+        "note": "Pro $29/driver/mo; Advanced $39/driver/mo (save 10% annually).",
+        "sourceUrl": "https://www.detrack.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "track-pod",
+      "name": "Track-POD",
+      "url": "https://www.track-pod.com",
+      "pricingUrl": "https://www.track-pod.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Paperless delivery app, route optimization, and driver safety check software.",
+      "model": "quote"
+    },
+    {
+      "slug": "on-time-360",
+      "name": "OnTime 360",
+      "url": "https://www.ontime360.com",
+      "pricingUrl": "https://www.ontime360.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Cloud courier dispatch, customer ordering portal, and GPS tracking software.",
+      "model": "quote"
+    },
+    {
+      "slug": "tookan",
+      "name": "Tookan",
+      "url": "https://jungleworks.com/tookan/",
+      "pricingUrl": "https://jungleworks.com/tookan/pricing/",
+      "cat": "route-dispatch",
+      "desc": "On-demand delivery and mobile field workforce dispatch platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "myway-route",
+      "name": "MyWay Route Planner",
+      "url": "https://mywayroute.com",
+      "pricingUrl": "https://mywayroute.com/",
+      "cat": "route-dispatch",
+      "desc": "Fast multi-stop route optimization mobile app for independent drivers.",
+      "model": "quote"
+    },
+    {
+      "slug": "badger-maps",
+      "name": "Badger Maps",
+      "url": "https://www.badgermapping.com",
+      "pricingUrl": "https://www.badgermapping.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Field sales and technician territory mapping with route optimization.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Business",
+        "annualMonthly": 58.0,
+        "monthlyRate": 58.0,
+        "note": "Business $58/user/mo billed annually; Enterprise $95/user/mo annual.",
+        "sourceUrl": "https://www.badgermapping.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "geotab",
+      "name": "Geotab",
+      "url": "https://www.geotab.com",
+      "pricingUrl": "https://www.geotab.com/",
+      "cat": "route-dispatch",
+      "desc": "Commercial telematics, fleet GPS tracking, and vehicle diagnostics platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "samsara",
+      "name": "Samsara",
+      "url": "https://www.samsara.com",
+      "pricingUrl": "https://www.samsara.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Connected operations cloud for fleet GPS, cameras, and equipment telemetry.",
+      "model": "quote"
+    },
+    {
+      "slug": "motive",
+      "name": "Motive",
+      "url": "https://gomotive.com",
+      "pricingUrl": "https://gomotive.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Fleet management, driver tracking, and maintenance alerts for trucking teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "verizon-connect",
+      "name": "Verizon Connect",
+      "url": "https://www.verizonconnect.com",
+      "pricingUrl": "https://www.verizonconnect.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Fleet GPS tracking, dispatch scheduling, and mobile workforce analytics.",
+      "model": "quote"
+    },
+    {
+      "slug": "azuga",
+      "name": "Azuga",
+      "url": "https://www.azuga.com",
+      "pricingUrl": "https://www.azuga.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "GPS fleet tracking, driver scoring, and maintenance scheduling software.",
+      "model": "quote"
+    },
+    {
+      "slug": "linxup",
+      "name": "Linxup",
+      "url": "https://www.linxup.com",
+      "pricingUrl": "https://www.linxup.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Affordable GPS vehicle and equipment tracking for service contractors.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Vehicle GPS",
+        "annualMonthly": 25.0,
+        "monthlyRate": 25.0,
+        "note": "$25/vehicle/mo ($0 hardware); Asset tracker $15/tracker/mo.",
+        "sourceUrl": "https://www.linxup.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gps-insight",
+      "name": "GPS Insight",
+      "url": "https://www.gpsinsight.com",
+      "pricingUrl": "https://www.gpsinsight.com/",
+      "cat": "route-dispatch",
+      "desc": "Fleet tracking, dash cams, and field service visibility for commercial fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "fleet-complete",
+      "name": "Fleet Complete",
+      "url": "https://www.fleetcomplete.com",
+      "pricingUrl": "https://www.fleetcomplete.com/",
+      "cat": "route-dispatch",
+      "desc": "Commercial vehicle GPS, asset tracking, and dispatch management platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "zubie",
+      "name": "Zubie",
+      "url": "https://zubie.com",
+      "pricingUrl": "https://zubie.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Fleet health monitoring, GPS tracking, and maintenance reminders.",
+      "model": "quote"
+    },
+    {
+      "slug": "bouncie",
+      "name": "Bouncie",
+      "url": "https://www.bouncie.com",
+      "pricingUrl": "https://www.bouncie.com/pricing",
+      "cat": "route-dispatch",
+      "desc": "Plug-in OBD GPS vehicle tracker with live routes and trip logs.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "OBD Tracker Sub",
+        "annualMonthly": 8.35,
+        "monthlyRate": 9.65,
+        "note": "$8.35/device/mo (3+ devices) or $9.65 single; $89.99 one-time OBD hardware.",
+        "sourceUrl": "https://www.bouncie.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "quartix",
+      "name": "Quartix",
+      "url": "https://www.quartix.com",
+      "pricingUrl": "https://www.quartix.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Commercial fleet tracking, route logs, and driver style reporting.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Info Point",
+        "annualMonthly": 14.0,
+        "monthlyRate": 14.0,
+        "note": "Info Point $14/vehicle/mo; Info Plus $15/vehicle/mo.",
+        "sourceUrl": "https://www.quartix.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "nextbillion",
+      "name": "NextBillion.ai",
+      "url": "https://nextbillion.ai",
+      "pricingUrl": "https://nextbillion.ai/pricing",
+      "cat": "route-dispatch",
+      "desc": "Route optimization APIs and custom map dispatch engines for logistics fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "smartroutes",
+      "name": "SmartRoutes",
+      "url": "https://smartroutes.io",
+      "pricingUrl": "https://smartroutes.io/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Delivery route planning, driver app, and automated ETA notifications.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Basic",
+        "annualMonthly": 32.0,
+        "monthlyRate": 32.0,
+        "note": "Basic $32/vehicle/mo; Essentials $54; Premium $65 (save 10% annual).",
+        "sourceUrl": "https://smartroutes.io/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "easy-routes",
+      "name": "EasyRoutes",
+      "url": "https://www.easyroutes.app",
+      "pricingUrl": "https://easyroutes.app/pricing",
+      "cat": "route-dispatch",
+      "desc": "Local delivery route planner built for retail and Shopify fulfillment teams.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Standard",
+        "annualMonthly": 39.0,
+        "monthlyRate": 39.0,
+        "note": "Standard $39/driver/mo; Premium $59/driver/mo.",
+        "sourceUrl": "https://easyroutes.app/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "dispatch-science",
+      "name": "Dispatch Science",
+      "url": "https://www.dispatchscience.com",
+      "pricingUrl": "https://www.dispatchscience.com/pricing/",
+      "cat": "route-dispatch",
+      "desc": "Automated courier TMS with AI route optimization and billing portals.",
+      "model": "quote"
+    },
+    {
+      "slug": "asset-panda",
+      "name": "Asset Panda",
+      "url": "https://www.assetpanda.com",
+      "pricingUrl": "https://www.assetpanda.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Configurable cloud asset tracking with barcode scanning and maintenance histories.",
+      "model": "quote"
+    },
+    {
+      "slug": "ezoffice",
+      "name": "EZOfficeInventory",
+      "url": "https://ezo.io/ezofficeinventory/",
+      "pricingUrl": "https://ezo.io/ezofficeinventory/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment check-in/out, tool cribs, and maintenance tracking software.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential (500 items)",
+        "annualMonthly": 81.41,
+        "monthlyRate": 81.41,
+        "note": "Based on 500 items: Essential $81.41/mo, Advanced $117.11/mo, Premium $142.10/mo.",
+        "sourceUrl": "https://ezo.io/ezofficeinventory/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sharemytoolbox",
+      "name": "ShareMyToolbox",
+      "url": "https://www.sharemytoolbox.com",
+      "pricingUrl": "https://www.sharemytoolbox.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Tool tracking app built for field crews and construction superintendents.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Business Base",
+        "annualMonthly": 100.0,
+        "monthlyRate": 100.0,
+        "note": "$100/mo first admin + $10/employee sold in blocks of 5; unlimited view-only users.",
+        "sourceUrl": "https://www.sharemytoolbox.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "toolwatch",
+      "name": "ToolWatch",
+      "url": "https://www.toolwatch.com",
+      "pricingUrl": "https://www.toolwatch.com/",
+      "cat": "equipment-tracking",
+      "desc": "Enterprise tool, equipment, and consumables tracking for contractors.",
+      "model": "quote"
+    },
+    {
+      "slug": "go-codes",
+      "name": "GoCodes",
+      "url": "https://www.gocodes.com",
+      "pricingUrl": "https://gocodes.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "QR code asset tracking with GPS scan logs and mobile check-out.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard (200 assets)",
+        "annualMonthly": 45.83,
+        "monthlyRate": 45.83,
+        "note": "$550/yr (200 assets), $1,100/yr (500), $1,950/yr (1,000), $2,750/yr (2,000).",
+        "sourceUrl": "https://gocodes.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "itemit",
+      "name": "itemit",
+      "url": "https://itemit.com",
+      "pricingUrl": "https://itemit.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Simple QR and RFID asset tracking for equipment, IT, and tools.",
+      "model": "quote"
+    },
+    {
+      "slug": "sortly",
+      "name": "Sortly",
+      "url": "https://www.sortly.com",
+      "pricingUrl": "https://www.sortly.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Visual inventory and equipment tracking app with QR labels and low-stock alerts.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Advanced / Ultra",
+        "annualMonthly": 24.0,
+        "monthlyRate": 24.0,
+        "bands": [
+          {
+            "upTo": 2,
+            "annualMonthly": 24.0,
+            "monthlyRate": 24.0
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 74.0,
+            "monthlyRate": 74.0
+          },
+          {
+            "upTo": 15,
+            "annualMonthly": 149.0,
+            "monthlyRate": 149.0
+          }
+        ],
+        "freeTier": true,
+        "note": "Free tier (100 items / 1 user). Advanced $24/mo ($288/yr, 500 items), Ultra $74, Premium $149.",
+        "sourceUrl": "https://www.sortly.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "redbeam",
+      "name": "RedBeam",
+      "url": "https://www.redbeam.com",
+      "pricingUrl": "https://www.redbeam.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Barcode asset and inventory tracking designed for SMB warehouses and teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "reftab",
+      "name": "Reftab",
+      "url": "https://www.reftab.com",
+      "pricingUrl": "https://www.reftab.com/pricing",
+      "cat": "equipment-tracking",
+      "desc": "QR asset tracking, custody sign-out, and maintenance reminders.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic (250 assets)",
+        "annualMonthly": 31.25,
+        "monthlyRate": 31.25,
+        "note": "$31.25/mo annual (250 assets); Pro $62.50/mo; Business $125/mo.",
+        "sourceUrl": "https://www.reftab.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "shelf-cloud",
+      "name": "Shelf",
+      "url": "https://www.shelf.nu",
+      "pricingUrl": "https://www.shelf.nu/pricing",
+      "cat": "equipment-tracking",
+      "desc": "Open-source-backed equipment tracking, QR labeling, and booking platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Plus (Annual)",
+        "annualMonthly": 15.83,
+        "monthlyRate": 15.83,
+        "note": "Plus $190/yr ($15.83/mo equiv.); Team $370/yr ($30.83/mo equiv.). SSO from $9/user/mo.",
+        "sourceUrl": "https://www.shelf.nu/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "bluefolder",
+      "name": "BlueFolder",
+      "url": "https://www.bluefolder.com",
+      "pricingUrl": "https://bluefolder.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment service history, work orders, and contract tracking for field ops.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Pro",
+        "annualMonthly": 62.5,
+        "monthlyRate": 62.5,
+        "minUsers": 2,
+        "note": "Pro $62.50/user/mo (min 2); Pro Plus $92 (min 3); Enterprise $110 (min 5).",
+        "sourceUrl": "https://bluefolder.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentman",
+      "name": "Rentman",
+      "url": "https://rentman.io",
+      "pricingUrl": "https://rentman.io/pricing",
+      "cat": "equipment-tracking",
+      "desc": "Equipment rental inventory, crew scheduling, and warehouse dispatch software.",
+      "model": "quote"
+    },
+    {
+      "slug": "booqable",
+      "name": "Booqable",
+      "url": "https://booqable.com",
+      "pricingUrl": "https://booqable.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment rental booking, barcode tracking, and availability calendars.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential / Grow / Start",
+        "annualMonthly": 29.0,
+        "monthlyRate": 35.0,
+        "bands": [
+          {
+            "upTo": 3,
+            "annualMonthly": 29.0,
+            "monthlyRate": 35.0
+          },
+          {
+            "upTo": 8,
+            "annualMonthly": 69.0,
+            "monthlyRate": 87.0
+          },
+          {
+            "upTo": 20,
+            "annualMonthly": 149.0,
+            "monthlyRate": 187.0
+          }
+        ],
+        "note": "Essential $29 annual / $35 monthly; Grow $69/$87; Start $149/$187.",
+        "sourceUrl": "https://booqable.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ezrentout",
+      "name": "EZRentOut",
+      "url": "https://ezo.io/ezrentout/",
+      "pricingUrl": "https://ezo.io/ezrentout/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment rental management software covering maintenance, billing, and utilization.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Growth",
+        "annualMonthly": 399.0,
+        "monthlyRate": 399.0,
+        "note": "Growth $399/mo billed annually; Premium $499/mo billed annually.",
+        "sourceUrl": "https://ezo.io/ezrentout/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "current-rms",
+      "name": "Current RMS",
+      "url": "https://www.current-rms.com",
+      "pricingUrl": "https://www.current-rms.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Cloud rental software for AV, event, and broadcast equipment fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "point-of-rental",
+      "name": "Point of Rental",
+      "url": "https://www.pointofrental.com",
+      "pricingUrl": "https://www.pointofrental.com/",
+      "cat": "equipment-tracking",
+      "desc": "Heavy equipment and general tool rental management and dispatch suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "texada",
+      "name": "Texada",
+      "url": "https://www.texadasoftware.com",
+      "pricingUrl": "https://www.texadasoftware.com/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment rental ERP, field service dispatch, and fleet telematics.",
+      "model": "quote"
+    },
+    {
+      "slug": "trackunit",
+      "name": "TrackUnit",
+      "url": "https://www.trackunit.com",
+      "pricingUrl": "https://www.trackunit.com/",
+      "cat": "equipment-tracking",
+      "desc": "Off-highway construction equipment telematics and utilization analytics.",
+      "model": "quote"
+    },
+    {
+      "slug": "hcss-eq",
+      "name": "HCSS Equipment360",
+      "url": "https://www.hcss.com",
+      "pricingUrl": "https://www.hcss.com/products/equipment360/",
+      "cat": "equipment-tracking",
+      "desc": "Heavy equipment maintenance, shop work orders, and fuel tracking.",
+      "model": "quote"
+    },
+    {
+      "slug": "align-ops",
+      "name": "AlignOps",
+      "url": "https://www.alignops.com",
+      "pricingUrl": "https://www.alignops.com/",
+      "cat": "equipment-tracking",
+      "desc": "Tool tracking, fleet operations, and safety asset coordination for trades.",
+      "model": "quote"
+    },
+    {
+      "slug": "timly",
+      "name": "Timly",
+      "url": "https://timly.com",
+      "pricingUrl": "https://timly.com/en/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Cloud inventory and equipment maintenance tracking with automated reminders.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential+",
+        "annualMonthly": 229.0,
+        "monthlyRate": 229.0,
+        "note": "Unlimited users: Essential+ from $229/mo, Professional from $569/mo.",
+        "sourceUrl": "https://timly.com/en/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hector",
+      "name": "Hector",
+      "url": "https://hectorassetmanager.com",
+      "pricingUrl": "https://hectorassetmanager.com/pricing/",
+      "cat": "equipment-tracking",
+      "desc": "Equipment loaner, maintenance, and QR inventory platform for organizations.",
+      "model": "quote"
+    },
+    {
+      "slug": "blue-tally",
+      "name": "BlueTally",
+      "url": "https://bluetallyapp.com",
+      "pricingUrl": "https://bluetally.com/pricing",
+      "cat": "equipment-tracking",
+      "desc": "Asset and equipment tracking with check-in workflows and audit trails.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 199.0,
+        "monthlyRate": 199.0,
+        "note": "Core $199/mo, Business $299/mo, Corporate $499/mo (annual billing saves 2 mos).",
+        "sourceUrl": "https://bluetally.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "asset-tiger",
+      "name": "AssetTiger",
+      "url": "https://www.assettiger.com",
+      "pricingUrl": "https://www.assettiger.com/",
+      "cat": "equipment-tracking",
+      "desc": "Free cloud asset tracking powered by MyAssetTag barcode labels.",
+      "model": "quote"
+    },
+    {
+      "slug": "fleetio",
+      "name": "Fleetio",
+      "url": "https://www.fleetio.com",
+      "pricingUrl": "https://www.fleetio.com/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Cloud fleet maintenance, inspections, parts inventory, and fuel tracking.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Essential",
+        "annualMonthly": 4.0,
+        "monthlyRate": 5.0,
+        "note": "Essential $4/vehicle/mo annual or $5 monthly. Pro $7, Premium $10 annual only.",
+        "sourceUrl": "https://www.fleetio.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "autosist",
+      "name": "AUTOsist",
+      "url": "https://autosist.com",
+      "pricingUrl": "https://autosist.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Simple mobile fleet maintenance, digital inspections, and service reminders.",
+      "model": "quote"
+    },
+    {
+      "slug": "whip-around",
+      "name": "Whip Around",
+      "url": "https://whiparound.com",
+      "pricingUrl": "https://whiparound.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Digital vehicle inspection checklists, defect workflows, and fleet maintenance.",
+      "model": "quote"
+    },
+    {
+      "slug": "fullbay",
+      "name": "Fullbay",
+      "url": "https://www.fullbay.com",
+      "pricingUrl": "https://www.fullbay.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Heavy-duty diesel repair shop management, parts ordering, and fleet PM billing.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Solo",
+        "annualMonthly": 149.0,
+        "monthlyRate": 149.0,
+        "note": "Solo shops $149/mo; additional SMS $0.05/text.",
+        "sourceUrl": "https://www.fullbay.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "shopmonkey",
+      "name": "Shopmonkey",
+      "url": "https://www.shopmonkey.io",
+      "pricingUrl": "https://www.shopmonkey.io/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Auto and fleet repair shop software for estimates, inspections, and invoicing.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 215.0,
+        "monthlyRate": 239.0,
+        "note": "Basic $215 annual / $239 monthly; Clever $359/$399; Genius $449/$499.",
+        "sourceUrl": "https://www.shopmonkey.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tekmetric",
+      "name": "Tekmetric",
+      "url": "https://www.tekmetric.com",
+      "pricingUrl": "https://www.tekmetric.com/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Shop management platform covering repair orders, digital inspections, and parts.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Start",
+        "annualMonthly": 179.0,
+        "monthlyRate": 199.0,
+        "note": "Start $179 annual / $199 monthly; Grow $309/$349; Scale $409/$439.",
+        "sourceUrl": "https://www.tekmetric.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mitchell1",
+      "name": "Mitchell 1",
+      "url": "https://mitchell1.com",
+      "pricingUrl": "https://mitchell1.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Commercial vehicle repair workflow and shop management platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "rta-fleet",
+      "name": "RTA Fleet",
+      "url": "https://www.rtafleet.com",
+      "pricingUrl": "https://rtafleet.com/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Fleet maintenance software for municipalities, transit, and private shops.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_asset",
+        "planName": "Standard",
+        "annualMonthly": 6.0,
+        "monthlyRate": 6.0,
+        "note": "Unlimited users: $6/asset/mo billed annually; higher tiers $8 and $11.",
+        "sourceUrl": "https://rtafleet.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "cetaris",
+      "name": "Cetaris",
+      "url": "https://www.cetaris.com",
+      "pricingUrl": "https://www.cetaris.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Enterprise fleet maintenance, warranty recovery, and tire/parts inventory.",
+      "model": "quote"
+    },
+    {
+      "slug": "dossiers",
+      "name": "Dossier Fleet",
+      "url": "https://www.amcsgroup.com",
+      "pricingUrl": "https://www.amcsgroup.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Fleet maintenance scheduling, repair history, and compliance recordkeeping.",
+      "model": "quote"
+    },
+    {
+      "slug": "simply-fleet",
+      "name": "Simply Fleet",
+      "url": "https://www.simplyfleet.app",
+      "pricingUrl": "https://www.simplyfleet.app/pricing-plan",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile fleet maintenance, fuel logging, and inspection reminders for SMB fleets.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_vehicle",
+        "planName": "Basic",
+        "annualMonthly": 3.0,
+        "monthlyRate": 3.0,
+        "freeUpTo": 5,
+        "freeTier": true,
+        "note": "Free up to 5 vehicles (3 users). Basic $3/vehicle/mo; Pro $5/vehicle/mo.",
+        "sourceUrl": "https://www.simplyfleet.app/pricing-plan",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fleet-wave",
+      "name": "Chevin FleetWave",
+      "url": "https://www.chevinfleet.com",
+      "pricingUrl": "https://www.chevinfleet.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Global enterprise fleet lifecycle, maintenance, and driver management software.",
+      "model": "quote"
+    },
+    {
+      "slug": "trimble-tmt",
+      "name": "Trimble Fleet Maintenance",
+      "url": "https://transportation.trimble.com",
+      "pricingUrl": "https://transportation.trimble.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Enterprise shop work orders, warranty claims, and preventive maintenance.",
+      "model": "quote"
+    },
+    {
+      "slug": "collective-data",
+      "name": "Collective Data",
+      "url": "https://www.collectivedata.com",
+      "pricingUrl": "https://www.collectivedata.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Fleet and equipment management software for government and utility fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "fleet-command",
+      "name": "Fleetroot",
+      "url": "https://www.fleetroot.com",
+      "pricingUrl": "https://www.fleetroot.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Cloud fleet operations, vehicle maintenance, and dispatch automation suite.",
+      "model": "quote"
+    },
+    {
+      "slug": "driveroo",
+      "name": "Driveroo",
+      "url": "https://www.driveroo.com",
+      "pricingUrl": "https://www.driveroo.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Visual mobile vehicle inspection and preventive maintenance workflow tool.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_asset",
+        "planName": "Essentials",
+        "annualMonthly": 5.0,
+        "monthlyRate": 5.0,
+        "note": "Essentials $5/asset/mo; Pro $7/asset/mo (preventive maintenance).",
+        "sourceUrl": "https://www.driveroo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zendu-it",
+      "name": "Zenduit",
+      "url": "https://zenduit.com",
+      "pricingUrl": "https://zenduit.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Telematics add-ons, fleet maintenance schedules, and field service visibility.",
+      "model": "quote"
+    },
+    {
+      "slug": "record360",
+      "name": "Record360",
+      "url": "https://record360.com",
+      "pricingUrl": "https://record360.com/",
+      "cat": "fleet-maintenance",
+      "desc": "Digital asset condition inspection and damage documentation for rental fleets.",
+      "model": "quote"
+    },
+    {
+      "slug": "inspectall",
+      "name": "InspectAll",
+      "url": "https://www.inspectall.com",
+      "pricingUrl": "https://www.inspectall.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile field inspection forms, photo logs, and asset maintenance tracking.",
+      "model": "quote"
+    },
+    {
+      "slug": "fulcrum-app",
+      "name": "Fulcrum",
+      "url": "https://www.fulcrumapp.com",
+      "pricingUrl": "https://www.fulcrumapp.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Field inspection, GIS asset collection, and mobile workflow automation.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Professional",
+        "annualMonthly": 43.0,
+        "monthlyRate": 43.0,
+        "note": "Professional $43/user/mo; Enterprise $55/user/mo.",
+        "sourceUrl": "https://www.fulcrumapp.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "safetyculture",
+      "name": "SafetyCulture",
+      "url": "https://safetyculture.com",
+      "pricingUrl": "https://mitti.com/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile inspection checklists, issue reporting, and equipment tracking for field teams.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Premium",
+        "annualMonthly": 24.0,
+        "monthlyRate": 29.0,
+        "freeTier": true,
+        "note": "Free up to 10 users (redirected to Mitti pricing). Premium $24/seat/mo annual / $29 monthly.",
+        "sourceUrl": "https://mitti.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "lumiform",
+      "name": "Lumiform",
+      "url": "https://lumiformapp.com",
+      "pricingUrl": "https://lumiformapp.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Digital inspection checklists, corrective actions, and maintenance scheduling.",
+      "model": "quote"
+    },
+    {
+      "slug": "fluix",
+      "name": "Fluix",
+      "url": "https://fluix.io",
+      "pricingUrl": "https://fluix.io/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "No-code field inspection forms and maintenance workflow automation.",
+      "model": "quote"
+    },
+    {
+      "slug": "array-forms",
+      "name": "Array",
+      "url": "https://buildarray.com",
+      "pricingUrl": "https://www.buildarray.com/pricing",
+      "cat": "fleet-maintenance",
+      "desc": "Field data capture, inspection checklists, and crew dispatch reporting.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essential",
+        "annualMonthly": 30.0,
+        "monthlyRate": 30.0,
+        "note": "Essential $30/user/mo; Pro $40/user/mo.",
+        "sourceUrl": "https://www.buildarray.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gocanvas",
+      "name": "GoCanvas",
+      "url": "https://www.gocanvas.com",
+      "pricingUrl": "https://www.gocanvas.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile work orders, inspection forms, and dispatch workflows for field crews.",
+      "model": "quote"
+    },
+    {
+      "slug": "doforms",
+      "name": "doForms",
+      "url": "https://www.doforms.com",
+      "pricingUrl": "https://www.doforms.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile field forms, dispatch, and equipment inspection capture.",
+      "model": "quote"
+    },
+    {
+      "slug": "device-magic",
+      "name": "Device Magic",
+      "url": "https://www.devicemagic.com",
+      "pricingUrl": "https://www.devicemagic.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Mobile forms for field inspections, work orders, and photo documentation.",
+      "model": "quote"
+    },
+    {
+      "slug": "fastfield",
+      "name": "FastField",
+      "url": "https://www.fastfieldforms.com",
+      "pricingUrl": "https://www.fastfieldforms.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Offline mobile inspection forms and workflow dispatch for field teams.",
+      "model": "quote"
+    },
+    {
+      "slug": "prontoforms",
+      "name": "TrueContext",
+      "url": "https://www.truecontext.com",
+      "pricingUrl": "https://truecontext.com/pricing/",
+      "cat": "fleet-maintenance",
+      "desc": "Enterprise mobile forms for industrial field service and asset inspections.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team Starter",
+        "annualMonthly": 400.0,
+        "monthlyRate": 400.0,
+        "note": "TrueContext starts at $400/mo billed annually for the team.",
+        "sourceUrl": "https://truecontext.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "calcom-oss",
+      "name": "Cal.com",
+      "url": "https://cal.com",
+      "pricingUrl": "https://github.com/calcom/cal.diy",
+      "cat": "field-service",
+      "desc": "Open-source scheduling infrastructure for service bookings and dispatch slots.",
+      "model": "oss",
+      "repo": "calcom/cal.com",
+      "stars": 51078,
+      "license": "MIT",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 51,078 GitHub stars, last push 2026-12-23). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/calcom/cal.diy",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "snipe-it",
+      "name": "Snipe-IT",
+      "url": "https://snipeitapp.com",
+      "pricingUrl": "https://github.com/grokability/snipe-it",
+      "cat": "equipment-tracking",
+      "desc": "Open-source asset management for equipment tracking, QR labels, and check-outs.",
+      "model": "oss",
+      "repo": "grokability/snipe-it",
+      "stars": 15426,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-21",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 15,426 GitHub stars, last push 2026-12-21). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/grokability/snipe-it",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "grocy",
+      "name": "Grocy",
+      "url": "https://grocy.info",
+      "pricingUrl": "https://github.com/grocy/grocy",
+      "cat": "equipment-tracking",
+      "desc": "Self-hosted consumables, stock, and chores/battery maintenance tracker.",
+      "model": "oss",
+      "repo": "grocy/grocy",
+      "stars": 9807,
+      "license": "MIT",
+      "pushedAt": "2026-12-20",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 9,807 GitHub stars, last push 2026-12-20). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/grocy/grocy",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "traccar",
+      "name": "Traccar",
+      "url": "https://www.traccar.org",
+      "pricingUrl": "https://github.com/traccar/traccar",
+      "cat": "route-dispatch",
+      "desc": "Open-source GPS tracking server supporting 200+ vehicle and asset trackers.",
+      "model": "oss",
+      "repo": "traccar/traccar",
+      "stars": 8407,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 8,407 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/traccar/traccar",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "osrm",
+      "name": "OSRM",
+      "url": "http://project-osrm.org",
+      "pricingUrl": "https://github.com/Project-OSRM/osrm-backend",
+      "cat": "route-dispatch",
+      "desc": "High-performance C++ routing engine over OpenStreetMap road networks.",
+      "model": "oss",
+      "repo": "Project-OSRM/osrm-backend",
+      "stars": 8318,
+      "license": "BSD-2-Clause",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (BSD-2-Clause)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (BSD-2-Clause, 8,318 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/Project-OSRM/osrm-backend",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "inventree",
+      "name": "InvenTree",
+      "url": "https://inventree.org",
+      "pricingUrl": "https://github.com/inventree/InvenTree",
+      "cat": "equipment-tracking",
+      "desc": "Open-source inventory and spare-parts management system with barcode support.",
+      "model": "oss",
+      "repo": "inventree/InvenTree",
+      "stars": 8255,
+      "license": "MIT",
+      "pushedAt": "2026-12-25",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 8,255 GitHub stars, last push 2026-12-25). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/inventree/InvenTree",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "homebox",
+      "name": "Homebox",
+      "url": "https://homebox.software",
+      "pricingUrl": "https://github.com/sysadminsmedia/homebox",
+      "cat": "equipment-tracking",
+      "desc": "Lightweight self-hosted inventory and equipment organizer with QR codes.",
+      "model": "oss",
+      "repo": "sysadminsmedia/homebox",
+      "stars": 8206,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-17",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 8,206 GitHub stars, last push 2026-12-17). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/sysadminsmedia/homebox",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "graphhopper",
+      "name": "GraphHopper",
+      "url": "https://www.graphhopper.com",
+      "pricingUrl": "https://github.com/graphhopper/graphhopper",
+      "cat": "route-dispatch",
+      "desc": "Fast Java route planning and vehicle routing engine for OpenStreetMap.",
+      "model": "oss",
+      "repo": "graphhopper/graphhopper",
+      "stars": 6865,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-22",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 6,865 GitHub stars, last push 2026-12-22). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/graphhopper/graphhopper",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "fleetbase",
+      "name": "Fleetbase",
+      "url": "https://www.fleetbase.io",
+      "pricingUrl": "https://github.com/fleetbase/fleetbase",
+      "cat": "route-dispatch",
+      "desc": "Modular open-source logistics, dispatch, and fleet operations platform.",
+      "model": "oss",
+      "repo": "fleetbase/fleetbase",
+      "stars": 5185,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 5,185 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/fleetbase/fleetbase",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "easyappointments",
+      "name": "Easy!Appointments",
+      "url": "https://easyappointments.org",
+      "pricingUrl": "https://github.com/alextselegidis/easyappointments",
+      "cat": "field-service",
+      "desc": "Open-source appointment and service visit scheduling web application.",
+      "model": "oss",
+      "repo": "alextselegidis/easyappointments",
+      "stars": 4566,
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-21",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (GPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (GPL-3.0, 4,566 GitHub stars, last push 2026-12-21). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/alextselegidis/easyappointments",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "lubelogger",
+      "name": "LubeLogger",
+      "url": "https://lubelogger.com",
+      "pricingUrl": "https://github.com/hargata/lubelog",
+      "cat": "fleet-maintenance",
+      "desc": "Self-hosted vehicle service history, fuel logs, and maintenance reminder tracker.",
+      "model": "oss",
+      "repo": "hargata/lubelog",
+      "stars": 3035,
+      "license": "MIT",
+      "pushedAt": "2026-11-19",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 3,035 GitHub stars, last push 2026-11-19). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/hargata/lubelog",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "vroom",
+      "name": "VROOM",
+      "url": "http://vroom-project.org",
+      "pricingUrl": "https://github.com/VROOM-Project/vroom",
+      "cat": "route-dispatch",
+      "desc": "Open-source vehicle routing optimization engine for multi-stop dispatch.",
+      "model": "oss",
+      "repo": "VROOM-Project/vroom",
+      "stars": 1957,
+      "license": "BSD-2-Clause",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (BSD-2-Clause)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (BSD-2-Clause, 1,957 GitHub stars, last push 2026-12-23). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/VROOM-Project/vroom",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "partdb",
+      "name": "Part-DB",
+      "url": "https://docs.part-db.de",
+      "pricingUrl": "https://github.com/Part-DB/Part-DB-server",
+      "cat": "equipment-tracking",
+      "desc": "Open-source spare parts and maintenance components inventory manager.",
+      "model": "oss",
+      "repo": "Part-DB/Part-DB-server",
+      "stars": 1894,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 1,894 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/Part-DB/Part-DB-server",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "koillection",
+      "name": "Koillection",
+      "url": "https://koillection.github.io",
+      "pricingUrl": "https://github.com/benjaminjonard/koillection",
+      "cat": "equipment-tracking",
+      "desc": "Self-hosted asset and equipment catalog manager with custom fields.",
+      "model": "oss",
+      "repo": "benjaminjonard/koillection",
+      "stars": 1372,
+      "license": "MIT",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 1,372 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/benjaminjonard/koillection",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "traccar-web",
+      "name": "Traccar Web",
+      "url": "https://www.traccar.org",
+      "pricingUrl": "https://github.com/traccar/traccar-web",
+      "cat": "fleet-maintenance",
+      "desc": "Open-source fleet GPS dashboard frontend paired with Traccar server.",
+      "model": "oss",
+      "repo": "traccar/traccar-web",
+      "stars": 1215,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (Apache-2.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (Apache-2.0, 1,215 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/traccar/traccar-web",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "openboxes",
+      "name": "OpenBoxes",
+      "url": "https://openboxes.com",
+      "pricingUrl": "https://github.com/openboxes/openboxes",
+      "cat": "equipment-tracking",
+      "desc": "Open-source supply chain and parts stock tracking platform.",
+      "model": "oss",
+      "repo": "openboxes/openboxes",
+      "stars": 950,
+      "license": "EPL-1.0",
+      "pushedAt": "2026-12-23",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (EPL-1.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (EPL-1.0, 950 GitHub stars, last push 2026-12-23). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/openboxes/openboxes",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "atlas-cmms",
+      "name": "Atlas CMMS",
+      "url": "https://www.atlas-cmms.com",
+      "pricingUrl": "https://github.com/Grashjs/cmms",
+      "cat": "cmms-maintenance",
+      "desc": "Self-hosted open-source CMMS web and mobile app for work orders and preventive maintenance.",
+      "model": "oss",
+      "repo": "Grashjs/cmms",
+      "stars": 906,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-24",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 906 GitHub stars, last push 2026-12-24). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/Grashjs/cmms",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hammond",
+      "name": "Hammond",
+      "url": "https://github.com/akhilrex/hammond",
+      "pricingUrl": "https://github.com/akhilrex/hammond",
+      "cat": "fleet-maintenance",
+      "desc": "Self-hosted vehicle expense, fuel, and maintenance tracking dashboard.",
+      "model": "oss",
+      "repo": "akhilrex/hammond",
+      "stars": 590,
+      "license": "AGPL-3.0",
+      "pushedAt": "2023-01-30",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 590 GitHub stars, last push 2023-01-30). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/akhilrex/hammond",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "oca-fsm",
+      "name": "Odoo Field Service (OCA)",
+      "url": "https://github.com/OCA/field-service",
+      "pricingUrl": "https://github.com/OCA/field-service",
+      "cat": "field-service",
+      "desc": "Community field service management modules covering orders, routes, and territories.",
+      "model": "oss",
+      "repo": "OCA/field-service",
+      "stars": 214,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-21",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 214 GitHub stars, last push 2026-12-21). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/OCA/field-service",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "oca-maint",
+      "name": "Odoo Maintenance (OCA)",
+      "url": "https://github.com/OCA/maintenance",
+      "pricingUrl": "https://github.com/OCA/maintenance",
+      "cat": "cmms-maintenance",
+      "desc": "Open-source maintenance and equipment lifecycle extensions for Odoo.",
+      "model": "oss",
+      "repo": "OCA/maintenance",
+      "stars": 119,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-17",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (AGPL-3.0)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (AGPL-3.0, 119 GitHub stars, last push 2026-12-17). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/OCA/maintenance",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "liberus-cmms",
+      "name": "Liberu CMMS",
+      "url": "https://github.com/liberusoftware/project-maintenance-laravel-php-filament",
+      "pricingUrl": "https://github.com/liberusoftware/project-maintenance-laravel-php-filament",
+      "cat": "cmms-maintenance",
+      "desc": "Laravel and Filament open-source CMMS for work orders and asset maintenance.",
+      "model": "oss",
+      "repo": "liberusoftware/project-maintenance-laravel-php-filament",
+      "stars": 77,
+      "license": "MIT",
+      "pushedAt": "2026-12-22",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Self-hosted (MIT)",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "freeTier": true,
+        "note": "Open-source license is $0 (MIT, 77 GitHub stars, last push 2026-12-22). Hosting, GPS hardware, and maintenance labor billed separately.",
+        "sourceUrl": "https://github.com/liberusoftware/project-maintenance-laravel-php-filament",
+        "verifiedDate": "2026-12-25"
+      }
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "slug": "equipment-tracking-and-fleet-maintenance-tco-2026",
+  "title": "Equipment Tracking, Tool Cribs & Fleet Maintenance TCO in 2026",
+  "subtitle": "Verified 2026 USD rate cards across 22 equipment-tracking and fleet-maintenance platforms, with worked budgets from 5 to 150 vehicles and 100 to 1,000 tracked assets.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "All prices reflect publicly published USD list rates verified on 2026-12-25 and exclude sales tax, onboarding, physical QR or RFID tags, GPS hardware, cellular SIM plans, payment-processing fees, SMS overages, and custom enterprise quotes. This guide is for budgeting and procurement planning only; it does not constitute safety-compliance approval, DOT/OSHA or statutory inspection sign-off, engineering certification, accounting advice, or legal counsel.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Four Pricing Mechanics Behind Equipment and Fleet Software",
+      "paragraphs": [
+        "Equipment tracking and fleet maintenance vendors sell to overlapping operations teams, yet they price on four completely different meters: per item or asset count, per vehicle, per named seat or employee block, and flat shop tier. Picking the wrong meter routinely doubles or triples annual spend without adding capabilities your crew uses.",
+        "Across the 22 verified commercial rate cards in CrewKnot's 2026 catalog (11 equipment-tracking tools and 11 fleet-maintenance and inspection tools), entry points run from $0 for tightly bounded free tiers up to $400/mo or more for enterprise mobile-form bundles. The sharpest savings appear when buyers match their real growth driver—asset count, vehicle count, technician headcount, or bay count—to a vendor charging on a different axis."
+      ],
+      "bullets": [
+        "Free-tier boundaries worth testing first: Simply Fleet is free up to 5 vehicles (3 users), Sortly is free for 100 items and 1 user, and SafetyCulture lists a free tier up to 10 users (redirected to Mitti pricing).",
+        "Lowest published per-vehicle baseline: Simply Fleet Basic at $3/vehicle/mo ($36/vehicle/yr), followed by Fleetio Essential at $4/vehicle/mo billed annually ($5/vehicle/mo monthly), Driveroo Essentials at $5/asset/mo, and RTA Fleet Standard at $6/asset/mo with unlimited users.",
+        "Unlimited-user pricing advantage: Timly Essential+ (from $229/mo) and RTA Fleet Standard ($6/asset/mo billed annually) both remove per-user seat fees. ShareMyToolbox offers unlimited view-only users while billing $100/mo for the first admin plus $10/employee sold in blocks of 5.",
+        "Repair-shop flat tiers decouple cost from vehicle count: Fullbay Solo ($149/mo), Tekmetric Start ($179/mo annual or $199/mo monthly), and Shopmonkey Basic ($215/mo annual or $239/mo monthly) bill per shop tier rather than per customer vehicle.",
+        "Hidden TCO outside the subscription: durable QR or barcode labels, rugged mobile devices, SMS overages (such as Fullbay's $0.05/text beyond included allocations), QuickBooks or ERP integrations, SSO add-ons (Shelf SSO from $9/user/mo), and annual-billing commitments."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Equipment Tracking & Tool Crib Rate Cards (11 Vendors)",
+      "paragraphs": [
+        "The equipment-tracking category covers QR tool check-out, tool cribs, IT and field asset registries, service-history logs, and rental availability tracking. Most vendors charge flat asset-band subscriptions rather than strict per-asset fees, though BlueFolder prices per user with minimum seat floors and ShareMyToolbox mixes a base admin fee with 5-employee blocks.",
+        "Note Shelf's position in this table: it is open-source-backed and offers lower annual entry pricing ($190/yr on Plus, $370/yr on Team) with SSO priced separately from $9/user/mo. Conversely, Booqable and EZRentOut target rental operators rather than internal tool cribs, which explains why EZRentOut opens at $399/mo billed annually."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Model / Unit",
+          "Published Entry & Tiers (USD, verified 2026-12-25)",
+          "Key Limit / User Rule"
+        ],
+        "rows": [
+          [
+            "Sortly",
+            "Freemium / flat_tier",
+            "Free ($0); Advanced $24/mo ($288/yr); Ultra $74/mo ($888/yr); Premium $149/mo ($1,788/yr)",
+            "Free: 100 items, 1 user. Advanced: 500 items (band up to 2 users); Ultra band up to 5 users; Premium band up to 15 users."
+          ],
+          [
+            "Shelf",
+            "Commercial / flat_tier",
+            "Plus $190/yr ($15.83/mo equiv.); Team $370/yr ($30.83/mo equiv.)",
+            "Open-source-backed QR booking. SSO add-on from $9/user/mo."
+          ],
+          [
+            "Reftab",
+            "Commercial / flat_tier",
+            "Basic $31.25/mo annual ($375/yr); Pro $62.50/mo ($750/yr); Business $125/mo ($1,500/yr)",
+            "Basic covers 250 assets. Confirm asset caps for Pro and Business before scaling past 250."
+          ],
+          [
+            "GoCodes",
+            "Commercial / flat_tier",
+            "$550/yr ($45.83/mo, 200 assets); $1,100/yr (500); $1,950/yr (1,000); $2,750/yr (2,000)",
+            "Annual asset bands with QR GPS scan logs and mobile check-out."
+          ],
+          [
+            "EZOfficeInventory",
+            "Commercial / flat_tier",
+            "Essential $81.41/mo; Advanced $117.11/mo; Premium $142.10/mo",
+            "Published baseline is 500 items. Higher item counts scale above these figures."
+          ],
+          [
+            "ShareMyToolbox",
+            "Commercial / flat_tier",
+            "$100/mo first admin + $10/employee sold in blocks of 5 ($50/block)",
+            "Unlimited view-only users; active field employees billed in 5-person increments."
+          ],
+          [
+            "BlueTally",
+            "Commercial / flat_tier",
+            "Core $199/mo; Business $299/mo; Corporate $499/mo",
+            "Vendor states annual billing saves 2 months; confirm exact annualized quote at checkout."
+          ],
+          [
+            "Timly",
+            "Commercial / flat_tier",
+            "Essential+ from $229/mo ($2,748/yr); Professional from $569/mo ($6,828/yr)",
+            "Unlimited users included; starting price rises with larger asset packs or modules."
+          ],
+          [
+            "BlueFolder",
+            "Commercial / per_user",
+            "Pro $62.50/user/mo; Pro Plus $92/user/mo; Enterprise $110/user/mo",
+            "Minimum seats enforced: Pro min 2 users ($125/mo), Pro Plus min 3 ($276/mo), Enterprise min 5 ($550/mo)."
+          ],
+          [
+            "Booqable",
+            "Commercial / flat_tier",
+            "Essential $29/mo annual ($35/mo monthly); Grow $69/$87; Start $149/$187",
+            "Equipment rental focus; catalog bands cover up to 3, 8, and 20 users."
+          ],
+          [
+            "EZRentOut",
+            "Commercial / flat_tier",
+            "Growth $399/mo annual ($4,788/yr); Premium $499/mo annual ($5,988/yr)",
+            "Equipment rental utilization, billing, and maintenance suite billed annually."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Equipment Budgets: 100, 250, 500, and 1,000 Tracked Assets",
+      "paragraphs": [
+        "When comparing flat asset-band plans, step-function cliffs matter more than headline entry prices. GoCodes publishes four exact annual asset caps, which makes unit economics easy to calculate: $2.75/asset/yr at 200 assets ($550/yr), $2.20/asset/yr at 500 assets ($1,100/yr), $1.95/asset/yr at 1,000 assets ($1,950/yr), and $1.38/asset/yr at 2,000 assets ($2,750/yr).",
+        "Where a vendor's catalog entry does not publish an exact cap for 250 or 1,000 items (for example, Reftab Pro/Business, Sortly Ultra/Premium, or EZOfficeInventory above 500 items), the table below avoids guessing and marks that cell as requiring direct vendor confirmation. Never budget off an extrapolated cap before confirming on the live pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "100 Assets (Annual / Mo Eq.)",
+          "250 Assets (Annual / Mo Eq.)",
+          "500 Assets (Annual / Mo Eq.)",
+          "1,000 Assets (Annual / Mo Eq.)"
+        ],
+        "rows": [
+          [
+            "Sortly (Free -> Paid)",
+            "Free: $0/yr (1 user max)",
+            "Advanced: $288/yr ($24.00/mo, 2-user band)",
+            "Advanced: $288/yr ($24.00/mo, 500-item cap)",
+            "Verify Ultra ($888/yr) or Premium ($1,788/yr) item cap"
+          ],
+          [
+            "Reftab (Annual)",
+            "Basic: $375/yr ($31.25/mo, <=250)",
+            "Basic: $375/yr ($31.25/mo, exact cap)",
+            "Confirm cap; Pro $750/yr or Business $1,500/yr",
+            "Confirm asset cap directly on reftab.com/pricing"
+          ],
+          [
+            "GoCodes (Annual Bands)",
+            "200-asset tier: $550/yr ($45.83/mo)",
+            "500-asset tier: $1,100/yr ($91.67/mo)",
+            "500-asset tier: $1,100/yr ($91.67/mo)",
+            "1,000-asset tier: $1,950/yr ($162.50/mo)"
+          ],
+          [
+            "Shelf (Annual Base)",
+            "Plus $190/yr ($15.83/mo); Team $370/yr",
+            "Plus $190/yr ($15.83/mo); Team $370/yr (verify limits)",
+            "Verify tier cap; SSO +$9/user/mo if needed",
+            "Verify tier cap directly on shelf.nu/pricing"
+          ],
+          [
+            "EZOfficeInventory",
+            "Catalog baseline is 500 items ($976.92/yr)",
+            "Catalog baseline is 500 items ($976.92/yr)",
+            "Essential: $976.92/yr ($81.41/mo); Adv $1,405.32/yr",
+            "Confirm 1,000-item quote directly on ezo.io"
+          ],
+          [
+            "Timly (Unlimited Users)",
+            "Essential+ from $2,748/yr ($229/mo base)",
+            "Essential+ from $2,748/yr (verify asset pack)",
+            "Essential+ from $2,748/yr (verify asset pack)",
+            "Verify asset pack; Pro from $6,828/yr ($569/mo)"
+          ],
+          [
+            "BlueTally (Published Base)",
+            "Core $199/mo ($2,388 at 12×mo; 2 mos off annual*)",
+            "Core $199/mo (verify asset cap)",
+            "Core $199/mo or Business $299/mo (verify cap)",
+            "Verify asset cap; Corporate $499/mo base"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Tool-Crib User Math: Unlimited-User QR Plans vs Employee Blocks vs Per-User Seats",
+      "paragraphs": [
+        "Construction and MEP contractors rarely fail because they own too few tools—they struggle because 15 to 50 field technicians need to scan QR tags without paying $60 per seat. That makes user-licensing rules decisive once a crew grows past 5 people.",
+        "ShareMyToolbox bridges the gap by keeping view-only accounts unlimited while charging $100/mo for the first admin plus $10/employee sold in blocks of 5 ($50 per block). Here is the exact worked math for 1 admin plus active field employees versus BlueFolder's per-user pricing:"
+      ],
+      "bullets": [
+        "ShareMyToolbox (1 admin + 5 active employees, 1 block): $100 + $50 = $150/mo ($1,800/yr), plus unlimited view-only users.",
+        "ShareMyToolbox (1 admin + 10 active employees, 2 blocks): $100 + $100 = $200/mo ($2,400/yr).",
+        "ShareMyToolbox (1 admin + 15 active employees, 3 blocks): $100 + $150 = $250/mo ($3,000/yr).",
+        "ShareMyToolbox (1 admin + 25 active employees, 5 blocks): $100 + $250 = $350/mo ($4,200/yr).",
+        "ShareMyToolbox (1 admin + 30 active employees, 6 blocks): $100 + $300 = $400/mo ($4,800/yr).",
+        "BlueFolder Pro ($62.50/user/mo, min 2 users): 2 users = $125/mo ($1,500/yr); 5 users = $312.50/mo ($3,750/yr); 10 users = $625/mo ($7,500/yr); 15 users = $937.50/mo ($11,250/yr); 30 users = $1,875/mo ($22,500/yr).",
+        "Timly Essential+ (unlimited users, from $229/mo / $2,748/yr): At 15 active employees, Timly's base tier ($229/mo) undercuts ShareMyToolbox ($250/mo) and BlueFolder Pro ($937.50/mo)—provided your asset count fits inside Essential+ without paid upgrades.",
+        "BlueTally Core ($199/mo list; annual billing saves 2 months, which equals $1,990/yr if applied directly to the $199 list rate): worth comparing when an audit trail and check-in workflow matter more than field construction tool-crib features."
+      ]
+    },
+    {
+      "heading": "Complete 2026 Fleet Maintenance, Repair Shop & Field Inspection Rate Cards (11 Vendors)",
+      "paragraphs": [
+        "The fleet-maintenance category splits cleanly into three buyer segments: vehicle and asset owners (billed per vehicle or asset), commercial repair shops (billed on flat shop tiers), and inspection-heavy field compliance teams (billed per user/seat or flat team starter).",
+        "Mixing those segments in a single spreadsheet leads to false comparisons. Fleetio and Simply Fleet track odometer intervals, preventive maintenance, and fuel logs for fleet owners; Fullbay, Tekmetric, and Shopmonkey run customer estimates, bay workflow, parts markups, and invoicing for repair shops; SafetyCulture, Array, Fulcrum, and TrueContext specialize in mobile checklists and data capture."
+      ],
+      "table": {
+        "headers": [
+          "Product",
+          "Segment / Unit",
+          "Published Rate Card (USD, verified 2026-12-25)",
+          "Key Billing Rule / Note"
+        ],
+        "rows": [
+          [
+            "Simply Fleet",
+            "Fleet owner / per_vehicle (freemium)",
+            "Free ($0); Basic $3/vehicle/mo; Pro $5/vehicle/mo",
+            "Free up to 5 vehicles (3 users). Confirm whether vehicles 1–5 are billed once over 5."
+          ],
+          [
+            "Fleetio",
+            "Fleet owner / per_vehicle",
+            "Essential $4/veh/mo annual ($5 monthly); Pro $7 annual; Premium $10 annual",
+            "Pro and Premium are billed annually only."
+          ],
+          [
+            "Driveroo",
+            "Fleet owner / per_asset",
+            "Essentials $5/asset/mo; Pro $7/asset/mo",
+            "Visual mobile vehicle inspection; Pro adds preventive maintenance."
+          ],
+          [
+            "RTA Fleet",
+            "Fleet owner / per_asset",
+            "Standard $6/asset/mo annual; higher tiers $8 and $11/asset/mo",
+            "Unlimited users included; aimed at municipalities, transit, and private shops."
+          ],
+          [
+            "Fullbay",
+            "Heavy-duty shop / flat_tier",
+            "Solo shops $149/mo ($1,788/yr)",
+            "Additional SMS billed at $0.05/text. Multi-bay shops require custom quote."
+          ],
+          [
+            "Tekmetric",
+            "Repair shop / flat_tier",
+            "Start $179 ann ($199 mo); Grow $309 ($349); Scale $409 ($439)",
+            "Flat shop tiers covering repair orders, digital inspections, and parts."
+          ],
+          [
+            "Shopmonkey",
+            "Repair shop / flat_tier",
+            "Basic $215 ann ($239 mo); Clever $359 ($399); Genius $449 ($499)",
+            "Annual billing saves $288/yr (Basic), $480/yr (Clever), or $600/yr (Genius)."
+          ],
+          [
+            "SafetyCulture",
+            "Inspections / per_user (freemium)",
+            "Free ($0); Premium $24/seat/mo annual ($29 monthly)",
+            "Free up to 10 users (pricing redirects to Mitti at mitti.com/pricing)."
+          ],
+          [
+            "Array",
+            "Inspections / per_user",
+            "Essential $30/user/mo; Pro $40/user/mo",
+            "Mobile field data capture, checklists, and crew dispatch reporting."
+          ],
+          [
+            "Fulcrum",
+            "Inspections / per_user",
+            "Professional $43/user/mo; Enterprise $55/user/mo",
+            "GIS asset collection, field inspection, and mobile automation."
+          ],
+          [
+            "TrueContext",
+            "Enterprise forms / flat_tier",
+            "Team Starter from $400/mo billed annually ($4,800/yr)",
+            "Formerly ProntoForms; built for industrial field service and complex forms."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Fleet Budgets: 5, 15, 30, 75, and 150 Vehicles or Assets",
+      "paragraphs": [
+        "Every figure below uses exact arithmetic from verified 2026-12-25 rate cards. For Simply Fleet above the 5-vehicle free limit, we calculate full-fleet billing (for example, 15 × $3 = $45/mo) because most SMB subscriptions bill the entire active fleet once you cross a free cap; buyers should verify at checkout whether the first 5 vehicles remain discounted.",
+        "Annual figures assume 12 months of active vehicles at the published rate. Per-vehicle tools stay dramatically cheaper at 5 to 30 vehicles, while flat-tier shop suites look lower on software alone once you pass 50 to 75 units—though only if a repair-shop workflow matches your daily operations."
+      ],
+      "table": {
+        "headers": [
+          "Plan (Monthly / Annual)",
+          "5 Vehicles",
+          "15 Vehicles",
+          "30 Vehicles",
+          "75 Vehicles",
+          "150 Vehicles"
+        ],
+        "rows": [
+          [
+            "Simply Fleet Basic ($3/veh)*",
+            "$0/mo ($0/yr, free <=5)",
+            "$45/mo ($540/yr)",
+            "$90/mo ($1,080/yr)",
+            "$225/mo ($2,700/yr)",
+            "$450/mo ($5,400/yr)"
+          ],
+          [
+            "Simply Fleet Pro ($5/veh)*",
+            "$0/mo ($0/yr, free <=5)",
+            "$75/mo ($900/yr)",
+            "$150/mo ($1,800/yr)",
+            "$375/mo ($4,500/yr)",
+            "$750/mo ($9,000/yr)"
+          ],
+          [
+            "Fleetio Essential Annual ($4)",
+            "$20/mo ($240/yr)",
+            "$60/mo ($720/yr)",
+            "$120/mo ($1,440/yr)",
+            "$300/mo ($3,600/yr)",
+            "$600/mo ($7,200/yr)"
+          ],
+          [
+            "Fleetio Essential Monthly ($5)",
+            "$25/mo ($300/yr)",
+            "$75/mo ($900/yr)",
+            "$150/mo ($1,800/yr)",
+            "$375/mo ($4,500/yr)",
+            "$750/mo ($9,000/yr)"
+          ],
+          [
+            "Fleetio Pro Annual ($7)",
+            "$35/mo ($420/yr)",
+            "$105/mo ($1,260/yr)",
+            "$210/mo ($2,520/yr)",
+            "$525/mo ($6,300/yr)",
+            "$1,050/mo ($12,600/yr)"
+          ],
+          [
+            "Fleetio Premium Annual ($10)",
+            "$50/mo ($600/yr)",
+            "$150/mo ($1,800/yr)",
+            "$300/mo ($3,600/yr)",
+            "$750/mo ($9,000/yr)",
+            "$1,500/mo ($18,000/yr)"
+          ],
+          [
+            "Driveroo Essentials ($5/asset)",
+            "$25/mo ($300/yr)",
+            "$75/mo ($900/yr)",
+            "$150/mo ($1,800/yr)",
+            "$375/mo ($4,500/yr)",
+            "$750/mo ($9,000/yr)"
+          ],
+          [
+            "Driveroo Pro ($7/asset)",
+            "$35/mo ($420/yr)",
+            "$105/mo ($1,260/yr)",
+            "$210/mo ($2,520/yr)",
+            "$525/mo ($6,300/yr)",
+            "$1,050/mo ($12,600/yr)"
+          ],
+          [
+            "RTA Fleet Standard ($6, unlim. users)",
+            "$30/mo ($360/yr)",
+            "$90/mo ($1,080/yr)",
+            "$180/mo ($2,160/yr)",
+            "$450/mo ($5,400/yr)",
+            "$900/mo ($10,800/yr)"
+          ],
+          [
+            "RTA Fleet Higher Tiers ($8 / $11)",
+            "$40 / $55/mo",
+            "$120 / $165/mo",
+            "$240 / $330/mo",
+            "$600 / $825/mo",
+            "$1,200 / $1,650/mo"
+          ],
+          [
+            "Fullbay Solo (flat shop tier)",
+            "$149/mo ($1,788/yr)",
+            "$149/mo ($1,788/yr)",
+            "$149/mo ($1,788/yr)",
+            "$149/mo ($1,788/yr)",
+            "$149/mo ($1,788/yr)"
+          ],
+          [
+            "Tekmetric Start Annual (flat)",
+            "$179/mo ($2,148/yr)",
+            "$179/mo ($2,148/yr)",
+            "$179/mo ($2,148/yr)",
+            "$179/mo ($2,148/yr)",
+            "$179/mo ($2,148/yr)"
+          ],
+          [
+            "Shopmonkey Basic Annual (flat)",
+            "$215/mo ($2,580/yr)",
+            "$215/mo ($2,580/yr)",
+            "$215/mo ($2,580/yr)",
+            "$215/mo ($2,580/yr)",
+            "$215/mo ($2,580/yr)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Seat Budgets for Inspections & Repair-Shop Annual Savings",
+      "paragraphs": [
+        "When inspection tools replace paper walkaround forms, budget by inspector headcount rather than trucks. A 30-vehicle fleet with only 5 mechanics needs 5 seats—not 30—unless every driver submits digital pre-trip inspections in the app. At 30 active drivers, SafetyCulture Premium annual ($720/mo, $8,640/yr) exceeds Fleetio Essential annual ($120/mo, $1,440/yr) by $7,200 every year.",
+        "Annual billing also compounds quickly on repair-shop suites and mid-size fleets. Paying annually cuts Fleetio Essential by $1/vehicle/mo—saving $180/yr at 15 vehicles, $360/yr at 30, $900/yr at 75, and $1,800/yr at 150 vehicles. Tekmetric saves $240/yr (Start), $480/yr (Grow), or $360/yr (Scale). Shopmonkey saves $288/yr (Basic), $480/yr (Clever), or $600/yr (Genius)."
+      ],
+      "table": {
+        "headers": [
+          "Inspection Tool (Per User)",
+          "5 Users (Annual / Mo)",
+          "10 Users (Annual / Mo)",
+          "15 Users (Annual / Mo)",
+          "30 Users (Annual / Mo)"
+        ],
+        "rows": [
+          [
+            "SafetyCulture Premium Annual ($24, <=10 free)",
+            "$0/yr ($0/mo)",
+            "$0/yr ($0/mo)",
+            "$4,320/yr ($360/mo)",
+            "$8,640/yr ($720/mo)"
+          ],
+          [
+            "SafetyCulture Premium Monthly ($29, <=10 free)",
+            "$0/yr ($0/mo)",
+            "$0/yr ($0/mo)",
+            "$5,220/yr ($435/mo)",
+            "$10,440/yr ($870/mo)"
+          ],
+          [
+            "Array Essential ($30/user/mo)",
+            "$1,800/yr ($150/mo)",
+            "$3,600/yr ($300/mo)",
+            "$5,400/yr ($450/mo)",
+            "$10,800/yr ($900/mo)"
+          ],
+          [
+            "Array Pro ($40/user/mo)",
+            "$2,400/yr ($200/mo)",
+            "$4,800/yr ($400/mo)",
+            "$7,200/yr ($600/mo)",
+            "$14,400/yr ($1,200/mo)"
+          ],
+          [
+            "Fulcrum Professional ($43/user/mo)",
+            "$2,580/yr ($215/mo)",
+            "$5,160/yr ($430/mo)",
+            "$7,740/yr ($645/mo)",
+            "$15,480/yr ($1,290/mo)"
+          ],
+          [
+            "Fulcrum Enterprise ($55/user/mo)",
+            "$3,300/yr ($275/mo)",
+            "$6,600/yr ($550/mo)",
+            "$9,900/yr ($825/mo)",
+            "$19,800/yr ($1,650/mo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Non-Subscription Costs That Shift Real 12-Month TCO",
+      "paragraphs": [
+        "Software invoices rarely represent the full Year-1 outlay for physical asset or fleet rollouts. Before signing an annual agreement, build four separate line items into your procurement sheet so field crews do not stall mid-deployment:"
+      ],
+      "bullets": [
+        "SMS and notification overages: Fullbay explicitly lists additional SMS at $0.05/text beyond base allocations. High-volume repair shops sending 3,000 extra status texts per month add $150/mo ($1,800/yr)—matching the entire Solo base fee.",
+        "SSO and security add-ons: Shelf starts at $190/yr (Plus) or $370/yr (Team), yet enabling SSO adds from $9/user/mo. For 25 corporate users, SSO alone costs at least $225/mo ($2,700/yr)—more than seven times the Team base subscription.",
+        "Physical labels, tags, and hardware: Weatherproof QR/metal plates for construction tools, barcode scanners, and mounts sit outside software pricing. GPS hardware is billed separately too—compare against published route-dispatch GPS rates such as Bouncie ($8.35/device/mo for 3+ devices plus $89.99 one-time OBD hardware), Quartix ($14/vehicle/mo), or Linxup ($25/vehicle/mo with $0 hardware; asset trackers $15/tracker/mo).",
+        "Annual lock-in and seat minimums: BlueFolder enforces 2-user (Pro), 3-user (Pro Plus), and 5-user (Enterprise) minimums, while Fleetio Pro/Premium, RTA Fleet, TrueContext, EZRentOut, GoCodes, and Shelf Plus/Team require annual commitments."
+      ]
+    },
+    {
+      "heading": "Buyer Decision Guide: Matching Your Crew to the Right Pricing Model",
+      "paragraphs": [
+        "Shortlist two vendors that fit your primary cost axis, run a 14-day pilot on one job site or garage bay with real QR tags and mobile photos, and double-check export portability (CSV/PDF) before committing to annual billing."
+      ],
+      "bullets": [
+        "Small fleet (1–5 vehicles, <=3 staff): Start on Simply Fleet's free tier ($0). Once you hit 6 vehicles, compare Simply Fleet Basic ($3/veh/mo) against Fleetio Essential Annual ($4/veh/mo).",
+        "Growing commercial fleet (15–150 vehicles, many drivers): Per-vehicle plans with broad driver access beat per-user inspection tools. Compare Simply Fleet ($3–$5/veh), Fleetio ($4–$10/veh), Driveroo ($5–$7/asset), and RTA Fleet ($6–$11/asset with unlimited users).",
+        "Solo heavy-duty diesel or auto repair shop: Choose a flat repair-shop suite rather than a fleet-owner tool. Fullbay Solo ($149/mo plus $0.05/extra SMS), Tekmetric Start ($179/mo annual), and Shopmonkey Basic ($215/mo annual) keep billing predictable as customer VIN counts grow.",
+        "Small tool crib (<=100 items, 1 user): Test Sortly Free ($0) or Shelf Plus ($190/yr) before paying $1,000+/yr.",
+        "Mid-size contractor tool crib (200–1,000 tools, 10–30 crew members): Compare GoCodes ($550/yr for 200, $1,100/yr for 500, $1,950/yr for 1,000) and ShareMyToolbox ($150–$400/mo for 5–30 active employees plus unlimited view-only users) against Timly Essential+ (from $229/mo unlimited users) or self-hosted Snipe-IT (see our companion Open-Source guide).",
+        "Equipment rental yard: Evaluate Booqable ($29–$149/mo annual) before stepping up to EZRentOut ($399–$499/mo annual).",
+        "GIS-heavy or industrial inspections: Compare SafetyCulture (free up to 10 users; $24/seat/mo annual above that), Array ($30–$40/user/mo), Fulcrum ($43–$55/user/mo), and TrueContext ($400/mo Team Starter)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which fleet maintenance software has a verified free tier for small fleets?",
+      "a": "Simply Fleet offers a free tier covering up to 5 vehicles and 3 users. Above 5 vehicles, Basic lists at $3/vehicle/mo and Pro at $5/vehicle/mo. For mobile inspection checklists rather than vehicle maintenance logs, SafetyCulture lists a free tier for up to 10 users (pricing redirects to mitti.com/pricing)."
+    },
+    {
+      "q": "How does Sortly's free tier compare with Shelf and Reftab for small tool cribs?",
+      "a": "Sortly's free tier includes 100 items and 1 user ($0/yr), and its Advanced tier is $24/mo ($288/yr) for 500 items. Shelf starts at $190/yr ($15.83/mo equivalent on Plus) or $370/yr (Team), with SSO priced separately from $9/user/mo. Reftab Basic covers 250 assets at $31.25/mo billed annually ($375/yr)."
+    },
+    {
+      "q": "When does a flat-tier repair-shop platform beat per-vehicle fleet maintenance pricing?",
+      "a": "Purely on software price, flat shop tiers ($149/mo Fullbay Solo, $179/mo Tekmetric Start annual, $215/mo Shopmonkey Basic annual) dip below per-vehicle fleet rates around 30 to 55 vehicles. However, repair-shop platforms focus on repair orders, bay scheduling, estimates, and customer invoicing, whereas Fleetio, Simply Fleet, and RTA Fleet focus on internal fleet PMs, fuel logs, and driver inspections."
+    },
+    {
+      "q": "Which equipment or fleet tools include unlimited users?",
+      "a": "In our verified 2026-12-25 catalog notes, Timly (Essential+ from $229/mo, Professional from $569/mo) and RTA Fleet ($6/asset/mo billed annually; higher tiers $8 and $11) explicitly include unlimited users. ShareMyToolbox includes unlimited view-only users, while charging $100/mo for the first admin plus $10/employee sold in blocks of 5."
+    },
+    {
+      "q": "How much does GoCodes cost per asset at 200, 500, 1,000, and 2,000 assets?",
+      "a": "GoCodes publishes annual asset bands of $550/yr for 200 assets ($2.75/asset/yr), $1,100/yr for 500 assets ($2.20/asset/yr), $1,950/yr for 1,000 assets ($1.95/asset/yr), and $2,750/yr for 2,000 assets ($1.38/asset/yr)."
+    },
+    {
+      "q": "Are SafetyCulture and Fulcrum priced per vehicle or per user?",
+      "a": "Both are priced per user (seat), not per vehicle. SafetyCulture Premium is $24/seat/mo billed annually ($29 monthly) after a free tier up to 10 users. Fulcrum Professional is $43/user/mo and Enterprise is $55/user/mo. Array likewise bills per user at $30/user/mo (Essential) or $40/user/mo (Pro)."
+    },
+    {
+      "q": "Does using fleet maintenance or inspection software satisfy DOT or OSHA compliance sign-off?",
+      "a": "No. Software subscriptions organize checklists, reminders, and historical logs, but they do not constitute safety-compliance approval, DOT/OSHA statutory inspection sign-off, or engineering certification. Confirm recordkeeping, retention, and regulatory rules with qualified compliance and legal advisors in your jurisdiction."
+    }
+  ],
+  "sources": [
+    {
+      "label": "EZOfficeInventory Pricing",
+      "url": "https://ezo.io/ezofficeinventory/pricing/"
+    },
+    {
+      "label": "ShareMyToolbox Pricing",
+      "url": "https://www.sharemytoolbox.com/pricing/"
+    },
+    {
+      "label": "GoCodes Pricing",
+      "url": "https://gocodes.com/pricing/"
+    },
+    {
+      "label": "Sortly Pricing",
+      "url": "https://www.sortly.com/pricing/"
+    },
+    {
+      "label": "Reftab Pricing",
+      "url": "https://www.reftab.com/pricing"
+    },
+    {
+      "label": "Shelf Pricing",
+      "url": "https://www.shelf.nu/pricing"
+    },
+    {
+      "label": "BlueFolder Pricing",
+      "url": "https://bluefolder.com/pricing/"
+    },
+    {
+      "label": "Booqable Pricing",
+      "url": "https://booqable.com/pricing/"
+    },
+    {
+      "label": "EZRentOut Pricing",
+      "url": "https://ezo.io/ezrentout/pricing/"
+    },
+    {
+      "label": "Timly Pricing",
+      "url": "https://timly.com/en/pricing/"
+    },
+    {
+      "label": "BlueTally Pricing",
+      "url": "https://bluetally.com/pricing"
+    },
+    {
+      "label": "Fleetio Pricing",
+      "url": "https://www.fleetio.com/pricing"
+    },
+    {
+      "label": "Fullbay Pricing",
+      "url": "https://www.fullbay.com/pricing/"
+    },
+    {
+      "label": "Shopmonkey Pricing",
+      "url": "https://www.shopmonkey.io/pricing"
+    },
+    {
+      "label": "Tekmetric Pricing",
+      "url": "https://www.tekmetric.com/pricing"
+    },
+    {
+      "label": "RTA Fleet Pricing",
+      "url": "https://rtafleet.com/pricing"
+    },
+    {
+      "label": "Simply Fleet Pricing",
+      "url": "https://www.simplyfleet.app/pricing-plan"
+    },
+    {
+      "label": "Driveroo Pricing",
+      "url": "https://www.driveroo.com/pricing/"
+    },
+    {
+      "label": "Fulcrum Pricing",
+      "url": "https://www.fulcrumapp.com/pricing/"
+    },
+    {
+      "label": "SafetyCulture / Mitti Pricing",
+      "url": "https://mitti.com/pricing"
+    },
+    {
+      "label": "Array Pricing",
+      "url": "https://www.buildarray.com/pricing"
+    },
+    {
+      "label": "TrueContext Pricing",
+      "url": "https://truecontext.com/pricing/"
+    },
+    {
+      "label": "Linxup Pricing (GPS Benchmark)",
+      "url": "https://www.linxup.com/pricing"
+    },
+    {
+      "label": "Bouncie Pricing (GPS Benchmark)",
+      "url": "https://www.bouncie.com/pricing"
+    },
+    {
+      "label": "Quartix Pricing (GPS Benchmark)",
+      "url": "https://www.quartix.com/pricing/"
+    }
+  ]
+}

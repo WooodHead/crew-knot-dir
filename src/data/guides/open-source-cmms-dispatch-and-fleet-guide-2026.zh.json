@@ -1,0 +1,545 @@
+{
+  "slug": "open-source-cmms-dispatch-and-fleet-guide-2026",
+  "title": "2026 活跃开源设备维护、派单调度与车队管理软件指南",
+  "subtitle": "收录全部 21 个已核实的 GitHub 开源仓库，按五大类列明原始许可协议、星标数、最近更新日期、协议限制以及自托管硬件与维护成本。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本指南中的 GitHub 仓库名、原始许可协议、星标数、最近推送日期与官方链接均核实于 2026-12-25。开源源码本身的许可费用为 $0，但服务器、备份、硬件、移动端打包与运维工时区间仅为预算估算参考，并非厂商正式报价。本内容不构成开源许可合规法律意见、安全合规审批、法定检验签发或工程认证。",
+  "sections": [
+    {
+      "heading": "核心结论：源码免费不等于总成本为零",
+      "paragraphs": [
+        "截至 2026-12-25，目录共收录 21 个开源仓库，覆盖现场服务预约（3 个）、设备维护 CMMS（3 个）、工具设备与备件追踪（7 个）、路线调度与 GPS 服务（5 个）以及车队维保看板（3 个），合计 138,442 颗 GitHub 星标。",
+        "其中 20 个仓库在 2026 年 11 月至 12 月均有代码提交，维护状态较新。只有一个项目需要特别留意：Hammond（akhilrex/hammond，590 星标，AGPL-3.0）的最近推送日期停留在 2023-01-30，距今接近四年未更新，新团队选型时应先评估安全补丁与长期维护风险。"
+      ],
+      "bullets": [
+        "宽松许可（共 11 个）：6 个 MIT、3 个 Apache-2.0 和 2 个 BSD-2-Clause 项目，保留版权与许可声明后通常可用于商业内部部署或闭源集成。",
+        "传染型许可（共 10 个）：8 个 AGPL-3.0、1 个 GPL-3.0 和 1 个 EPL-1.0 项目。修改源码并对外分发，或在 AGPL-3.0 下通过网络提供服务时，会触发公开修改源码的要求。",
+        "很难靠单一项目替代整套商业软件：实际部署时常见组合是预约工具（Cal.com）或维保工具（Atlas CMMS），再搭配资产管理（Snipe-IT 或 InvenTree）与 GPS 服务（Traccar 加 Traccar Web）。",
+        "算清人工成本再决定是否自建：对于 5 至 15 台车或没有专职运维的小型维修店，低价商业版（如 Simply Fleet Basic $3/车/月、Fleetio Essential 年付 $4/车/月、Shelf Plus $190/年）往往比自行维护服务器更省钱。"
+      ]
+    },
+    {
+      "heading": "分类一：现场服务预约与派单扩展（3 个仓库）",
+      "paragraphs": [
+        "此类工具主要解决客户预约、技师档期和派单日历，不包含收款开票或备件库房功能。需要特别说明 Cal.com 的记录细节：目录内保留仓库标识 calcom/cal.com，而官方源码链接指向 https://github.com/calcom/cal.diy（MIT 许可，51,078 星标，最近推送 2026-12-23），部署前请核对具体分支与企业附加模块。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库标识",
+          "原始许可协议",
+          "星标数",
+          "最近推送日期",
+          "适用场景"
+        ],
+        "rows": [
+          [
+            "Cal.com",
+            "calcom/cal.com",
+            "MIT",
+            "51,078",
+            "2026-12-23",
+            "服务预约与派单时段系统（源码链接：github.com/calcom/cal.diy）。"
+          ],
+          [
+            "Easy!Appointments",
+            "alextselegidis/easyappointments",
+            "GPL-3.0",
+            "4,566",
+            "2026-12-21",
+            "结构轻巧的自托管上门预约与日程管理网页应用。"
+          ],
+          [
+            "Odoo Field Service (OCA)",
+            "OCA/field-service",
+            "AGPL-3.0",
+            "214",
+            "2026-12-21",
+            "社区维护的 Odoo 现场服务模块，适合已有 Odoo 系统的企业。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "分类二：CMMS 设备维护与预防性保养（3 个仓库）",
+      "paragraphs": [
+        "独立开源 CMMS 的星标规模普遍小于通用资产库，但以下三个仓库都在 2026-12-17 至 2026-12-24 期间保持更新。采用 Odoo Maintenance (OCA) 可以直接对接采购与库存模块，代价是要维护整套 Odoo 环境；Liberu CMMS 采用 Laravel 与 Filament 技术栈，更适合熟悉 PHP 的团队。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库标识",
+          "原始许可协议",
+          "星标数",
+          "最近推送日期",
+          "适用场景"
+        ],
+        "rows": [
+          [
+            "Atlas CMMS",
+            "Grashjs/cmms",
+            "AGPL-3.0",
+            "906",
+            "2026-12-24",
+            "支持网页与移动端的自托管 CMMS，涵盖工单与预防性保养。"
+          ],
+          [
+            "Odoo Maintenance (OCA)",
+            "OCA/maintenance",
+            "AGPL-3.0",
+            "119",
+            "2026-12-17",
+            "Odoo 生态内的设备寿命与维保扩展模块。"
+          ],
+          [
+            "Liberu CMMS",
+            "liberusoftware/project-maintenance-laravel-php-filament",
+            "MIT",
+            "77",
+            "2026-12-22",
+            "基于 Laravel 与 Filament 的 MIT 许可 CMMS，方便 PHP 团队二开。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "分类三：工具设备追踪、工器具库与备件库存（7 个仓库）",
+      "paragraphs": [
+        "设备与库存管理是本次收录数量最多、社区最厚实的类别，共 7 个仓库、合计 45,910 颗星标。选型按管理对象区分：领用归还的单件工具看 Snipe-IT 与 Homebox；带仓位与条码的备件消耗品看 InvenTree、Part-DB 与 Grocy；自定义字段资产目录看 Koillection；多仓供应链库存看 OpenBoxes。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库标识",
+          "原始许可协议",
+          "星标数",
+          "最近推送日期",
+          "适用场景"
+        ],
+        "rows": [
+          [
+            "Snipe-IT",
+            "grokability/snipe-it",
+            "AGPL-3.0",
+            "15,426",
+            "2026-12-21",
+            "成熟的二维码资产管理、借出归还记录与审计追踪工具。"
+          ],
+          [
+            "Grocy",
+            "grocy/grocy",
+            "MIT",
+            "9,807",
+            "2026-12-20",
+            "轻量消耗品库存、例行保养及电池更换提醒。"
+          ],
+          [
+            "InvenTree",
+            "inventree/InvenTree",
+            "MIT",
+            "8,255",
+            "2026-12-25",
+            "支持条码的备件与库存系统，MIT 许可对商业二开友好。"
+          ],
+          [
+            "Homebox",
+            "sysadminsmedia/homebox",
+            "AGPL-3.0",
+            "8,206",
+            "2026-12-17",
+            "部署轻快、界面简洁的小型工具库二维码整理软件。"
+          ],
+          [
+            "Part-DB",
+            "Part-DB/Part-DB-server",
+            "AGPL-3.0",
+            "1,894",
+            "2026-12-24",
+            "电子与维保备件库存系统，适合参数字段复杂的零部件。"
+          ],
+          [
+            "Koillection",
+            "benjaminjonard/koillection",
+            "MIT",
+            "1,372",
+            "2026-12-24",
+            "支持自定义字段的通用资产与物品清单工具。"
+          ],
+          [
+            "OpenBoxes",
+            "openboxes/openboxes",
+            "EPL-1.0",
+            "950",
+            "2026-12-23",
+            "面向多仓库物资流转的供应链库存平台（EPL-1.0 许可）。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "分类四：路线调度、路径规划与 GPS 定位服务（5 个仓库）",
+      "paragraphs": [
+        "定位与算路软件对运维能力的要求明显高于普通工具借还库。Traccar 负责接入 200 多种车载和资产定位器协议；OSRM 与 GraphHopper 基于 OpenStreetMap 路网计算行驶时间；VROOM 负责多停靠点排线优化；Fleetbase 则提供模块化的物流调度后台。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库标识",
+          "原始许可协议",
+          "星标数",
+          "最近推送日期",
+          "适用场景"
+        ],
+        "rows": [
+          [
+            "Traccar",
+            "traccar/traccar",
+            "Apache-2.0",
+            "8,407",
+            "2026-12-24",
+            "支持 200+ 种定位硬件协议的开源 GPS 服务端。"
+          ],
+          [
+            "OSRM",
+            "Project-OSRM/osrm-backend",
+            "BSD-2-Clause",
+            "8,318",
+            "2026-12-24",
+            "高性能 C++ 路网计算引擎（地图预处理阶段内存占用大）。"
+          ],
+          [
+            "GraphHopper",
+            "graphhopper/graphhopper",
+            "Apache-2.0",
+            "6,865",
+            "2026-12-22",
+            "基于 Java 与 OpenStreetMap 的路径规划和车队算路引擎。"
+          ],
+          [
+            "Fleetbase",
+            "fleetbase/fleetbase",
+            "AGPL-3.0",
+            "5,185",
+            "2026-12-24",
+            "模块化物流、派单与车队运营管理平台。"
+          ],
+          [
+            "VROOM",
+            "VROOM-Project/vroom",
+            "BSD-2-Clause",
+            "1,957",
+            "2026-12-23",
+            "多停靠点车辆路径优化求解器，常配合 OSRM 或 GraphHopper。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "分类五：车队维保记录与定位看板（3 个仓库）",
+      "paragraphs": [
+        "这三款工具都只覆盖车队管理的一部分能力，功能范围小于 Fleetio 或 RTA Fleet。LubeLogger 专注车辆保养历史、加油记录与到期提醒，更新正常；Traccar Web 是配套 Traccar 服务端的定位看板前端。Hammond 虽仍在目录中且有 590 颗星标，但其最近推送停留在 2023-01-30，建议新项目优先选 LubeLogger。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库标识",
+          "原始许可协议",
+          "星标数",
+          "最近推送日期",
+          "适用场景"
+        ],
+        "rows": [
+          [
+            "LubeLogger",
+            "hargata/lubelog",
+            "MIT",
+            "3,035",
+            "2026-11-19",
+            "自托管车辆维保历史、加油账本与保养到期提醒。"
+          ],
+          [
+            "Traccar Web",
+            "traccar/traccar-web",
+            "Apache-2.0",
+            "1,215",
+            "2026-12-24",
+            "与 Traccar 服务端配套使用的实时地图看板前端。"
+          ],
+          [
+            "Hammond",
+            "akhilrex/hammond",
+            "AGPL-3.0",
+            "590",
+            "2023-01-30",
+            "停更提示：最近推送为 2023-01-30，采用前请优先评估 LubeLogger。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "许可协议对比：AGPL-3.0、GPL-3.0、EPL-1.0 与 Apache-2.0 / MIT / BSD-2-Clause",
+      "paragraphs": [
+        "如果公司只是内部原样安装使用，多数开源协议差异不大。一旦涉及二次开发、集成进自家商业产品，或者开放给外部客户与分包商访问，就必须看清不同许可协议的源码公开要求。"
+      ],
+      "table": {
+        "headers": [
+          "原始许可协议",
+          "仓库数",
+          "包含项目",
+          "商业使用与二开要点"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "8",
+            "Snipe-IT、Homebox、Part-DB、Fleetbase、Atlas CMMS、Hammond、OCA/field-service、OCA/maintenance",
+            "网络强传染条款。若修改代码并通过网络提供给用户（包括对外门户或商业 SaaS），通常须按 AGPL-3.0 公开修改后的源码。"
+          ],
+          [
+            "GPL-3.0",
+            "1",
+            "Easy!Appointments",
+            "分发强传染，不含 AGPL 的网络触发条款。对外分发修改版须保持 GPL-3.0；纯私有网页部署通常不触发二进制分发义务。"
+          ],
+          [
+            "EPL-1.0",
+            "1",
+            "OpenBoxes",
+            "文件级弱传染。修改原有 EPL-1.0 文件并分发时须公开对应文件改动；独立新增模块往往可分开授权，边界需咨询律师。"
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "Traccar、Traccar Web、GraphHopper",
+            "宽松协议且自带明确专利授权。保留版权、声明文件与改动说明后，允许商业二开与闭源集成。"
+          ],
+          [
+            "MIT",
+            "6",
+            "Cal.com、Grocy、InvenTree、LubeLogger、Koillection、Liberu CMMS",
+            "条款最精简的宽松协议。只要保留原版权和许可声明，即可用于商业闭源产品。"
+          ],
+          [
+            "BSD-2-Clause",
+            "2",
+            "OSRM、VROOM",
+            "宽松协议，非常适合把高性能路网计算与排线优化组件嵌入自有商业调度软件。"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "自托管真实支出提醒（估算参考区间 vs 商业挂牌价）",
+      "paragraphs": [
+        "这 21 个仓库的软件授权费都是 $0，但稳定运行仍需持续花钱。以下硬件与人工数字仅作预算参考区间（并非厂商报价），方便团队和已核实的 2026-12-25 商业软件定价放在一起做取舍。"
+      ],
+      "bullets": [
+        "云服务器配置（估算参考）：LubeLogger、Homebox、Grocy、Koillection 等轻量应用在普通单机（约 $10–$40/月）即可运行；Snipe-IT、InvenTree、Atlas CMMS、Fleetbase、Odoo、Traccar 等多组件服务通常需要托管数据库与测试环境（约 $40–$180/月）。如果自建 OSRM 或 GraphHopper，导入地区路网时内存消耗会大幅飙升，可能需要单独准备大内存构建机。",
+        "移动端体验差异：网页端和 PWA 在有网络时可用，但在地下室、偏远工地的离线拍照、系统推送和原生扫码速度上，常常落后于商业原生 iOS/Android 客户端。如果自己打包上架，还要承担开发者年费与版本维护开销。",
+        "GPS 硬件与流量卡：部署 Traccar 只省了平台软件费，定位器硬件和物联网流量卡仍须另购。可参考目录中已核实的商业定位服务报价：Bouncie（3 台及以上 $8.35/设备/月，另购 $89.99/台一次性 OBD 硬件）、Quartix Info Point（$14/车/月）、Linxup Vehicle GPS（$25/车/月，硬件 $0；资产追踪器 $15/个/月）。",
+        "异地备份、证书与监控（估算参考）：加密备份存储、TLS 证书自动续期、故障告警与定期恢复演练通常需预留 $10–$50/月。不做恢复演练的备份，在硬盘故障时很容易丢失整套保养历史。",
+        "运维人工往往是大头（估算参考）：系统补丁、容器升级、数据库迁移与员工答疑，简单应用约需 3–8 小时/月，多服务调度平台约需 10–20 小时/月以上。若按每小时 $60–$120 的内部综合人力成本估算，哪怕每月只投入 5 小时，也相当于 $300–$600/月（$3,600–$7,200/年）。"
+      ]
+    },
+    {
+      "heading": "盈亏平衡对照：什么时候自建，什么时候直接买商业版",
+      "paragraphs": [
+        "下表把已核实的 2026-12-25 商业年费，与一套保守估算的自托管运维支出做对比（假设服务器加备份并含每月 5 小时运维人工、按 $75/小时折算约 $375/月即 $4,500/年，不含 GPS 硬件和迁移工时）。如果公司本就有富裕的专职运维人员，现金差额会明显偏向自托管。"
+      ],
+      "table": {
+        "headers": [
+          "业务规模",
+          "已核实商业方案（2026-12-25）",
+          "商业年费",
+          "自托管对比说明"
+        ],
+        "rows": [
+          [
+            "5 台车，3 名用户",
+            "Simply Fleet 免费版（5 台车/3 人内）",
+            "$0/年",
+            "自建 LubeLogger 同样 $0 授权费，但商业版免去服务器与备份人工。"
+          ],
+          [
+            "15 台车，基础维保",
+            "Simply Fleet Basic（$3/车）/ Fleetio Essential 年付（$4/车）",
+            "$540/年 – $720/年",
+            "若单算每月 5 小时运维人工（约 $375–$425/月估算），自建支出是商业版的 5 至 9 倍。"
+          ],
+          [
+            "30 台车，定位加维保",
+            "Fleetio Essential（$1,440/年）+ Bouncie 30 台（次年 $3,006/年；首年另加硬件 $2,699.70）",
+            "次年 $4,446/年（首年 $7,145.70）",
+            "Traccar 加 LubeLogger 可省平台软件费，但 30 台硬件、流量卡与升级维护仍需自付。"
+          ],
+          [
+            "75 台车，不限用户",
+            "RTA Fleet Standard（年付 $6/资产/月）",
+            "$5,400/年",
+            "已接近中等运维人力估算成本，但商业版附带原厂客服与移动端维护。"
+          ],
+          [
+            "150 台车，车队维保",
+            "Fleetio Essential 年付（$4/车/月）",
+            "$7,200/年",
+            "达到 150 台及以上（尤其对照 Pro $12,600/年 或 Premium $18,000/年）且已有运维团队时，Traccar 加 Snipe-IT/Atlas CMMS 开始显出明显现金优势。"
+          ],
+          [
+            "500 件工具，扫码借还",
+            "Sortly Advanced（$288/年）/ GoCodes（$1,100/年）",
+            "$288/年 – $1,100/年",
+            "选用 Snipe-IT 或 InvenTree 的主要理由应是不限员工数、接口定制或数据本地存放，而非小团队第一年省钱。"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "21 个开源仓库中，哪些协议允许商业修改后闭源使用？",
+      "a": "按 2026-12-25 核实的原始协议，共有 11 个宽松许可项目：MIT（Cal.com、Grocy、InvenTree、LubeLogger、Koillection、Liberu CMMS）、Apache-2.0（Traccar、Traccar Web、GraphHopper）和 BSD-2-Clause（OSRM、VROOM）。使用前请保留版权与许可声明，并向法务核实最新仓库授权。"
+    },
+    {
+      "q": "AGPL-3.0 协议是否禁止承包商在公司内部自托管 Snipe-IT 或 Atlas CMMS？",
+      "a": "通常不禁止。未做修改的纯内部自用一般不会产生对外源码公开义务。需要重点防范的是修改源码后通过网络向外部客户、分包商或付费用户提供访问的场景，建议部署修改版前请律师把关。"
+    },
+    {
+      "q": "Hammond 在 2026 年还适合新团队上线吗？",
+      "a": "需谨慎对待。Hammond（akhilrex/hammond，590 星标，AGPL-3.0）的最近推送停在 2023-01-30。除非团队愿意自行审计并修补依赖漏洞，否则更新较近的 LubeLogger（MIT，3,035 星标，推送于 2026-11-19）更稳妥。"
+    },
+    {
+      "q": "要替代商业 GPS 定位与排线软件，通常怎么组合开源项目？",
+      "a": "常见组合是 Traccar（Apache-2.0 定位服务端）加 Traccar Web（Apache-2.0 看板前端）负责车辆位置，OSRM（BSD-2-Clause）或 GraphHopper（Apache-2.0）提供路网耗时，再接 VROOM（BSD-2-Clause）完成多点排线优化。路网数据构建阶段请预留充足内存。"
+    },
+    {
+      "q": "为什么 Cal.com 的仓库标识写 calcom/cal.com，链接却是 cal.diy？",
+      "a": "2026-12-25 核实的目录记录了仓库标识 calcom/cal.com，同时将官方 GitHub 源码地址记为 https://github.com/calcom/cal.diy（MIT，51,078 星标，推送于 2026-12-23）。拉取代码前请核对具体分支与授权说明。"
+    },
+    {
+      "q": "车队规模达到多少台时，自托管通常开始比买商业版划算？",
+      "a": "如果专职人工成本计入预算，5 至 30 台小型车队买 Simply Fleet（$0–$90/月）或 Fleetio Essential 年付（$20–$120/月）几乎总是更省钱。到了 75 至 150 台以上（特别是对比 Fleetio Pro 年付 $12,600/年 或 Premium $18,000/年），或者团队已有运维且要求数据完全自管时，自托管优势才开始放大。"
+    },
+    {
+      "q": "自托管维护记录能替代法定安全检查或工程认证吗？",
+      "a": "不能。开源软件只负责记录数据与提醒周期，不提供合规担保、安全审批、法定检验签发或工程认证；本指南对各开源协议的说明也仅为一般性科普，不构成正式法律意见。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cal.com（calcom/cal.com，cal.diy 源码页）",
+      "url": "https://github.com/calcom/cal.diy"
+    },
+    {
+      "label": "Easy!Appointments（alextselegidis/easyappointments）",
+      "url": "https://github.com/alextselegidis/easyappointments"
+    },
+    {
+      "label": "Odoo Field Service（OCA/field-service）",
+      "url": "https://github.com/OCA/field-service"
+    },
+    {
+      "label": "Snipe-IT（grokability/snipe-it）",
+      "url": "https://github.com/grokability/snipe-it"
+    },
+    {
+      "label": "Grocy（grocy/grocy）",
+      "url": "https://github.com/grocy/grocy"
+    },
+    {
+      "label": "InvenTree（inventree/InvenTree）",
+      "url": "https://github.com/inventree/InvenTree"
+    },
+    {
+      "label": "Homebox（sysadminsmedia/homebox）",
+      "url": "https://github.com/sysadminsmedia/homebox"
+    },
+    {
+      "label": "Part-DB（Part-DB/Part-DB-server）",
+      "url": "https://github.com/Part-DB/Part-DB-server"
+    },
+    {
+      "label": "Koillection（benjaminjonard/koillection）",
+      "url": "https://github.com/benjaminjonard/koillection"
+    },
+    {
+      "label": "OpenBoxes（openboxes/openboxes）",
+      "url": "https://github.com/openboxes/openboxes"
+    },
+    {
+      "label": "Traccar（traccar/traccar）",
+      "url": "https://github.com/traccar/traccar"
+    },
+    {
+      "label": "OSRM（Project-OSRM/osrm-backend）",
+      "url": "https://github.com/Project-OSRM/osrm-backend"
+    },
+    {
+      "label": "GraphHopper（graphhopper/graphhopper）",
+      "url": "https://github.com/graphhopper/graphhopper"
+    },
+    {
+      "label": "Fleetbase（fleetbase/fleetbase）",
+      "url": "https://github.com/fleetbase/fleetbase"
+    },
+    {
+      "label": "VROOM（VROOM-Project/vroom）",
+      "url": "https://github.com/VROOM-Project/vroom"
+    },
+    {
+      "label": "LubeLogger（hargata/lubelog）",
+      "url": "https://github.com/hargata/lubelog"
+    },
+    {
+      "label": "Traccar Web（traccar/traccar-web）",
+      "url": "https://github.com/traccar/traccar-web"
+    },
+    {
+      "label": "Hammond（akhilrex/hammond）",
+      "url": "https://github.com/akhilrex/hammond"
+    },
+    {
+      "label": "Atlas CMMS（Grashjs/cmms）",
+      "url": "https://github.com/Grashjs/cmms"
+    },
+    {
+      "label": "Odoo Maintenance（OCA/maintenance）",
+      "url": "https://github.com/OCA/maintenance"
+    },
+    {
+      "label": "Liberu CMMS（liberusoftware/project-maintenance-laravel-php-filament）",
+      "url": "https://github.com/liberusoftware/project-maintenance-laravel-php-filament"
+    },
+    {
+      "label": "Simply Fleet 官方定价（对照）",
+      "url": "https://www.simplyfleet.app/pricing-plan"
+    },
+    {
+      "label": "Fleetio 官方定价（对照）",
+      "url": "https://www.fleetio.com/pricing"
+    },
+    {
+      "label": "RTA Fleet 官方定价（对照）",
+      "url": "https://rtafleet.com/pricing"
+    },
+    {
+      "label": "Sortly 官方定价（对照）",
+      "url": "https://www.sortly.com/pricing/"
+    },
+    {
+      "label": "GoCodes 官方定价（对照）",
+      "url": "https://gocodes.com/pricing/"
+    },
+    {
+      "label": "Bouncie 官方定价（GPS 对照）",
+      "url": "https://www.bouncie.com/pricing"
+    },
+    {
+      "label": "Linxup 官方定价（GPS 对照）",
+      "url": "https://www.linxup.com/pricing"
+    },
+    {
+      "label": "Quartix 官方定价（GPS 对照）",
+      "url": "https://www.quartix.com/pricing/"
+    }
+  ]
+}
